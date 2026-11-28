@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T09:00:08+00:00",
+ "generated_at": "2026-11-28T21:07:01+00:00",
  "window_days": 3,
  "cutoff": "2026-11-25",
  "count": 62,
- "new_count": 4,
+ "new_count": 1,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -117,7 +117,7 @@
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 104,
+   "vraceno": 106,
    "strane": 4,
    "stop": "kraj"
   },
@@ -152,12 +152,43 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 76,
+   "vraceno": 78,
    "strane": 3,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138229",
+   "title": "Senior Data Engineer",
+   "company": "Lemon.io",
+   "location": "remote",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "engineer",
+    "dev",
+    "full time",
+    "python",
+    "git",
+    "architecture",
+    "sql",
+    "mongo",
+    "remote",
+    "remote work",
+    "apache"
+   ],
+   "posted": "2026-11-27",
+   "expires": null,
+   "salary": "50000-140000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+   "summary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. Weâve been doing this since 2015, and more than 1,500 companies have hired engineers through us. Currently, we have three open Senior Data Engineer positions with two clients: A U.S.-based software company that helps schools and other organizations manage, s",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-11-28T21:07:01+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1138208",
@@ -1488,25 +1519,6 @@
    "salary": null,
    "url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-financial-services",
    "summary": "Headquarters: Remote - New York SLSQ327R321 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks is seeking a Lakebase Associate Director to help customers modernize their operational data foundation with Databricks Lakebase, our fully-managed Postgres offering for intelligent applications. This high-impact role sits ",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-25T22:38:09+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-natera-principal-software-engineer-in-test",
-   "title": "Principal Software Engineer in Test",
-   "company": "Natera",
-   "location": "USA Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-25",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/natera-principal-software-engineer-in-test",
-   "summary": "Headquarters: US Remote POSITION SUMMARY Natera is seeking a highly technical, hands-on Principal Software Engineer in Test to define and own the end-to-end test automation strategy across all products in the Women's Health, Organ Health, and EB (WH/OH/EB) vertical. In this role, you will design, build, and maintain scalable backend automation suites to validate critical workflows across distribut",
    "matched": [
     "weworkremotely"
    ],
