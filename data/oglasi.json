@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T08:56:09+00:00",
+ "generated_at": "2026-11-29T21:23:50+00:00",
  "window_days": 3,
  "cutoff": "2026-11-26",
- "count": 54,
- "new_count": 5,
+ "count": 56,
+ "new_count": 3,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -102,7 +102,7 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 26,
+   "vraceno": 27,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,69 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 51,
+   "vraceno": 52,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "weworkremotely",
+   "id": "wwr-john-snow-labs-healthcare-data-scientist-remote-international",
+   "title": "Healthcare Data Scientist (Remote, International)",
+   "company": "John Snow Labs",
+   "location": "UK Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-11-29",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international",
+   "summary": "Headquarters: Remote, Remote, United Kingdom Company Description John Snow Labs is looking for senior healthcare data scientists to build clinical LLM and NLP pipelines for more than 500 enterprise customers in healthcare and life sciences. This is a remote contract of at least 30 hours a week, open to individuals in most countries. You'll join a team that works across 28 countries, where 33% of m",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-11-29T21:23:50+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-keeper-security-it-support-specialist-tier-2",
+   "title": "IT Support Specialist, Tier 2",
+   "company": "Keeper Security",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-11-29",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-it-support-specialist-tier-2",
+   "summary": "Headquarters: Remote, US Description Keeper Security is hiring an IT Support Engineer, Tier 2 to join our IT team and provide advanced technical support for employees, office infrastructure and on-site systems at our El Dorado Hills, CA location. This role requires candidates to be local to the El Dorado Hills area and work on-site a minimum of 3 days per week, with additional on-site coverage as ",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-11-29T21:23:50+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-ping-identity-senior-director-site-reliability-engineering",
+   "title": "Senior Director, Site Reliability Engineering",
+   "company": "Ping Identity",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-11-29",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-director-site-reliability-engineering",
+   "summary": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our in",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-11-29T21:23:50+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1138237",
@@ -856,27 +913,6 @@
     "helloworld"
    ],
    "details": "DevOps Engineer W/M (remote) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. DevOps Engineer W/M (remote) Pennylane Inostranstvo | Rad od kuće 12.12.2026. AWS DevOps REST Cloud Embedded senior Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles aligned with your vision? Then Pennylane is the right place for you ! Our vision We aim to become the most beloved financial Operating System of French SMEs and Accounting Firms (and soon, European ones). We help entrepreneurs rid themselves of time-consuming tasks related to accounting and finance while providing them with access to key financial information to assist in making the best decisions for their business. About us Pennylane is one of the fastest growing Fintechs in France (and soon to be in Europe!) In 5 years of existence, we’ve managed to : Make ourselves known as a groundbreaking accounting and financial software for small businesses and their accountants Raise a total of €400 millions, including from Sequoia, the famous fund from the Silicon Valley who invested early in companies like Google, Facebook, Airbnb, Stripe, Paypal and much more... Grow from 7 cofounders to 1000 happy Pennylaners : we’re now recognized as one of the greatest places to work in France (and also remotely), with a 4.6/5 rating on Glassdoor . Build an international environment with more than 25 nationalities, with a strong remote-friendly culture, where 30% of the employees are already working from all parts of Europe Earn the trust of thousands of customers and accounting firms and obtain outstanding ratings Already more than 900,000 small and medium-sized enterprises (SMEs) and over 6000 accounting firms use Pennylane in France! WHY this position is of utmost importance to reach our mission While some companies count on marketing and sales to gain market share, we are a product-led company and we are investing primarily on building an innovative and scalable platform. Tech teams have a crucial role to play to achieve this goal. Team and context You’ll work within a DevOps team currently composed of 4 engineers, reporting to the Engineering Manager. You’ll collaborate closely with 300+ engineers to define and elevate performance, reliability and observability standards across the organization. You’ll be embedded in multidisciplinary product teams (Frontend & Backend), working closely with another DevOps Engineer and an Application Security Engineer. This is a high-impact role : you’re joining early and will help shape how reliability works at scale. Offices The company's HQ are in Paris, but the whole Tech team is remote-first. You are thus free to work from wherever you want in Europe. Your Missions Evangelize and simplify SRE practices across our engineering organization (300+ engineers). Proactively identify reliability and performance improvement opportunities - not just react to incidents. Define and evolve performance, metrics and observability standards (SLIs/SLOs, monitoring frameworks, alerting strategies). Scale production resources efficiently while ensuring resilience and cost awareness. Design, implement and continuously improve tooling and monitoring systems. Contribute to engineering guidelines and best practices around reliability and production excellence. Collaborate closely ",
-   "first_seen": "2026-11-27T09:48:33+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138155",
-   "title": "Director of Strategic Accounts, South/Central (TOLA)",
-   "company": "Jobgether",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-26",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-director-of-strategic-accounts-south-central-tola-jobgether-1138155",
-   "summary": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Director of Strategic Accounts, South/Central (TOLA) based in the United States. As Director of Strategic Accounts, you will lead enterprise sales across the South/Central (TOLA) region, driving business growth and establishing strategic relationships with some of the",
-   "matched": [
-    "remoteok"
-   ],
    "first_seen": "2026-11-27T09:48:33+00:00"
   },
   {
