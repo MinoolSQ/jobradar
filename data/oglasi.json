@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-11-28T21:07:01+00:00",
+ "generated_at": "2026-11-29T08:56:09+00:00",
  "window_days": 3,
- "cutoff": "2026-11-25",
- "count": 62,
- "new_count": 1,
+ "cutoff": "2026-11-26",
+ "count": 54,
+ "new_count": 5,
  "errors": [],
  "infostud_queries": {
   "python": {
-   "vraceno": 3,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "data engineer": {
-   "vraceno": 13,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "data inzenjer": {
    "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
+  "data engineer": {
+   "vraceno": 10,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "data inzenjer": {
+   "vraceno": 1,
+   "strane": 1,
+   "stop": "kraj"
+  },
   "podaci": {
-   "vraceno": 25,
+   "vraceno": 16,
    "strane": 1,
    "stop": "kraj"
   },
   "etl": {
-   "vraceno": 4,
+   "vraceno": 1,
    "strane": 1,
    "stop": "kraj"
   },
@@ -47,12 +47,12 @@
    "stop": "kraj"
   },
   "backend": {
-   "vraceno": 4,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
   "sql": {
-   "vraceno": 8,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -62,7 +62,7 @@
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 6,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 9,
+   "vraceno": 6,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,43 +102,43 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 43,
-   "strane": 2,
+   "vraceno": 26,
+   "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 15,
+   "vraceno": 8,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 49,
+   "vraceno": 32,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 106,
-   "strane": 4,
+   "vraceno": 66,
+   "strane": 3,
    "stop": "kraj"
   },
   "help desk": {
-   "vraceno": 5,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 19,
+   "vraceno": 10,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 50,
+   "vraceno": 36,
    "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 2,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "mrezni": {
@@ -147,17 +147,122 @@
    "stop": "kraj"
   },
   "windows": {
-   "vraceno": 2,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 78,
-   "strane": 3,
+   "vraceno": 51,
+   "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138237",
+   "title": "Senior Data Engineer - Real Estate",
+   "company": "Truelogic Software",
+   "location": "Latin America",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "exec"
+   ],
+   "posted": "2026-11-28",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin Amer",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-11-29T08:56:09+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138236",
+   "title": "Senior Data Engineer - Real Estate - Brazil",
+   "company": "Truelogic Software",
+   "location": "Latin America",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "exec"
+   ],
+   "posted": "2026-11-28",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin Amer",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-11-29T08:56:09+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138238",
+   "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
+   "company": "Truelogic Software",
+   "location": "Latin America",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "exec"
+   ],
+   "posted": "2026-11-28",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin Amer",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-11-29T08:56:09+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138239",
+   "title": "Senior Software Engineer, Cloud Networking",
+   "company": "Vultr",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-11-28",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+   "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage sol",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-11-29T08:56:09+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138244",
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "UK Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-11-28",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
+   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-11-29T08:56:09+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1138229",
@@ -418,7 +523,7 @@
    "expires": "12.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/AI-Governance-Security-Specialist/Telesign/769149",
-   "summary": "Telesign 4.7 Beograd | Hibrid online intervju 12.12.2026. Oglas dostupan i osobama sa invaliditetom Cloud Intermediate Novo",
+   "summary": "Telesign 4.7 Beograd | Hibrid online intervju 12.12.2026. Oglas dostupan i osobama sa invaliditetom Cloud Intermediate Istaknuti poslodavci",
    "matched": [
     "helloworld"
    ],
@@ -438,7 +543,7 @@
    "expires": "12.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/AI-Product-Manager/Telesign/769172",
-   "summary": "Telesign 4.7 Beograd | Hibrid 12.12.2026. Oglas dostupan i osobama sa invaliditetom Senior Novo",
+   "summary": "Telesign 4.7 Beograd | Hibrid 12.12.2026. Oglas dostupan i osobama sa invaliditetom Senior",
    "matched": [
     "helloworld"
    ],
@@ -500,7 +605,7 @@
    "expires": "12.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Enterprise-Data-Architect/Telesign/769118",
-   "summary": "Telesign 4.7 Beograd 12.12.2026. Oglas dostupan i osobama sa invaliditetom Senior Novo",
+   "summary": "Telesign 4.7 Beograd 12.12.2026. Oglas dostupan i osobama sa invaliditetom Senior",
    "matched": [
     "helloworld"
    ],
@@ -746,7 +851,7 @@
    "expires": "12.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/DevOps-Engineer-WM-remote/Pennylane/769074",
-   "summary": "Pennylane Inostranstvo, Inostranstvo | Rad od kuće 12.12.2026. AWS DevOps REST Cloud Embedded Senior global.searchSelectItemEvents = {\"769149\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_769149\",\"item_name\":\"AI Governance & Security Specialist\",\"item_index\":0,\"item_brand\":\"Telesign\",\"item_category\":\"Security Expert\",\"item_category2\":\"\",\"item_category3\":\"intermediate\",\"item_categor",
+   "summary": "Pennylane Inostranstvo, Inostranstvo | Rad od kuće 12.12.2026. AWS DevOps REST Cloud Embedded Senior",
    "matched": [
     "helloworld"
    ],
@@ -814,7 +919,7 @@
    "expires": "12.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Platform-Engineer-Database/Supabase/769073",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 12.12.2026. Backbone AWS PostgreSQL Proxy Aurora Intermediate Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 12.12.2026. Backbone AWS PostgreSQL Proxy Aurora Intermediate",
    "matched": [
     "helloworld"
    ],
@@ -865,7 +970,7 @@
    "expires": "12.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Solutions-Engineer-Remote-Europe/n8n/769071",
-   "summary": "n8n Inostranstvo, Inostranstvo 12.12.2026. JavaScript Python AWS SAP Docker Azure DevOps SaaS Cloud Kubernetes Oauth Senior Novo",
+   "summary": "n8n Inostranstvo, Inostranstvo 12.12.2026. JavaScript Python AWS SAP Docker Azure DevOps SaaS Cloud Kubernetes Oauth Senior",
    "matched": [
     "helloworld"
    ],
@@ -889,7 +994,7 @@
    "expires": "12.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Software-Engineer-Node/Matter-Labs/769072",
-   "summary": "Matter Labs Inostranstvo, Inostranstvo | Rad od kuće 12.12.2026. Node C++ REST Senior Novo",
+   "summary": "Matter Labs Inostranstvo, Inostranstvo | Rad od kuće 12.12.2026. Node C++ REST Senior",
    "matched": [
     "helloworld"
    ],
@@ -1078,27 +1183,6 @@
    "first_seen": "2026-11-26T22:28:11+00:00"
   },
   {
-   "source": "remoteok",
-   "id": "remoteok-1138127",
-   "title": "Commercial Account Executive",
-   "company": "Apryse",
-   "location": "Canada Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-25",
-   "expires": null,
-   "salary": "120000-180000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-apryse-1138127",
-   "summary": "The Role We're growing our sales team and we're looking to bring on a Commercialâ¯Account Executive,â¯with a focus on strategic commercial sales. You will be at the forefront of our efforts to expand our growing business. Challenge yourself by selling the intrinsic value of software solutions to our customers. The primary responsibility will be to manage and close a pipeline of Apryse SDK opport",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-11-26T22:28:11+00:00"
-  },
-  {
    "source": "helloworld",
    "id": "768882",
    "title": "Digital Marketing - French language - Paid Media Consultant (SEA - SMA)",
@@ -1111,7 +1195,7 @@
    "expires": "11.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Digital-Marketing-French-language-Paid-Media-Consultant-SEA-SMA/Ads-up-Europe-Agence-d.o.o/768882",
-   "summary": "Ad's up Europe Agence d.o.o. Beograd | Hibrid 11.12.2026. 1.000,00 - 1.500,00 EUR (net) Intermediate",
+   "summary": "Ad's up Europe Agence d.o.o. Beograd | Hibrid 11.12.2026. 1.000,00 - 1.500,00 EUR (net) Intermediate @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se",
    "matched": [
     "helloworld"
    ],
@@ -1140,27 +1224,6 @@
     "helloworld"
    ],
    "details": "Engineering Productivity Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Engineering Productivity Engineer Supabase Inostranstvo | Rad od kuće 11.12.2026. Python Docker TypeScript senior About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for an EngProd Engineer to join our Engineering Operations team and own the engineering experience from local setup to production deploy. You’ll build and integrate the tools our engineers rely on every day: local development, code search, testing, code review, CI, AI-assisted workflows, and the metrics that show where time is being lost. You’ll work closely with other engineering teams at Supabase to eliminate friction, optimize cycle times, and make reliably shipping to production effortless. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that engineers love and that empower them to do their best work. What You’ll Be Responsible for In this role, you’ll Improve local development and the daily workflow Own local development environment stability; eliminate “works on my machine,” keep environments reproducible across teams, and make onboarding and setup self-service for every engineer Improve the daily editing experience, including IDE and editor tooling, extensions, and code search, indexing, and navigation that stays fast as the codebase grows Build paved roads: project scaffolding, templates, and golden-path workflows that make the right thing the easy thing Speed up build, test, and CI Improve our testing tooling and make sure it works well for engineers, including test orchestration, ephemeral end-to-end environments, and techniques like mutation and chaos testing that catch what ordinary tests miss Profile build and test performance, optimize CI pipelines, parallelize and shard tests, cache aggressively, and hunt down the bottlenecks that leave engineers waiting Integrate and optimize code review tooling and automated review Bring AI into how we build Evaluate, integrate, and promote AI coding agents and assistants where they deliver real leverage without sacrificing quality or maintainability Build and curate the skills, extensions, and plugins that make those tools effective in our codebase Measure the real impact of AI tooling so we invest where it actually pays off Drive engineering excellence Champion best practices and be a force multiplier for our engineering org Track productivity metrics and feedback loops (e.g. DORA) to find where cycle time is lost and improve on it Track code-quality signals such as coverage and mutation testing, and build the dashboards that make quality visible Establish automation and practices that catch issues early in the development cycle You Might Be a Good Fit If You Have 7+ years of software engineering experience, with a focus on developer productivity, infrastructure, or platform engineering Are passionate about developer experience and productivity; you notice when engineers are fighting tools rather than solving problems, and you can’t help but fix it Are proficient in Go, TypeScript, Python, Rust, and shell and use them to build robust internal tools You have experience with: CI/CD s",
-   "first_seen": "2026-11-26T22:28:11+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138124",
-   "title": "North America Alliance and Partnerships Director (Remote)",
-   "company": "Vendavo",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-11-25",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-north-america-alliance-and-partnerships-director-remote-vendavo-1138124",
-   "summary": "We are a growing company, and as we scale, so does our need to focus on expanding our Alliance Team. Youâll be joining a Partner-focused company, as a North America Alliance and Partnerships Director you will be responsible for recruiting net new partners and working with a group of established Partners in North America, creating a mutually beneficial Go to Market Plans, creating Business Develo",
-   "matched": [
-    "remoteok"
-   ],
    "first_seen": "2026-11-26T22:28:11+00:00"
   },
   {
@@ -1199,7 +1262,7 @@
    "expires": "11.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Security-Engineer/Supabase/768961",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 11.12.2026. SaaS Cloud Kubernetes Senior global.searchSelectItemEvents = {\"769149\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_769149\",\"item_name\":\"AI Governance & Security Specialist\",\"item_index\":0,\"item_brand\":\"Telesign\",\"item_category\":\"Security Expert\",\"item_category2\":\"\",\"item_category3\":\"intermediate\",\"item_category4\":\"Brand",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 11.12.2026. SaaS Cloud Kubernetes Senior",
    "matched": [
     "helloworld"
    ],
@@ -1380,277 +1443,6 @@
     "weworkremotely"
    ],
    "first_seen": "2026-11-26T09:42:54+00:00"
-  },
-  {
-   "source": "infostud",
-   "id": "768844",
-   "title": "Conversational AI Engineer",
-   "company": "CREATEQ",
-   "location": "Work from home or office in Niš, Kragujevac or Belgrade",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "AI/ML"
-   ],
-   "posted": "2026-11-25",
-   "expires": "25.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/conversational-ai-engineer/createq/768844",
-   "summary": "This role delivers and maintains Cognigy based conversational solutions that reliably integrate with downstream systems and human agent handovers. The engineer will own technical topics end to end, ensure production readiness and reduce regression risk while enabling progress toward more dynamic AI driven orchestration.",
-   "matched": [
-    "it support"
-   ],
-   "first_seen": "2026-11-25T22:38:09+00:00",
-   "details": "O poslodavcu createq.com Createq createq.space We are looking for Conversational AI Engineer Let us introduce ourselves CREATEQ is a Swiss software engineering company that has been building and modernizing mission-critical software since 1996. We deliver custom software engineering and framework-led legacy modernization for banking and fintech, insurance, aviation and transport, telecommunications, and energy. Our expertise spans a wide range of technologies,​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ including Java, .NET, PHP, mobile, web, and many more. Sounds good, let's continue! This is what you’ll do: Develop, maintain and improve conversational solutions in Cognigy, including Live Chat use cases. Translate business requirements into a maintainable technical design, and explain the key trade-offs behind your decisions. Own technical topics end to end: investigate problems, propose solutions and drive them forward without waiting for detailed implementation instructions. Ensure the full customer journey works, including integrations, dependencies and the handover to Genesys human agents. Assess the impact of every change, including shared components, side effects and regression risks, rather than treating a change as isolated. Build with testability in mind: plan regression coverage and​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ make sure solutions are production-ready before release. Explore and prototype agent-based AI approaches, and contribute to the move toward more dynamic orchestration. Communicate proactively with technical and business stakeholders, translating complexity into clear implications, decisions and required actions. We’re looking for: Strong hands-on knowledge of Cognigy and conversational solution development. Understands the wider Cognigy (Live Chat) architecture, integrations and dependencies, not only the individual Cognigy flow. Understands what happens before, within and after the Cognigy interaction, including handover to Genesys (Human agents) and downstream processes. Anticipates side effects of changes, shared-component impacts and regression risks rather than treating a change as isolated. Investigates problems, proposes solutions and drives technical topics​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ instead of waiting for detailed implementation instructions. Can translate business requirements into a maintainable technical design and can explain important trade-offs. Considers testability, regression coverage and production readiness as part of development. Ideally has first practical experience with agent-based AI concepts and is interested in moving from predominantly deterministic flows toward more dynamic, AI-driven orchestration. Communicates technical topics clearly and proactively, translating complexity into understandable implications, decisions and required actions for both technical and business stakeholders. Reference: DILUa6d08DCMPw Working conditions? We'll let our benefits program speak. Family Care Private health insurance for you and your family. New moms get fully paid maternity and all parents enjoy free days on important dates like the 1st of​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ September. To make your future carefree, we'll set you up with a private pension fund as well. People Oriented Culture Happiness is the most important thing for us. With Createq you’ll be able to travel with your team. Enjoy local events such as team buildings, different sports groups and even events for your"
-  },
-  {
-   "source": "infostud",
-   "id": "768807",
-   "title": "Customer Support Agent - Portuguese speaker",
-   "company": "NCR Voyix",
-   "location": "Beograd | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [
-    "Windows",
-    "Podrška",
-    "Hardware"
-   ],
-   "posted": "2026-11-25",
-   "expires": "25.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/customer-support-agent-portuguese-speaker/ncr-voyix/768807",
-   "summary": "Frontline technical role providing L1 support to Portuguese speaking customers during 24/7 shift coverage. The specialist resolves recurring hardware and software issues, liaises with vendors and technicians, and maintains incident reporting to ensure SLA adherence.",
-   "matched": [
-    "help desk",
-    "it support",
-    "windows"
-   ],
-   "first_seen": "2026-11-25T22:38:09+00:00",
-   "details": "O poslodavcu Title: L1 Support - Portuguese speaker Location: Belgrade, SRB Working time: Shift work 24/7 Position Summary & Key Areas of Responsibility: Works directly with customers to resolves recurring or​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ standard problems; Works directly with NCR and 3rd party Vendor technicians to resolve HW or SW problems; Provides daily and weekly incident tracking sheets to report on the performance; Reviews incident history to determine recurring faults; Provides technical support and assistance​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ to clients and businesses regarding hardware and software issues; Provides support with installing, configuring, and updating hardware and software, as well as fixing any issue related to the equipment that may come up on a daily​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ basis; Allocates engineer appointment times for jobs requiring multiple resources on-site; Updates work orders and provide status information; Assigns and distributes workload to meet SLA’s; May respond to escalated calls; Participates in product set or customer base training; May implement remote fixes​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ relying on the guided search for diagnosis across multiple products; Applies troubleshooting checklists; Acquires and applies knowledge of troubleshooting techniques and desktop diagnostic tools. Reference: DILUa6d08DCMPw Basic Qualifications: Fluent in Portuguese and English language. Basic PC literacy; Keyboard proficiency; Understanding of Windows-based applications/tools. Problem-solving​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ and analytical skills. Relationship building skills; Excellent communication skills, verbal and written as well as listening skills. High school diploma. NCR Voyix NCR Voyix Corporation (NYSE: VYX) is a global platform-powered leader in unified commerce for shopping and dining. Combining a flexible, intelligent platform with end-to-end payments capabilities and services developed through its deep industry experience, NCR Voyix empowers retailers and restaurants to accelerate new possibilities for their operations, experiences and business outcomes. NCR Voyix is headquartered in Atlanta, Georgia, and serves customers in more than 35 countries worldwide.… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"I have been part of NCR Voyix for almost three years, currently working as a Senior Finance Analyst. What I value the most is the opportunity to collaborate with colleagues around the world in…\" Pročitajte celo iskustvo Beneficije Flexible working hours Private health insurance Education, professional development Awards, bonuses, gifts Sport and fitness Food and drinks Trainings, courses, conferences Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Help Desk / Support Customer Support Agent - Portuguese speaker Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoz"
-  },
-  {
-   "source": "infostud",
-   "id": "768874",
-   "title": "IT Infrastructure Administrator",
-   "company": "Ametek d.o.o.",
-   "location": "Subotica",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "MySQL",
-    "SQL",
-    "Exchange server",
-    "Windows",
-    "Sistemska administracija",
-    "Hardware",
-    "ERP",
-    "Active Directory"
-   ],
-   "posted": "2026-11-25",
-   "expires": "10.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/it-infrastructure-administrator/ametek-doo/768874",
-   "summary": "This role ensures reliable operation and security of IT infrastructure while delivering first level support to production and business units. The specialist will manage hardware and software systems perform monitoring and escalate issues to maintain system availability.",
-   "matched": [
-    "data engineer",
-    "sql",
-    "administrator",
-    "it support",
-    "windows"
-   ],
-   "first_seen": "2026-11-25T22:38:09+00:00",
-   "details": "O poslodavcu About the Company: AMETEK, Inc. is a leading global manufacturer of electronic instruments and electromechanical devices with annual sales of approximately $7.4 billion. AMETEK has 21,000 colleagues at more than 150 operating locations, and a global network of sales, service and support locations in 31 countries around the world. The AMETEK Growth Model combines its​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ four growth strategies of Operational Excellence, Strategic Acquisitions, Global & Market Expansion, and New Product Development, with a disciplined focus on cash generation and capital deployment. By executing the AMETEK Growth Model, the company seeks to generate shareholder value by doubling earnings per share over the course of each business cycle. AMETEK consists of two operating groups, both with highly differentiated technology and leading positions in niche markets: Electronic Instruments - a worldwide leader in the design and manufacture of advanced analytical, test and measurement instrumentation for the energy, aerospace,​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ power, research, medical and industrial markets. Electromechanical - a differentiated supplier of automation and precision motion control solutions, and highly engineered electrical interconnects, specialty metals and thermal management systems. Key Responsibilities: Responsible for the procurement, configuration, operation, and maintenance of hardware, software, and related infrastructure Serves as the first level of support for IT-related issues across multiple business units Logs, analyzes, and resolves IT support tickets Maintains records and resolves hardware and software issues Coordinates and communicates with all relevant stakeholders Escalates issues to higher support levels when necessary Provides support and maintenance for all industrial​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ computers connected to production lines Documents all issues and support activities through the ticketing system in accordance with company standards and procedures Administers Windows servers and client environments, Active Directory, File Server, Exchange Server, and SQL/MySQL databases Performs daily system monitoring to verify the integrity and availability of all hardware resources, server resources, systems, and critical processes; reviews system and application logs; verifies the completion of scheduled tasks, including data backups Regularly monitors system security to identify potential risks and security breaches Conducts periodic system performance assessments to support capacity planning activities Maintains​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ and supports all telephone and mobile devices Provides technical advice and guidance as required Maintains all technical documentation related to hardware, software, and supporting infrastructure Ensures the quality of work performed, including accuracy, precision, clarity, and timeliness Reference: DILUa6d08DCMPw Position Requirements: Good problem solving and analytical skills Demonstrated ability and willingness to use AI tools to improve productivity, decision-making, work quality, and to reduce costs. The successful candidate must be able to identify appropriate AI use cases and critically evaluate AI-generated outputs Ability to provide excellent customer service to a variety of customers Ability to​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ work independently with minimal oversight Ability to prioritize tasks ba"
-  },
-  {
-   "source": "infostud",
-   "id": "768783",
-   "title": "Vodeći sistem dizajner",
-   "company": "DDOR Novi Sad",
-   "location": "Novi Sad",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "SQL",
-    "Programiranje"
-   ],
-   "posted": "2026-11-25",
-   "expires": "10.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/vodeci-sistem-dizajner/ddor-novi-sad/768783",
-   "summary": "Pozicija postoji da pretvori poslovne zahteve u primenjiva aplikativna rešenja kroz sistematsku analizu poslovnih procesa. Kandidat će voditi timove na projektima, kreirati analitičke modele i osiguravati integraciju i testiranje implementiranih rešenja.",
-   "matched": [
-    "podaci",
-    "sql"
-   ],
-   "first_seen": "2026-11-25T22:38:09+00:00",
-   "details": "O poslodavcu Koji je vaš cilj? Želite da radite u jednoj od vodećih osiguravajućih kompanija u Srbiji sa tradicijom dugom 80 godina; Da budete deo međunarodnog tima u kojem se cene​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ različitost i pristupačnost za sve zaposlene; Od kompanije očekujete da ulaže u vaš profesionalni razvoj, ceni i nagrađuje dobre rezultate i kreativnost. Reference: DILUa6d08DCMPw Nudimo vam: Mogućnost da budete deo velikog sistema koji daje jednaku šansu svima; Rad u pozitivnoj, dinamičnoj i podržavajućoj atmosferi; Mogućnost kontinuiranog učenja i profesionalnog usavršavanja; Uslove za napredovanje i razvoj karijere u finansijski​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ stabilnom i inkluzivnom poslovnom okruženju. Od vas očekujemo da: Vršite analizu poslovnih procesa u saradnji sa korisnicima i definišete aplikativne zahteve; Definišete operacije i atribute pojedinih klasa, veza (interfejsa) između klasa i način njihovog uklapanja u celokupni ambijent implementacije aplikacije; Preuzimate ulogu vođe tima u projektima razvoja aplikativnih rešenja; Vršite integracioni test; Učestvujete u definisanju standarda za​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ dizajn, u izboru i primeni dizajn paterna i pratite razvoj tehnologije dizajna; Učestvujete u izboru alata za generisanje specifikacija aplikativnih rešenja; Kreirate potrebne analitičke modele i modele dizajna aplikacije; Izrađujete uputstva za korisnike; Posedujete tendenciju ka strukturnom programiranju u SQL jeziku. Vaš profil: 1-2 godine iskustva na istim ili sličnim poslovima; Razvijene analitičke sposobnosti​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ i preciznost u radu sa podacima; Proaktivni ste, inovativni i usmereni na rešavanje problema; Spremni ste na učenje i usavršavanje; Najmanje B1 nivo poznavanja engleskog jezika. Ulaz u zgradu ne poseduje rampu. Otvoreni smo za prilagođavanja koja se tiču uslova u kojima se odvija sam proces selekcije za osobe sa invaliditetom (prostor, način komunikacije,​​⁠​‍​​‍⁠‌‌​‌‍‍⁠‍‍‌⁠‌⁠‌​⁠⁠​​​⁠​​‍​⁠​​⁠⁠⁠ online alati). Takođe, otvoreni smo za prilagođavanje radnog mesta i kreiranje specifičnih uslova rada, u cilju stvaranja odgovarajućeg radnog okruženja osobi sa invaliditetom. DDOR Novi Sad a.d.o. Mi smo jedna od najvećih osiguravajućih kuća u Srbiji, deo vodeće italijanske osiguravajuće kompanije i značajnog učesnika na Evropskom tržištu - Unipol Gruppo S.p.A. Ponosni smo što smo deo kompanije i grupacije u kojoj nas raznovrsnost profesionalnog iskustva i različitost mišljenja čine… Više o poslodavcu Više o poslodavcu na HelloWorld Beneficije Edukacija, profesionalni razvoj Obezbeđena oprema za rad Kompanijski popusti Porodica i roditeljstvo Nagrade, bonusi, pokloni Dobrovoljno zdravstveno osiguranje Sport i rekreacija Wellness Privatni penzioni fond Fleksibilno radno vreme Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Novi Sad IT IT Architect Vodeći sistem dizajner Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-databricks-lakebase-associate-director-specialist-manufacturing",
-   "title": "Lakebase Associate Director Specialist-Manufacturing",
-   "company": "Databricks",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-25",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-specialist-manufacturing",
-   "summary": "Headquarters: Atlanta, Georgia; Chicago, Illinois; Florida, United States; Kansas; New York City, New York; Remote - Illinois; Remote - Michigan; Remote - Ohio; Remote - Virginia SLSQ327R329 East Coast Midwest Databricks is seeking a Lakebase Associate Director Specialists to help customers modernize their operational data foundation with Databricks Lakebase, our fully-managed Postgres offering fo",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-25T22:38:09+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-databricks-lakebase-associate-director-financial-services",
-   "title": "Lakebase Associate Director, Financial Services",
-   "company": "Databricks",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-25",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-financial-services",
-   "summary": "Headquarters: Remote - New York SLSQ327R321 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks is seeking a Lakebase Associate Director to help customers modernize their operational data foundation with Databricks Lakebase, our fully-managed Postgres offering for intelligent applications. This high-impact role sits ",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-25T22:38:09+00:00"
-  },
-  {
-   "source": "infostud",
-   "id": "768733",
-   "title": "Data Engineer — Snowflake, dbt & Data Integration",
-   "company": "Mozaiq",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "SQL",
-    "Python",
-    "Foundation",
-    "Programiranje"
-   ],
-   "posted": "2026-11-25",
-   "expires": "10.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/data-engineer-snowflake-dbt-data-integration/mozaiq/768733",
-   "summary": "The Data Engineer will complete and harden a centralized market wide business database and build a predictable process for integrating multiple new data sources each month. They will deliver clean tested Snowflake datasets, maintain dbt models and ensure data quality through automated monitoring and validation.",
-   "matched": [
-    "python",
-    "data engineer",
-    "etl",
-    "sql",
-    "data platform",
-    "it support"
-   ],
-   "first_seen": "2026-11-25T09:58:47+00:00",
-   "details": "O poslodavcu About the role We’re looking for a Data Engineer to join a high-priority data project for an established U.S. software company, working closely with their product, data, engineering and Go-to-market teams. The project is a centralized, market-wide database of businesses that powers the company’s sales and marketing, built in Snowflake and dbt. The foundations are largely in place: core source data is ingested, deduplicated and matched against existing customers, and the database is already generating a real sales pipeline. The next​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ phase is about finishing and hardening the foundation, then building a predictable, repeatable process for integrating new data sources every month. These sources include APIs, third-party platforms and websites, with a mix of structured, semi-structured and unstructured data. The product manager owns source discovery and prioritization. You’ll own the technical implementation, from extracting data through delivering clean, tested datasets in Snowflake. Core matching, deduplication and transformation logic stays in Snowflake/dbt, with Clay used to access the prepared data. We’re looking for a strong, hands-on data engineer who uses AI coding tools to move fast, checks their own work carefully and keeps things moving without waiting to be told. What you’ll work on Completing the core database Finish and harden foundational work such as customer matching, deduplication, address normalization and field validation. Maintain consistent business identifiers across sources, investigate ambiguous matches and validate matching quality. Maintain and improve dbt models and Snowflake pipelines so the data stays accurate, documented and easy​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ to build on. Keep core cleaning, matching, deduplication and validation logic centralized in Snowflake/dbt. Reference: N5ctwV8NCwMiag Ingesting and integrating new data Build a repeatable process for integrating sources selected and prioritized by the product manager, typically two to four new sources per month. Collect data from APIs, third-party platforms and websites, using Apify or similar scraping tools where appropriate. Extract and structure semi-structured and unstructured inputs, then integrate them into the existing Snowflake data model. Adapt and maintain ingestion scripts and integrations, including handling pagination, rate limits, retries and changes to source formats. Support incremental updates and safe reruns without introducing duplicate records. Monitoring, data quality and history Build automated tests, monitoring and alerts for failed loads, missing or duplicate records and stale data. Validate matching and enrichment outputs using reviewed samples and agreed quality criteria. Record where data came from and when it was collected or observed, and implement agreed rules for refreshes and conflicting source values. Track changes over​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ time so the data supports historical analysis. Keep prepared datasets reliable and documented for consumption through Clay. Driving work forward Own technical problems end to end, working through blockers with engineers and data teams rather than waiting for step-by-step direction. Communicate progress, trade-offs, dependencies and issues clearly to the product manager and technical stakeholders. Use version control, code review and testing to make production changes safely. Write clear technical documenta"
-  },
-  {
-   "source": "infostud",
-   "id": "768765",
-   "title": "Senior NAV/BC developer",
-   "company": "JAFFA DOO CRVENKA",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Microsoft Dynamics NAV",
-    "SQL",
-    "Senior",
-    "MS SQL",
-    "Programiranje",
-    "ERP",
-    "TSQL"
-   ],
-   "posted": "2026-11-25",
-   "expires": "10.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/senior-nav-bc-developer/jaffa-doo-crvenka/768765",
-   "summary": "Senior NAV/BC developer odgovoran je za održavanje i razvoj ERP modula na Microsoft Dynamics platformama radi očuvanja funkcionalnosti i podrške poslovnim procesima. Kandidat će projektovati i dokumentovati izmene, obezbeđivati integracije sa eksternim sistemima i pružati ekspertsku podršku internim konsultantima i korisnicima.",
-   "matched": [
-    "sql",
-    "it podrska"
-   ],
-   "first_seen": "2026-11-25T09:58:47+00:00",
-   "details": "O poslodavcu Kappa Star Group (www.kappastar.com) je investiciona grupa koju čini veliki broj članica od kojih su najznačajnije Jaffa d.o.o. Crvenka , Umka d.o.o. Umka, Kappa Star Recycling d.o.o., Ekostar Pak d.o.o. i KSG Logistics. Članice Kappa Star Grupe svrstavaju se u vodeće proizvođače u okviru​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ delatnosti u kojima posluju. U potrazi smo za pojačanjem na poziciji Senior NAV/BC developerom. Kao senior NAV/BC developer, imaćete ključnu ulogu u održavanju postojećih i razvoju novih modula i ekstenzija korporativnih ERP sistema baziranih na Microsoft Dynamics NAV i Business Central platformama Glavne dužnosti: U saradnji sa internim konsultantima i predstavnicima poslovnih sektora učestvuje u analizi korisničkih zahteva za unapređenjima funkcionalnosti i definisanju predloga rešenja Konfiguriše i prilagođava standardne module korporativnih ERP rešenja u​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ skladu sa potrebama kompanija članica grupacije Prilagođava postojeće i razvija nove izveštaje iz korporativnog ERP sistema na bazi potreba Projektuje, testira i dokumentuje izmene postojećih, razvija nove module i ekstenzije na bazi in-house NAV/BC platforme Obezbeđuje integraciju modula ERP rešenja sa eksternim sistemima i izvorima podataka Sarađuje sa eksternim partnerima na implementaciji specijalizovanih softverskih rešenja i njihovoj integraciji sa modulima ERP rešenja Rešava identifikovane probleme u probleme u funkcionalnostima korporativnih ERP modula i pratećih aplikativnih rešenja Učestvuje u projektima implementacije rešenja i novih​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ verzija ERP modula baziranih na NAV/BC platformama Primenjuje smernice dobre prakse za obezbeđivanje i očuvanje integriteta i bezbednosti podataka Obezbeđuje ekspertski nivo podrške internim konsultantima i korisnicima sistema Sprovodi obuke internih konsultanata i naprednih korisnika ERP rešenja Reference: N5ctwV8NCwMiag Potrebna znanja i iskustva: VII stepen stručne spreme adekvatnog usmerenja ili relevantna specijalistička edukacija Minimalno trogodišnje relevantno radno iskustvo na sličnim poslovima u velikom korporativnom okruženju ili u kompanijama pružaocima usluga Dobro poznavanje funkcionalnosti ERP rešenja iz porodice Microsoft Dynamics (NAV i Business Central) Dobro poznavanje struktura​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ podataka Microsoft Dynamics ERP rešenja Napredno poznavanje razvoja na C/AL i AL jezicima Dobro poznavanje MS SQL platforme i TSQL jezika Iskustvo u razvoju i korišćenju Web servisa Iskustvo u radu sa sistemima za kontrolu izvornog koda Dobra verbalna i pisana komunikacija na engleskom jeziku Poželjna znanja i iskustva: Iskustvo na implementaciji NAV/BC rešenja i migracijama na nove verzije Poznavanje .NET platforma i iskustvo u razvoju WEB aplikacija i servisa Razumevanje smernica dobre prakse za implementaciju i razvoj rešenja na Microsoft Dynamics platformama Poznavanje Microsoft Cloud i​⁠‌⁠‍‌‌⁠​‍⁠‌⁠​​‌‌‌⁠⁠​​⁠‌​​‍⁠​​​⁠​‍​‍‌‍‍‍ Power platforma Nudimo: Rad sa stručnim i iskusnim kolegama Kontinuirano profesionalno usavršavanje i napredovanje Privatno zdravstveno osiguranje Novogodišnje paketiće za decu zaposlenih Slobodan prvi dan škole za roditelje đaka prvaka Vaučere za polazak u prvi razred osnovne škole Mogućnost i edukacije kroz različite treninge i konferencije JAFFA DOO Crvenka Mi smo kompanija Jaffa - jedan od najvećih proizvođača slatkiša i grickalica na Balkanu. Već dugi niz godina pr"
-  },
-  {
-   "source": "infostud",
-   "id": "768714",
-   "title": "Software Engineer (C++ / Systems / Product)",
-   "company": "Rubypoint, LLC",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "C++",
-    "Programiranje"
-   ],
-   "posted": "2026-11-25",
-   "expires": "25.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/software-engineer-c-systems-product/rubypoint-llc/768714",
-   "summary": "Senior software engineer responsible for building performance sensitive Cpp systems and shaping system architecture across product and infrastructure. The role requires technical autonomy to translate ambiguous requirements into robust implementations and to collaborate across backend web tooling and infrastructure domains.",
-   "matched": [
-    "data engineer",
-    "backend",
-    "it support"
-   ],
-   "first_seen": "2026-11-25T09:58:47+00:00",
-   "details": "O poslodavcu About Rubypoint Rubypoint builds software for digital manufacturing and engineering workflows, working with major industrial customers, including Fortune 500 companies. We are a small, highly technical team building core product infrastructure from the ground up. About the Role We are looking for a software engineer with strong​‌‌‍‍‌​⁠​⁠‌⁠‍‌‍​‍⁠‍‌​‍‌​‍⁠‍​‌​‍​​​⁠​⁠‌⁠‍ modern C++ skills, solid engineering fundamentals, and sound architectural judgment. C++ is central to the role, but the work is not limited to C++. Depending on product needs, you may also work with Go services, TypeScript and React applications, APIs, infrastructure, developer tooling, or DevOps. We do not expect deep experience across the entire stack. We care more about strong fundamentals, the ability to learn unfamiliar technologies, and the willingness to contribute outside a narrow specialty. The role comes with substantial autonomy. You will be expected to understand​‌‌‍‍‌​⁠​⁠‌⁠‍‌‍​‍⁠‍‌​‍‌​‍⁠‍​‌​‍​​​⁠​⁠‌⁠‍ objectives, make sound technical decisions, and take responsibility for results without close supervision. What You’ll Do Build and maintain performance-sensitive C++ systems and product infrastructure; Contribute to backend services, web applications, APIs, tooling, and infrastructure when needed; Turn ambiguous requirements into clear technical approaches and maintainable implementations; Make architectural decisions around system boundaries, APIs, data models, performance, and reliability; Take work from investigation through implementation, testing, deployment, and support; Work extensively with AI coding agents through rigorous, structured engineering workflows while remaining accountable for the final result; Review code and designs and​‌‌‍‍‌​⁠​⁠‌⁠‍‌‍​‍⁠‍‌​‍‌​‍⁠‍​‌​‍​​​⁠​⁠‌⁠‍ help improve engineering practices. Reference: FpM3mLkkuEgM3g What We’re Looking For Strong modern C++ skills, ideally C++17 or C++20; Strong software architecture and system-design fundamentals; Solid knowledge of algorithms, data structures, debugging, and testing; Good judgment about engineering trade-offs; Ability to work independently and learn unfamiliar technologies and technical domains; Clear, direct, and constructive communication; A dependable, collaborative, low-ego approach to working with others. We care about both technical ability and how people treat one another. We want Rubypoint to be a place where capable people can disagree honestly, solve difficult problems together, and enjoy working with their colleagues. Nice​‌‌‍‍‌​⁠​⁠‌⁠‍‌‍​‍⁠‍‌​‍‌​‍⁠‍​‌​‍​​​⁠​⁠‌⁠‍ to Have We do not expect any one candidate to have all of these: Go, TypeScript, React, or similar product-development experience; Cloud infrastructure, CI/CD, deployment, or operational experience; Systems or performance-sensitive programming experience; Computational geometry, graphics, geometry kernels, or spatial data structures; CAD, 3D modeling, or engineering-data experience; Familiarity with formats such as QIF, STEP, IGES, JT, STL, XML, or XSD. Why Join Work on technically challenging problems across systems, geometry, product, and infrastructure; Have meaningful influence over architecture and product direction; Take meaningful ownership in a small, high-trust engineering team; Work with colleagues who value​‌‌‍‍‌​⁠​⁠‌⁠‍‌‍​‍⁠‍‌​‍‌​‍⁠‍​‌​‍​​​⁠​⁠‌⁠‍ productivity, direct communication, and mutual respect; Competitive compensation and performance bonus; Private health insurance; Learning and confer"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-jfrog-solution-architect-new-logo-presales",
-   "title": "Solution Architect, New Logo (Presales)",
-   "company": "JFrog",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-25",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/jfrog-solution-architect-new-logo-presales",
-   "summary": "Headquarters: Remote, US At JFrog, we’re reinventing DevOps to help the world’s greatest companies innovate -- and we want you along for the ride. This is a special place with a unique combination of brilliance, spirit and just all-around great people. Here, if you’re willing to do more, your career can take off. And since software plays a central role in everyone’s lives, you’ll be part of an imp",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-25T09:58:47+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "768609",
-   "title": "Web Designer",
-   "company": "Workforce Human Resources d.o.o.",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "css",
-    "html",
-    "wordpress",
-    "figma"
-   ],
-   "posted": "2026-11-25",
-   "expires": "10.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Web-Designer/Workforce-Human-Resources-d.o.o/768609",
-   "summary": "Workforce Human Resources d.o.o. Beograd 10.12.2026. CSS HTML WordPress Figma Intermediate",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Web Designer Web Designer Workforce Human Resources d.o.o. Beograd 10.12.2026. CSS HTML WordPress Figma intermediate Job Description For our client, an international real estate developer, we are looking for a talented WEB DESIGNER to join the team and work on web projects across different countries and markets within the Group. This is a hands-on role for someone who will both design and build websites, taking projects from initial concept and visual design through to implementation, launch, and ongoing maintenance. You will work closely with Marketing and technical teams to create engaging, functional, and visually consistent digital experiences across the Group's portfolio. Key Responsibilities Design and build websites, landing pages, and web experiences from concept through to implementation and launch. Build, update, and maintain websites directly in WordPress, including page layouts, content, and design components. Take hands-on ownership of web projects, from design and build through to ongoing updates and optimization. Create engaging web visuals, banners, and other digital assets. Translate design concepts and marketing requirements into functional, responsive web experiences. Ensure visual consistency, usability, and performance across websites and digital platforms. Work closely with Marketing and technical teams on website launches, updates, and other digital initiatives. Adapt existing brand and design materials for web and digital use. Create and animate graphics for websites and other digital platforms. Occasionally adapt digital and marketing assets to support broader brand initiatives. What We Are Looking For Proven experience in web design and website building, with a strong portfolio of completed website projects. Strong proficiency in Figma and experience designing website layouts and UI components. Hands-on experience with WordPress and website development/implementation. Strong understanding of responsive design, web usability, and digital best practices. Good knowledge of typography, layout, visual hierarchy, and web-focused graphic design. A strong visual eye and the ability to translate premium brand identities into engaging digital experiences. Experience creating and adapting visual assets specifically for digital environments. Ability to work across multiple projects, brands, and markets while maintaining consistency and attention to detail. Strong collaboration skills and an execution-focused approach. Fluency in English. Nice to Have Experience working on real estate, hospitality, lifestyle, or other visually driven brands. Experience with motion graphics or animation for web. Basic knowledge of HTML/CSS or other web development tools. Experience working in an international or multi-market environment. Interested? If you are passionate about creating websites that combine strong visual design, functionality, and a great user experience, we would love to see your work. Please apply with your CV and portfolio showcasing relevant web design and website development projects. Apply Here Upoznaj kompaniju O Kompaniji Workforce Human Resources je agencija za zapošljavanje koja pruža sveobuhvatna rešenja iz oblasti upravljanja i razvoja ljudskih resursa. Kontinuiranim inovacijama u domenu ljudskih resursa i prilagođavanjem potrebama tržišta za fleksibilnim zapošljavanjem, Workforce omogućava saradnicima i klijentima realizaciju poslovnih ambicija po najvišim HR standardima. Workforce nudi usluge u domenu fleksibil",
-   "first_seen": "2026-11-24T23:08:12+00:00"
   }
  ]
 }
