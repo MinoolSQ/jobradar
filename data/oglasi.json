@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-11-30T10:01:51+00:00",
+ "generated_at": "2026-12-01T04:00:43+00:00",
  "window_days": 3,
- "cutoff": "2026-11-27",
- "count": 39,
- "new_count": 10,
+ "cutoff": "2026-11-28",
+ "count": 23,
+ "new_count": 5,
  "errors": [],
  "infostud_queries": {
   "python": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 6,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
   "data inzenjer": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 11,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
   "etl": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "databricks": {
@@ -37,8 +37,8 @@
    "stop": "kraj"
   },
   "spark": {
-   "vraceno": 1,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "airflow": {
@@ -47,8 +47,8 @@
    "stop": "kraj"
   },
   "backend": {
-   "vraceno": 2,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "sql": {
@@ -92,33 +92,33 @@
    "stop": "kraj"
   },
   "cloud": {
-   "vraceno": 1,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
   "linux": {
-   "vraceno": 1,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 24,
+   "vraceno": 16,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 6,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 22,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 63,
-   "strane": 3,
+   "vraceno": 50,
+   "strane": 2,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,17 +127,17 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 10,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 24,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 2,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,131 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 37,
-   "strane": 2,
+   "vraceno": 28,
+   "strane": 1,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "769229",
+   "title": "Data & Analytics Engineer (Databricks)",
+   "company": "Humans Here",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "SQL",
+    "Python",
+    "Programiranje",
+    "Cloud"
+   ],
+   "posted": "2026-11-30",
+   "expires": "15.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/data-analytics-engineer-databricks/humans-here/769229",
+   "summary": "This role exists to build and operate production Lakehouse data platforms that turn complex operational data into trusted consumption ready data products for long term client engagements in hospitality and travel. The senior engineer will lead pipeline engineering, platform governance and later analytical modelling while collaborating directly with client architecture and security teams.",
+   "matched": [
+    "python",
+    "data engineer",
+    "etl",
+    "databricks",
+    "sql",
+    "data platform",
+    "cloud"
+   ],
+   "first_seen": "2026-12-01T04:00:43+00:00",
+   "details": "O poslodavcu Work Model: Flexible hybrid (office or home, your choice) Experience Level: Senior (4+ years) About the Role At Humans Here, we are looking for an experienced Data & Analytics Engineer to lead the data work on two new, long-term client engagements, in hospitality and travel industries. At first, most of the work is engineering: building production pipelines and Databricks infrastructure that turn data​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ from complex operational systems into trusted, well-governed data products. Over time, the balance shifts toward analytics and fine-tuning: modelling, analysis, and insight on the platforms you've built. You'll join early and work directly with the clients' architecture, security, and business teams, alongside Vox Code colleagues on our other data projects. We're bringing in outside experience to strengthen the team, so your ideas on how we build and run data platforms will be heard. You'll work with Databricks, Unity Catalog, Delta Lake, Delta Sharing, and Microsoft SQL Server. Key Responsibilities Build and run production ingestion and transformation pipelines, from source extraction to curated, consumption-ready data products: incremental, scalable, and Lakehouse-based. Design data products and analytical models​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ with clear documentation, metadata, and ownership. Write and optimize complex SQL and PySpark transformations. Build in data quality and reconciliation controls, so source and target always agree and you can prove it. Set up secure data sharing with internal and external consumers, including access controls and consumer onboarding. Implement governance and security: permissions, service identities, data classification, and auditability. Orchestrate, schedule, and monitor pipelines across DEV, UAT, and Production, with solid failure handling and reprocessing. Work directly with the clients' security and architecture teams to take the platforms live. As the platforms mature, take on more analytics: data modelling, ad-hoc analysis, and insights for business stakeholders. Reference: DLivzw6aSRTyOA Requirements 4+ years in data engineering, analytics engineering, or data platform development. Strong SQL: complex​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ queries, CTEs, window functions, and query optimization. Hands-on production experience with Databricks or a comparable cloud data platform. Python for data work, particularly PySpark or Pandas. Solid ETL/ELT and incremental loading experience, plus analytical data modelling in a warehouse or Lakehouse. Experience running pipelines in production: scheduling, monitoring, troubleshooting, and chasing down data quality issues. Working knowledge of data governance, access control, and security in data platforms. Comfortable with a working day that overlaps US business hours (afternoon and evening CET). And the usual: you think clearly, write clearly in English, own what you ship, and can explain a row-count mismatch to a non-technical stakeholder without anyone panicking. Nice to Have Unity Catalog, Delta Sharing, Lakeflow / Delta Live Tables, or Databricks Workflows. Extracting​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ data from enterprise operational systems (ERP or similar), especially on Microsoft SQL Server. Analytics engineering practices: modular SQL, testing, documentation, and version control. CI/CD and infrastructure-as-code for data platforms (e.g. Databricks Asset Bundles, Terraform, Azure"
+  },
+  {
+   "source": "infostud",
+   "id": "769304",
+   "title": "KICKSTART - Application Support Specialist - Intern",
+   "company": "Yettel d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Podrška",
+    "Express"
+   ],
+   "posted": "2026-11-30",
+   "expires": "15.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/kickstart-application-support-specialist-intern/yettel-doo/769304",
+   "summary": "The intern will ensure smooth operation of business applications by providing first line support to users and resolving reported issues. The role requires close collaboration with development teams to maintain system availability, update data, and support testing of new functionalities.",
+   "matched": [
+    "data engineer",
+    "it support"
+   ],
+   "first_seen": "2026-12-01T04:00:43+00:00",
+   "details": "O poslodavcu As part of the KICKSTART internship, as an Application Support Intern, you will provide 1.5-line support for business application users. You will collaborate with business application users​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ (our colleagues) and development teams to ensure the smooth functioning of business processes. What we will expect from you: Providing support to first-line teams (our employees) in using business applications essential to their daily work; Resolving issues reported by business application users; Providing first-line teams with feedback on system operability and availability; Collaborating with​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ IT development teams to resolve reported tickets and identify potential business application improvements; Updating and administering data in systems related to new products, campaigns, and business rules, as well as maintaining customer data; Monitoring system performance and availability; Participating in testing newly developed system functionalities. Reference: DLivzw6aSRTyOA For a good start you will need: A university​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ degree (or be in your final year of studies) from the School of Electrical Engineering, Faculty of Mathematics; Faculty of Organizational Sciences – IT or a related program; Strong communication and teamwork skills; Analytical mindset; Interest in developing a career in IT support. Why we think you should apply: Paid 9-month internship with career development opportunities. Mobile phone and​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ tariff package with unlimited internet. Opportunity to participate in the business decision-making process of a large multinational company. An environment where you can freely express opinions and ideas, experiment with new AI tools, and inspire new ways of doing things. A unique and inspiring atmosphere full of talented people willing to share​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ their professional knowledge. Please include your references in your CV, as reference check is an integral part of our selection process. We hope to meet you soon! Yettel d.o.o. Yettel je deo Etisalat PPF Telecom Grupe, koja je nastala iz partnerstva PPF Grupe i Emirates Telecommunication Group („Etisalat”). Etisalat PPF Telecom Grupa usmerena je na pružanje vrhunskog korisničkog iskustva u oblasti telekomunikacionih i digitalnih usluga u zemljama Centralne i Istočne Evrope. Yettel, deo Etisalat PPF Telecom Grupe, ima skoro tri miliona korisnika u Srbiji i do marta 2022. godine poslovao je pod imenom Telenor Srbija. Kompanija je prisutna na tržištu od 2006. godine i… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"Odabrao sam Yettel kako bih se upoznao sa radom korporacije. Zanimalo me je kako funkcioniše komunikacija i rad u tako velikom sistemu. Najviše me je iznenadila posvećenost ljudi u timu da mi na…\" Pročitajte celo iskustvo Beneficije Edukacija, profesionalni razvoj Wellness Sport i rekreacija Dobrovoljno zdravstveno osiguranje Dodatni slobodni dani Fleksibilno radno vreme Nagrade, bonusi, pokloni Obezbeđena oprema za rad Porodica i roditeljstvo Obuke, konferencije Hrana i piće Otkup opreme Rad od kuće Društvena odgovornost Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu"
+  },
+  {
+   "source": "infostud",
+   "id": "769407",
+   "title": "Službenik IT podrške",
+   "company": "ProCredit Bank",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Podrška"
+   ],
+   "posted": "2026-11-30",
+   "expires": "15.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/sluzbenik-it-podrske/procredit-bank/769407",
+   "summary": "",
+   "matched": [
+    "it podrska",
+    "help desk",
+    "it support"
+   ],
+   "first_seen": "2026-12-01T04:00:43+00:00",
+   "details": "O poslodavcu Reference: DLivzw6aSRTyOA ProCredit Bank ProCredit banka je po mnogo čemu specifična i nije tipična banka. To ćeš uvideti nakon što pročitaš redove koji slede. Dozvoli nam da se predstavimo, a nadamo se da ćemo imati priliku i da se upoznamo. Koji su naši principi? Verujemo da jedino kroz transparentnu komunikaciju, kako sa klijentima, tako i interno, možemo da postignemo uspešno poslovanje i stvorimo zdravo radno okruženje u kom se svaki zaposleni razvija i oseća prijatno. U odnosu sa… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Help Desk / Support Službenik IT podrške Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Employer branding studio Poslovi Infostud vodeća platforma za zapošljavanje u Srbiji, deo centra za zapošljavanje i razvoj karijere - Infostud. © Infostud rešenja d.o.o. Subotica , 2000 - 2026 . Sadržaj sajta Poslovi.infostud.com je vlasništvo Infostuda . Zabranjeno je njegovo preuzimanje bez dozvole Infostuda , zarad komercijalne upotrebe ili u druge svrhe, osim za lične potrebe posetilaca sajta. Uslovi korišćenja. Početna Poslodavci Poslovi Sačuvano Moj nalog"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138358",
+   "title": "Cyber Security Manager (Governance, Risk and Compliance)",
+   "company": "Fortune Brands",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-11-30",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-cyber-security-manager-governance-risk-and-compliance-fortune-brands-1138358",
+   "summary": "Company Description Fortune Brands Innovations (NYSE: FBIN) is an industry-leading home, security and digital products company with a portfolio of trusted brands, including Moen, House of Rohl, Therma-Tru, Larson, Master Lock, Yale residential, and Sentry Safe. We are building a company that is determined to win, and we are clear about how: strong brands, great people, and disciplined execution. Y",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-01T04:00:43+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-mantech-devops-engineer",
+   "title": "DevOps Engineer",
+   "company": "MANTECH",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-01",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/mantech-devops-engineer",
+   "summary": "Headquarters: United States URL: https://www.MANTECH.com Description & Requirements Unlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security, providing advanced solutions to government intelligence agencies. Since 1968, we’ve been solving the toughest challenges with groundbreaking tech. Explore thrilling projects in Digital Transformation, Cyberse",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-01T04:00:43+00:00"
+  },
   {
    "source": "infostud",
    "id": "769278",
@@ -208,7 +327,7 @@
    "expires": "15.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Information-Security-Specialist-Contract/Whisk.com/769292",
-   "summary": "Whisk.com Inostranstvo, Inostranstvo | Rad od kuće 15.12.2026. DevOps Foundation SoC Senior global.searchSelectItemEvents = {\"769285\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_769285\",\"item_name\":\"Quality Assurance Tester\",\"item_index\":0,\"item_brand\":\"Rhea Software d.o.o.\",\"item_category\":\"Quality Assurance\",\"item_category2\":\"\",\"item_category3\":\"junior\",\"item_category4\":\"Standar",
+   "summary": "Whisk.com Inostranstvo, Inostranstvo | Rad od kuće 15.12.2026. DevOps Foundation SoC Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
    "matched": [
     "helloworld"
    ],
@@ -278,7 +397,7 @@
    "expires": "15.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Quality-Assurance-Tester/Rhea-Software-d.o.o/769285",
-   "summary": "Rhea Software d.o.o. 1.5 Rad od kuće 15.12.2026. QA Junior Novo",
+   "summary": "Rhea Software d.o.o. 1.5 Rad od kuće 15.12.2026. QA Junior",
    "matched": [
     "helloworld"
    ],
@@ -305,7 +424,7 @@
    "expires": "15.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Application-Security-Engineer/RevenueCat/769297",
-   "summary": "RevenueCat Inostranstvo, Inostranstvo | Rad od kuće 15.12.2026. iOS Android Python C Batch Agile Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "RevenueCat Inostranstvo, Inostranstvo | Rad od kuće 15.12.2026. iOS Android Python C Batch Agile Senior global.searchSelectItemEvents = {\"769278\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_769278\",\"item_name\":\"DevOps Engineer\",\"item_index\":0,\"item_brand\":\"Pollard Digital Solutions\",\"item_category\":\"DevOps System Administrator \\/ Engineer\",\"item_category2\":\"Programiranje\",\"item_ca",
    "matched": [
     "helloworld"
    ],
@@ -552,510 +671,6 @@
     "remoteok"
    ],
    "first_seen": "2026-11-29T08:56:09+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138229",
-   "title": "Senior Data Engineer",
-   "company": "Lemon.io",
-   "location": "remote",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "engineer",
-    "dev",
-    "full time",
-    "python",
-    "git",
-    "architecture",
-    "sql",
-    "mongo",
-    "remote",
-    "remote work",
-    "apache"
-   ],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": "50000-140000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
-   "summary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. Weâve been doing this since 2015, and more than 1,500 companies have hired engineers through us. Currently, we have three open Senior Data Engineer positions with two clients: A U.S.-based software company that helps schools and other organizations manage, s",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-11-28T21:07:01+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138208",
-   "title": "Associate, External Resource Management",
-   "company": "Snowflake",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": "75000-98700 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-associate-external-resource-management-snowflake-1138208",
-   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-11-28T09:00:08+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138219",
-   "title": "Senior Microsoft Dynamics 365 Consultant",
-   "company": "Version 1",
-   "location": "UK Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-microsoft-dynamics-365-consultant-version-1-1138219",
-   "summary": "Company Description Version 1 has celebratedÂ 30 yearsÂ inÂ businessÂ and continues to be trusted by global brands to deliverÂ technology and transformationÂ solutions that drive customer success. OurÂ deepÂ expertiseÂ enables our customers to navigate the rapidlyÂ evolving technology landscape. We foster strong partnerships withÂ global technology leadersÂ including Microsoft, AWS, Oracle, Red Ha",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-11-28T09:00:08+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138202",
-   "title": "Senior Software Developer",
-   "company": "Loopio Inc.",
-   "location": "Toronto",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "dev",
-    "design",
-    "amazon",
-    "react",
-    "hr",
-    "python",
-    "education",
-    "docker",
-    "technical",
-    "customer support",
-    "transcribing",
-    "testing"
-   ],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": "125300-167000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-   "summary": "Take your career to new heights with Loopio! ðâ¨ Loopio is a workplace that unleashes learning & growth opportunities for our Loopers. We provide autonomous, challenging work that allows each employee to master their craft. We attract and retain people who are naturally curious, have grit and are eager to grow and build their careers. At Loopio, we genuinely support each other, because true su",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-11-28T09:00:08+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138211",
-   "title": "Software Engineer - Backend",
-   "company": "Sardine",
-   "location": "Asia",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": "3000000-5000000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-   "summary": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled devices",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-11-28T09:00:08+00:00"
-  },
-  {
-   "source": "infostud",
-   "id": "769219",
-   "title": "Broadband Advanced Technical Support Representative",
-   "company": "Yettel d.o.o.",
-   "location": "Kragujevac",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Podrška"
-   ],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/broadband-advanced-technical-support-representative/yettel-doo/769219",
-   "summary": "This role delivers frontline technical support for broadband TV telephony and applications, resolving connectivity and equipment issues to maintain service reliability. The successful candidate will diagnose problems guide customers through setup and escalate complex cases to ensure timely resolution and high customer satisfaction.",
-   "matched": [
-    "help desk",
-    "it support"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00",
-   "details": "O poslodavcu What we will expect from you: Provide technical support to customers via phone, covering broadband internet, TV, telephony and application services. Diagnose and troubleshoot technical⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ issues related to network connectivity and equipment (routers, STB devices, mobile and web applications). Guide customers through network configuration and application setup procedures. Educate and advise customers on the optimal use of our technical services and equipment. Recommend relevant add-ons, packages and services to enhance the customer experience. Escalate⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ complex issues to higher support levels and field teams, ensuring proper follow-up until resolution. Ensure high customer satisfaction through efficient and accurate complaint resolution. Reference: _Bj8iaX4xPmvVg For a good start you will need: High school diploma (technical or IT background is an advantage). Strong analytical skills and a logical approach to⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ troubleshooting. Good communication skills and patience when working with customers. Good command of English and computer literacy. Affinity for technology and willingness to learn. Why we think you should apply: Work in our modern Contact Center, surrounded by a supportive team and experienced mentors. Friendly working environment that encourages teamwork and⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ knowledge sharing. 25 days of annual leave. Participation in an attractive performance-based bonus scheme. Private health insurance. Company mobile phone, unlimited internet and Yettel Family tariff package. Recreation program and sports activities. Continuous technical training, certifications and development programs. Clear opportunities for professional growth and career advancement within our technical teams and the⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ company. Please include your references in your CV, as reference checks are an integral part of our selection process. We look forward to meeting you! Yettel d.o.o. Yettel je deo Etisalat PPF Telecom Grupe, koja je nastala iz partnerstva PPF Grupe i Emirates Telecommunication Group („Etisalat”). Etisalat PPF Telecom Grupa usmerena je na pružanje vrhunskog korisničkog iskustva u oblasti telekomunikacionih i digitalnih usluga u zemljama Centralne i Istočne Evrope. Yettel, deo Etisalat PPF Telecom Grupe, ima skoro tri miliona korisnika u Srbiji i do marta 2022. godine poslovao je pod imenom Telenor Srbija. Kompanija je prisutna na tržištu od 2006. godine i… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"Odabrao sam Yettel kako bih se upoznao sa radom korporacije. Zanimalo me je kako funkcioniše komunikacija i rad u tako velikom sistemu. Najviše me je iznenadila posvećenost ljudi u timu da mi na…\" Pročitajte celo iskustvo Beneficije Edukacija, profesionalni razvoj Wellness Sport i rekreacija Dobrovoljno zdravstveno osiguranje Dodatni slobodni dani Fleksibilno radno vreme Nagrade, bonusi, pokloni Obezbeđena oprema za rad Porodica i roditeljstvo Obuke, konferencije Hrana i piće Otkup opreme Rad od kuće Društvena odgovornost Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Sv"
-  },
-  {
-   "source": "infostud",
-   "id": "769153",
-   "title": "Embedded Software Developer (FPGA) – e.core",
-   "company": "ebs electronics d.o.o.",
-   "location": "Niš | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [
-    "Programiranje"
-   ],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/embedded-software-developer-fpga-e.core/ebs-electronics-doo/769153",
-   "summary": "This role develops and maintains low-level embedded firmware and FPGA logic for an MPSoC based product to ensure reliable board bring-up and daily build toolchain operation. The successful candidate will bridge hardware and software by owning bootloaders drivers and programmable logic to enable stable product releases.",
-   "matched": [
-    "it support"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00",
-   "details": "O poslodavcu Location: Niš Employment: Full-time, permanent contract About us ebs electronics d.o.o. is the Serbian member of the ebs group, an Austrian company that develops high-end lithium-ion battery systems and energy storage solutions. In Niš we are building a hardware and software engineering team that works closely with our R&D colleagues in Austria and⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ Germany. The role We are looking for an Embedded Software Developer with solid FPGA experience for e.core , our embedded platform built on AMD Zynq UltraScale+ MPSoCs. You will work close to the hardware, from FreeRTOS firmware, bootloaders and drivers to board bring-up and debugging. You will also own the FPGA design in the programmable logic. What you will do Maintain and develop the embedded software of e.core on Zynq UltraScale+: FreeRTOS applications, board support packages, bootloaders and device drivers Maintain and develop the FPGA design (functions and IP cores in the programmable logic), from specification⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ to test Keep the compiler and FPGA synthesis toolchain reliable for daily builds and releases Bring up new boards on the software side and debug issues across hardware and software Adapt existing implementations (bootloaders, drivers, IP cores) to new hardware and changing interfaces Contribute ideas and proposals for the technical development of the product Write technical documentation: design concepts, developer and user documentation Reference: _Bj8iaX4xPmvVg What you bring Embedded development (required) Embedded C and C++ on ARM Cortex-based SoCs, ideally Zynq UltraScale+ MPSoC with the AMD development tools FreeRTOS and bare-metal development close to the hardware: DDR controller,⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ DMA, caches, interrupts Hardware interfaces such as SPI, UART, I2C, CAN, USB and Ethernet, plus flash, SD card and EEPROM storage Debugging skills with JTAG and serial console FPGA development (required) Solid hands-on experience with complex FPGAs, ideally AMD/Xilinx with Vivado VHDL and/or Verilog, including testbenches and tool-based simulation Integration of in-house and commercial IP cores Engineering basics Git and CI/CD pipelines (ideally GitLab), and structured testing Reading complex schematics and working with lab equipment during board bring-up A degree in electrical engineering, computer engineering, computer science or similar, or equivalent experience Good communication skills in English; German is a plus Nice⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ to have High-speed communication buses, clocking, PLLs and time synchronization (internal and external) Boot chain experience: first- and second-stage bootloaders, U-Boot, ARM Trusted Firmware, Secure Boot CoreSight debugging Release management and testing from unit to integration level Simulink HDL Coder and Simulink Embedded Coder Some embedded Linux experience on the same platform Embedded hypervisors and partitioning (e.g. Xen, Jailhouse) and multi-boot systems System modelling with UML or SysML; requirements traceability from requirement to test Agile work with Jira and Confluence, and everyday use of AI coding tools such as Claude Code We offer A permanent⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ employment contract Additional Health Insurance A competitive salary and benefits package Work in an international product team on a modern embedded platform How to apply Please attach your CV in English. Only "
-  },
-  {
-   "source": "infostud",
-   "id": "769146",
-   "title": "Embedded Software Developer (Linux) – e.core",
-   "company": "ebs electronics d.o.o.",
-   "location": "Niš | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [
-    "Programiranje"
-   ],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/embedded-software-developer-linux-e.core/ebs-electronics-doo/769146",
-   "summary": "This role delivers and maintains the embedded software stack for an MPSoC based platform, covering firmware, bootloaders, drivers and the Debian based Linux distribution. The successful candidate will ensure reliable board bring up and maintainable build and release processes to enable stable product development and deployment.",
-   "matched": [
-    "it support"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00",
-   "details": "O poslodavcu Location: Niš Employment: Full-time, permanent contract About us ebs electronics d.o.o. is the Serbian member of the ebs group, an Austrian company that develops high-end lithium-ion battery systems and energy storage solutions. In Niš we are building a hardware and software engineering team that works closely with our R&D colleagues in Austria and⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ Germany. The role We are looking for an Embedded Software Developer with strong embedded Linux experience for e.core , our embedded platform built on AMD Zynq UltraScale+ MPSoCs. You will work close to the hardware, from FreeRTOS firmware, bootloaders and drivers to board bring-up and debugging. You will also own the Debian-based Linux platform: kernel, user space, build system and toolchain. What you will do Maintain and develop the embedded software of e.core on Zynq UltraScale+: FreeRTOS applications, board support packages, bootloaders and device drivers; Maintain and develop the Debian-based Linux platform (kernel, user space and packages),⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ from specification to test; Keep the embedded Linux build environment and toolchain reliable for daily builds and releases; Bring up new boards on the software side and debug issues across hardware and software; Adapt existing implementations (bootloaders, drivers, kernel patches) to new hardware and changing interfaces; Contribute ideas and proposals for the technical development of the product; Write technical documentation: design concepts, developer and user documentation. Reference: _Bj8iaX4xPmvVg What you bring Embedded development (required) Embedded C and C++ on ARM Cortex-based SoCs, ideally Zynq UltraScale+ MPSoC with the AMD development tools; FreeRTOS and bare-metal development close to the⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ hardware: DDR controller, DMA, caches, interrupts; Hardware interfaces such as SPI, UART, I2C, CAN, USB and Ethernet, plus flash, SD card and EEPROM storage; Debugging skills with JTAG and serial console. Embedded Linux (required) Experience with embedded Linux, ideally on Debian-based systems; Linux kernel work: configuration, device trees, driver development and maintaining kernel patches; User-space development in C, C++ and Python. Engineering basics Git and CI/CD pipelines (ideally GitLab), and structured testing; Reading complex schematics and working with lab equipment during board bring-up; A degree in electrical engineering, computer engineering, computer science or similar, or equivalent experience; Good communication skills⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ in English; German is a plus. Nice to have Debian packaging; Embedded Linux build systems such as Yocto / BitBake (recipes, layers, machine configurations); Boot chain experience: first- and second-stage bootloaders, U-Boot, ARM Trusted Firmware, Secure Boot; CoreSight debugging; Release management and testing from unit to integration level; Real-time Linux (PREEMPT_RT); Some FPGA experience on the same platform; Embedded hypervisors and partitioning (e.g. Xen, Jailhouse) and multi-boot systems; System modelling with UML or SysML; requirements traceability from requirement to test; Agile work with Jira and Confluence, and everyday use of AI coding tools such as Claude Code. We offer A permanent⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ employment contract; Additional Health Insurance; A competitive salary and benefits package; Work in an international pro"
-  },
-  {
-   "source": "infostud",
-   "id": "769086",
-   "title": "Saradnik za IT tehničku podršku",
-   "company": "VIP sistem d.o.o.",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Podrška"
-   ],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/saradnik-za-it-tehnicku-podrsku/vip-sistem-doo/769086",
-   "summary": "Saradnik za IT tehničku podršku obezbeđuje kontinuiran rad ekspozitura kroz brzo rešavanje tehničkih problema i održavanje opreme. Uloga zahteva upravljanje mrežom, instalacije softvera i administraciju korisničkih naloga radi minimiziranja prekida i očuvanja bezbednosti podataka.",
-   "matched": [
-    "sistem administrator",
-    "administrator",
-    "it podrska",
-    "help desk",
-    "tehnicka podrska",
-    "it support",
-    "mrezni",
-    "racunari"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00",
-   "details": "O poslodavcu Preduzeće VIP SISTEM d.o.o. je rešenjem Izvršnog odbora NBS broj 49 od 07.04.2016. godine registrovano kod Narodne banke Srbije kao platna institucija i raspisuje konkurs⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ za radno mesto: Beograd, 27. novembar 2026. SARADNIK ZA IT TEHNIČKU PODRŠKU Ključne odgovornosti: Pružanje IT tehničke podrške mreži ekspozitura putem telefona, udaljenog pristupa (TeamViewer) i izlaskom na teren. Održavanje i servisiranje računara, povezivanje računara i štampača na mrežu. Praćenje rada računarske mreže i⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ reagovanje na prekide i nestabilnosti u radu sistema. Instalacija Windows operativnog sistema, upravljačkih programa i aplikativnog softvera. Instalacija, montaža i demontaža aktivne i pasivne IT opreme u centrali i ekspoziturama. Administracija korisničkih naloga⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ i VPN konekcija, uz primenu mera informacione bezbednosti i zaštite podataka. Praćenje i redovno sprovođenje sistemskih i softverskih nadogradnji. Izrada rezervnih kopija podataka (backup). Vođenje evidencije i briga o nabavci, održavanju i servisiranju IT opreme. Reference: _Bj8iaX4xPmvVg Uslovi⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ za kandidate: SSS/VŠS/VSS tehničkog smera. Vozačka dozvola B kategorije – aktivan vozač. Poznavanje engleskog jezika. Uverenje o neosuđivanosti. Poznavanje osnova računarskih mreža. Odgovornost, inicijativa i spremnost za usvajanje novih znanja. Iskustvo u radu u mrežnom okruženju je poželjno. Poznavanje Linux operativnog⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ sistema i konfigurisanja MikroTik rutera predstavlja prednost. Nudimo: Redovna i stabilna primanja. Dodatnu edukaciju i mogućnost napredovanja. Nagrađivanje uspešnosti i posebnog zalaganja. VIP sistem DOO VIP sistem doo osnovan 1996. godine, danas je lider u delatnosti menjačkih poslova. Vrhunska usluga, profesionalizam, ljubaznost, diskrecija i pouzdanost, naši su maniri u poslovanju i odnosu sa našim klijentima. Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Help Desk / Support Saradnik za IT tehničku podršku Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Employer branding studio Poslovi Infostud vodeća platforma za zapošljavanje u Srbiji, deo centra za zapošljavanje i razvoj karijere - Infostud. © Infostud rešenja d.o.o. Subotica , 2000 - 2026 . Sadržaj sajta Poslovi.infostud.com je vlasništvo Infostuda . Zabranjeno je njegovo preuzimanje bez dozvole Infostuda , zarad komercijalne upotrebe ili u druge svrhe, osim za lične potrebe posetilaca sajta. Uslovi korišćenja. Početna Poslodavci Poslovi Sačuvano Moj nalog"
-  },
-  {
-   "source": "infostud",
-   "id": "769173",
-   "title": "UGC Content Creator",
-   "company": "Fabrika nameštaja Numanović SNS d.o.o.",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "UX Dizajn"
-   ],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/ugc-content-creator/fabrika-namestaja-numanovic-sn/769173",
-   "summary": "Pozicija je usmerena na kreiranje autentičnih UGC videa koji povećavaju angažman publike kroz kratke formate. Kandidat će osmisliti koncept, snimati u maloprodajnim salonima i montirati sadržaj prilagođen kanalima kako bi podržao digitalne kampanje.",
-   "matched": [
-    "it podrska",
-    "racunari"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00",
-   "details": "O poslodavcu Fabrika nameštaja Numanović SNS d.o.o., renomirana kompanija sa sedištem u Beogradu, traži kreativnu i motivisanu osobu za poziciju UGC Content Creatora. Ako imate strast prema stvaranju autentičnog i angažujućeg⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ sadržaja koji odražava iskustva korisnika, pridružite se našem timu i doprinesite razvoju brenda kroz inovativne digitalne kampanje. Odgovornosti: Osmišljavanje ideja za kratke UGC videe (TikTok, Reels, Instagram) Snimanje videa mobilnim telefonom u našim maloprodajnim salonima Kreiranje sadržaja​‍​‌‌​​‌⁠​⁠‍‌‌‍⁠‍‍‍​​​​⁠⁠‍⁠‍‌⁠⁠⁠⁠​‍​⁠⁠‌‍ u formi recenzija, “unboxing”, “before/after”, “how to”, iskrenih preporuka Osnovna montaža videa u mobilnim aplikacijama (CapCut, InShot i Adobe Premiere i sl.) Prilagođavanje sadržaja različitim⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ kanalima (vertikalni format, dužina, titlovi) Povremena saradnja s našim timom oko scenarija, briefova i ideja za kampanje Reference: _Bj8iaX4xPmvVg Šta očekujemo od tebe: Da aktivno pratiš TikTok/Instagram trendove i znaš šta “radi” online Da ti je prirodno da se snimaš i pričaš pred kamerom (ovo nam je jako bitno) Dobar osjećaj za hook, kadar, svjetlo​‍​‌‌​​‌⁠​⁠‍‌‌‍⁠‍‍‍​​​​⁠⁠‍⁠‍‌⁠⁠⁠⁠​‍​⁠⁠‌‍ i zvuk (ne treba profi oprema, ali treba trud) Iskustvo u editovanju videa⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ na telefonu i računaru Smisao za storytelling – da proizvod uklopiš u priču, a ne da izgleda kao suva reklama Odgovornost prema rokovima i spremnost na feedback i dorade Prednost: prethodno iskustvo kao UGC creator, influencer ili content creator Šta nudimo: Rad u dinamičnom i kreativnom okruženju renomirane kompanije​‍​‌‌​​‌⁠​⁠‍‌‌‍⁠‍‍‍​​​​⁠⁠‍⁠‍‌⁠⁠⁠⁠​‍​⁠⁠‌‍ Fabrika nameštaja Numanović SNS d.o.o. u Beogradu Stimulativna plata prilagođena tržišnim uslovima i vašem iskustvu Mogućnost rada⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ na daljinu ili fleksibilno radno vreme Priliku za profesionalni razvoj i usavršavanje u oblasti digitalnog marketinga i kreiranja sadržaja Prijava na puno radno vreme u skladu sa zakonima Republike Srbije Podrška timskog rada i prijatna radna atmosfera Imaš svu profesionalnu opremu za snimanje već obezbeđenu (bubice, telefon, laptop) Ukoliko ste kreativna i​‍​‌‌​​‌⁠​⁠‍‌‌‍⁠‍‍‍​​​​⁠⁠‍⁠‍‌⁠⁠⁠⁠​‍​⁠⁠‌‍ posvećena osoba koja⁠⁠⁠​​‌‍​⁠⁠⁠​‍​‍‌‍‍‌‌⁠⁠‍​⁠​‌​⁠⁠‍‌‍‍⁠⁠‌‌‌‍ želi da doprinese razvoju i uspehu Fabrike nameštaja Numanović SNS d.o.o. u Beogradu, pozivamo vas da se pridružite našem timu i zajedno sa nama kreirate sadržaje koji inspirišu i angažuju publiku. Fabrika nameštaja Numanović SNS d.o.o. Fabrika nameštaja “Numanović” iz Novog Pazara osnovana je 1987. godine. Razvojni put fabrike karakteriše konstantno širenje obima i asortimana proizvodnje, kroz modernizaciju proizvodnih kapaciteta i upošljavanje novih radnika.Danas fabrika posluje u novoizgradjenom, savremenom industrijskom objektu površine preko 20.000 m2 sa svim pratećim sadržajima. Kadrovski potencijal čine kvalifikovani, dobro obučeni i stručni radnici. Mašinski park je moderan i visokoproduktivan i odraz je permanentnog… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskrimina"
-  },
-  {
-   "source": "helloworld",
-   "id": "769149",
-   "title": "AI Governance & Security Specialist",
-   "company": "Telesign",
-   "location": "Beograd | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [
-    "cloud"
-   ],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/AI-Governance-Security-Specialist/Telesign/769149",
-   "summary": "Telesign 4.7 Beograd | Hibrid online intervju 12.12.2026. Oglas dostupan i osobama sa invaliditetom Cloud Intermediate",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "AI Governance & Security Specialist AI Governance & Security Specialist Telesign 4.7 Beograd | Hibrid online intervju 12.12.2026. Oglas dostupan i osobama sa invaliditetom Cloud intermediate Summary Proximus Global is looking for an AI Governance & Security Specialist to help drive the responsible adoption of Artificial Intelligence across the organization. The role focuses on supporting the design and adoption of AI solutions across Proximus Global. You will review AI architectures, evaluate risks and technical choices, and help teams build AI systems that are secure, resilient, compliant, and aligned with enterprise standards. Working closely with architects, developers, AI specialists, and business stakeholders, you will help bring innovative AI solutions from concept to production. This position is located in the Security team, under the CISO responsibility. The person will work closely with AI specialists, architects, developers, privacy specialists, legal teams, business stakeholders, and various IT teams to shape the future of AI at Proximus Global. Key Responsibilities Help shape the responsible adoption of AI across Proximus Global. Evaluate AI use cases, technologies, and emerging trends. Support teams in designing secure, trustworthy, and compliant AI solutions. Identify and mitigate AI-related risks, including security, privacy, and regulatory challenges. Assess AI solutions through architecture reviews, risk analysis, and testing activities to ensure they are reliable, secure, and fit for purpose. Participate in AI solution reviews, proof-of-concepts, and pilot projects Promote awareness and knowledge sharing on AI opportunities and risks across the organization. Essential Requirements 2+ years of experience in AI, cybersecurity, governance, risk management, compliance, technology consulting, or a related field. Strong interest in Artificial Intelligence and emerging technologies. Understanding of AI/ML concepts, modern AI architectures, and Generative AI technologies. Knowledge of AI-related risks, security principles, and trustworthy AI practices. Understanding of cloud environments, data governance, privacy, and security fundamentals. Strong analytical, problem-solving, and stakeholder management skills. Ability to translate governance and regulatory requirements into practical and business-friendly controls. Experience with AI governance frameworks such as NIST AI RMF, ISO 42001, or similar frameworks is a plus. Familiarity with GDPR, EU AI Act, and related regulatory requirements is a plus. Understanding of AI lifecycle management and risk assessment methodologies is a plus. Experience evaluating technology platforms, vendors, or cloud services is a plus. Interest in emerging AI trends, innovation, and responsible AI practices. Ideal Profile Passionate about AI, innovation, and emerging technologies. Curious mindset with a desire to continuously learn and explore new AI capabilities. Strong analytical and risk assessment capabilities. Comfortable working with technical and non-technical stakeholders. Excellent communication and stakeholder management skills. Ability to bridge AI innovation, security, and business objectives. Structured and pragmatic mindset, able to balance innovation with responsible adoption. Enthusiastic team player who enjoys shaping new capabilities in a fast-evolving domain. We are offering Good compensation package - Competitive € salary plus attractive benefits Development opportunities Challen",
-   "first_seen": "2026-11-27T22:10:25+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "769172",
-   "title": "AI Product Manager",
-   "company": "Telesign",
-   "location": "Beograd | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/AI-Product-Manager/Telesign/769172",
-   "summary": "Telesign 4.7 Beograd | Hibrid 12.12.2026. Oglas dostupan i osobama sa invaliditetom Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "AI Product Manager AI Product Manager Telesign 4.7 Beograd | Hibrid 12.12.2026. Oglas dostupan i osobama sa invaliditetom senior Summary An AI Product Manager is a role connecting and intersecting business needs and robust AI and Data Science technologies, responsible for planning, validating and overseeing the implementation of AI products and solutions. This role focuses on guiding AI solutions end-to-end delivery to support business goals by matching relevant AI techniques with real-world business needs and expectations, foster ethical ways of data and AI consumption and application. Key Responsibilities Manage the entire product lifecycle, from planning, via execution, to delivery, upgrades and maintenance of AI-powered solutions and products, ensuring compliance with budget, scope, and project timelines. Manage product roadmap for AI-driven initiatives, prioritizing features where applications of GenAI/agents or other types of ML and DS techniques solve specific real-world business problems and generate tangible business value. Make strategic decisions to balance business goals with technological capabilities. Conduct market and competition analysis to monitor and guide products’ positioning, and to identify opportunities for future AI applications. Act as the bridge layer between Tech AI teams and Business stakeholders. Support cross-disciplinary teams to develop AI applications that meet strategic business objectives. Collaborate with Data Scientists and Engineers to define product specifications, while also working with customer-facing and market-focused teams to ensure the products resonate with the market. Foster strong relationships with key stakeholders and customers to establish continuous feedback loop and corresponding products upgrades flywheel. Ensure AI solutions comply with privacy and ethical standards and industry regulations. Establish guidelines for responsible AI usage, unbiasedness and explainability, as well as data privacy management. Define and implement strategies and best practices for AI models evaluation and testing, and AI systems deployment, monitoring and maintenance. Define AI-specific success metrics (such as false positive rate, precision, recall, latency, etc.) and correlate and track them with/alongside business KPIs. Facilitate creation and maintenance of proper product and tech documentation, specifications, Jira boards, user stories, etc. Contribute to AI Program Management team growth and development (e.g. by participating in hiring process, by developing performance and training plans which are aligned with the company’s objectives and individuals career goals, by guiding the team, etc.). Essential Requirements and skills: MSc or PhD degree in Artificial Intelligence, Computer Science, Data Science, Mathematics, Engineering or a related field, or an equivalent work experience blending technical expertise in AI-related domains and skills in product strategy and/or market positioning. 7+ years’ experience as Senior/Principal Data Scientist, Senior/Principal Data/ML/AI Engineer or Data/AI architect. Experience as a Product Manager in a technology-driven field, building and delivering enterprise-grade high performant and scalable on-prem and cloud-based (preferably AWS) data and/or AI solutions is an advantage. Proven track record of managing all aspects of a successful product throughout its lifecycle, while balancing technical constraints with product capabilities and user expectations. Extensi",
-   "first_seen": "2026-11-27T22:10:25+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "769118",
-   "title": "Enterprise Data Architect",
-   "company": "Telesign",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Enterprise-Data-Architect/Telesign/769118",
-   "summary": "Telesign 4.7 Beograd 12.12.2026. Oglas dostupan i osobama sa invaliditetom Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Enterprise Data Architect Enterprise Data Architect Telesign 4.7 Beograd 12.12.2026. Oglas dostupan i osobama sa invaliditetom senior Summary We are looking for an Enterprise Data Architect who combines long-term vision, executive influence, governance discipline and real technical depth. The ideal candidate can shape the enterprise direction for data and BI, create clarity across a complex modern platform landscape, and then work directly with delivery teams to make the architecture real. The Enterprise Data Architect defines and steers the long-term enterprise data & analytics architecture. The role connects business strategy, governance, information architecture and modern platform engineering. The successful candidate can explain complex data concepts in clear C-level language, while remaining sufficiently hands-on to challenge designs, review code or configurations, prototype solutions and work credibly with developers, data engineers, BI specialists, security experts and business data owners. Responsibilities Enterprise data strategy: Create and maintain multi-year data & analytics supporting AI company strategy aligned with business growth, profitability, operational efficiency, regulatory obligations and technology modernization. Able to put into practice DAMA-DMBOK / TOGAF principles. Target architecture and roadmaps: Define current-state, transition and target architecture across data platforms, integration, storage, processing, semantic layers, BI, governance, metadata, data quality and information security. Executive advisory: Translate architecture choices, risks, dependencies and investment needs into concise, business-oriented recommendations for C-level executives, steering committees and senior stakeholders. Architecture governance: Establish architecture principles, standards, reference patterns, decision records and review mechanisms. Ensure projects comply with the target architecture while allowing justified exceptions. Hands-on technical leadership: Run design workshops, review data models and technical designs, inspect SQL, notebooks, pipelines, APIs, security models and platform configurations, and build focused proofs of concept when needed. Business and technology alignment: Bridge business domains, data owners, platform teams, BI teams, AI teams, enterprise architecture, security, privacy, legal, procurement and delivery partners. Technology portfolio rationalization: Clarify the role and boundaries of Snowflake, Databricks, Microsoft Fabric, Power BI, Qlik and other enterprise data capabilities. Reduce overlap, unmanaged proliferation, cost and vendor lock-in. Delivery assurance: Provide architecture support from ideation through implementation, migration and operational handover, including non-functional requirements, cost, resilience, observability and supportability. Requirements 10+ years in data, analytics or architecture, including 5+ years in enterprise data architecture. DAMA CDMP and/or TOGAF certification is a strong plus. Ability to apply TOGAF, DAMA-DMBOK and pragmatic architecture practices such as capability maps, principles, reference architectures, ADRs, roadmaps and architecture review boards. Proven ability to advise C-level and senior governance bodies. Current hands-on credibility across data engineering, modelling, BI and cloud platforms. Strong experience designing semantic layers and governed enterprise metrics. Strong command of data governance, metadata, lineage, quality, ownership an",
-   "first_seen": "2026-11-27T22:10:25+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-coder-technologies-inc-senior-platform-engineer",
-   "title": "Senior Platform Engineer",
-   "company": "Coder Technologies Inc.",
-   "location": "USA Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer",
-   "summary": "Headquarters: United States As a Senior Platform Engineer at Coder, you will own the infrastructure Coder's own engineers build on every day. Our internal environments run the same deployment path we publish for customers, so when something does not hold up at our scale, we find it before a customer does. We avoid building anything so specific to ourselves that a customer could not run the same th",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "769179",
-   "title": "Senior System Engineer",
-   "company": "Erste Bank a.d.",
-   "location": "Beograd/Novi Sad | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [],
-   "posted": "2026-11-27",
-   "expires": "07.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Senior-System-Engineer/Erste-Bank-a.d/769179",
-   "summary": "Erste Bank a.d. 3.2 Beograd/Novi Sad | Hibrid 07.12.2026. Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Senior System Engineer Senior System Engineer Erste Bank a.d. 3.2 Beograd/Novi Sad | Hibrid 07.12.2026. senior Konkuriši Upoznaj kompaniju O Kompaniji Iskustva Plate Beneficije Mi smo ERSTE, gde Mogućnosti počinju sa MOGU Zamisli sebe u svetu mogućnosti uz ljude koji te podržavaju, inspirišu i gde možeš da da iskažeš svoju jedinstvenost kreirajući posebnu vrednost za sve naše klijente. To je ERSTE. Mi verujemo u radno okruženje u kojem se neguje zajedništvo, sloboda da stvaramo i gde se slave uspesi. Otvoreni smo prema novim idejama, jer izazove vidimo kao priliku za učenje i razvoj. Kada si deo našeg tima onda uvek imaš nekoga koga možeš da pitaš kako i zašto. Mi smo Banka za sve one svakodnevne, male i velike stvari. Pomažemo ljudima da sanjaju velike snove, postižu više, ispunjavaju svoja nadanja i razvijaju svoje biznise. Ponosni smo što dugi niz godina kroz volontiranje, finansijsku edukaciju, podršku kulturi i umetnosti, startapima i socijalnim preduzećima, pojedincima i zajednici u celini pokrećemo promene koje menjaju svet na bolje. Upravo u tome što smo drugačiji, leži naša snaga. Budi i Ti deo tima koji te podržava, inspiriše i daje slobodu da budeš ono što jesi. #verujusebe 3.2 80% Menadžment kompanije 2.6 Beneficije 3.4 Balans karijere i privatnog života 3 Timska atmosfera 4.2 Zadovoljstvo projektima 3.6 Mogućnost napredovanja 3.4 Iskustvo o radu Iskustvo 20.11.2025 1 Ne preporučuje Business Analyst Prethodno zaposlen/a na neodređeno Manje od jedne godine Pozitivno Privatno zdrastveno osiguranje. Zamerke Los menadžment, ljudi na višim pozicijama bez znanja, velik nivo bezobrazluka. Traže puno znanja a malo razumevanja, previše odgovornosti na ljudima nižeg senioriteta, prevelik pritisak, toksična atmosfera, napreduju ljudi samo koji imaju vezu sa nadređenima. Moj savet nikad u ovu banku kročiti ako ne želite da se razbolite, pošten hleb je bolje zarađujem i u pekari nego na ovom groblju. Nema rada od kuće iako kažu da ima. Godišnji bonus 2% znaci 2000 din na juniorsku platu što znači ništa. Korisno? 14 Pročitaj sva iskustva o kompaniji Data Science Engineer 2 plate 675 € Prosečna neto plata min 600 Prosek i medijana 675 max 750 IT Specialist 2 plate 1.650 € Prosečna neto plata min 1.300 Prosek i medijana 1.650 max 2.000 IT Project Manager 4 plate 2.131 € Prosečna neto plata min 1.547 medijana 2.189 prosek 2.131 max 2.600 IT Help Desk / Support 2 plate 1.515 € Prosečna neto plata min 630 Prosek i medijana 1.515 max 2.400 Business Analyst 1 plata 8 € /satnica Prosečna satnica min 8 Prosek i medijana 8 max 8 QA Specialist 2 plate 1.035 € Prosečna neto plata min 370 Prosek i medijana 1.035 max 1.700 Full stack developer 1 plata 2.000 € Prosečna neto plata min 2.000 Prosek i medijana 2.000 max 2.000 Business Analyst 2 plate 900 € Prosečna neto plata min 900 Prosek i medijana 900 max 900 Dobrovoljno zdravstveno osiguranje Edukacija, profesionalni razvoj Porodica i roditeljstvo Fleksibilno radno vreme Rad od kuće Nagrade, bonusi, pokloni Pogledaj profil kompanije Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protecte",
-   "first_seen": "2026-11-27T22:10:25+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-snowflake-solution-engineering-manager-expansion",
-   "title": "Solution Engineering Manager (Expansion)",
-   "company": "Snowflake",
-   "location": "Europe Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineering-manager-expansion",
-   "summary": "Headquarters: DE-Germany-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impac",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-coder-technologies-inc-staff-solutions-engineer-us-east",
-   "title": "Staff Solutions Engineer (US East)",
-   "company": "Coder Technologies Inc.",
-   "location": "USA Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-staff-solutions-engineer-us-east",
-   "summary": "Headquarters: United States Coder is hiring a Staff Solutions Engineer to support our growing customer base. Your deep platform engineering and AI development knowledge, helps enterprises remove friction from coding, and keeps developers in flow. You partner with Account Executives, and Global 2000 prospects, to verify proper fit and value of Coder solutions for human and agentic development. Toge",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-27T22:10:25+00:00"
-  },
-  {
-   "source": "infostud",
-   "id": "769095",
-   "title": "Senior Data Engineer - Tieto Banktech",
-   "company": "Tieto DOO",
-   "location": "Beograd | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [
-    "Programiranje"
-   ],
-   "posted": "2026-11-27",
-   "expires": "12.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/senior-data-engineer-tieto-banktech/tieto-doo/769095",
-   "summary": "The Senior Data Engineer will build and operate production grade data products and pipelines on an Azure Databricks Lakehouse to deliver trusted analytics ready datasets. The role focuses on modernizing pipelines, implementing governance and optimizing Spark and SQL workloads to provide reliable scalable data for business and technical consumers.",
-   "matched": [
-    "data engineer",
-    "databricks",
-    "spark",
-    "data platform",
-    "it support"
-   ],
-   "first_seen": "2026-11-27T09:48:33+00:00",
-   "details": "O poslodavcu Senior Data Engineer - Tieto Banktech At Tieto Banktech, we power some of the Nordics' most trusted banking systems with secure, reliable and scalable solutions. We are on an exciting transformation journey, with data, cloud and AI becoming increasingly important foundations for our future products and services. We are looking for a Senior Data Engineer to create and evolve high-quality data products for our business and technical consumers. You will work closely with the Senior Data Architect, Data Engineers, Platform Engineers, analysts, product teams and domain experts to turn business needs into trusted, usable data. This is a software engineering role: you will build modular,‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ reusable, testable and maintainable solutions, not just one-off pipelines or notebooks. Our ambition is to establish a modern, scalable and governed Lakehouse using Azure Databricks, Apache Spark and Delta Lake. The Data Architect will define the target architecture and shared principles; you will help assess and modernize existing solutions, shape those patterns, and put them into practice by designing, building and operating data products on the platform. What you will do: Design and build data products Work with business stakeholders, analysts and data consumers to understand needs and shape useful data products. Partner with the Data Architect and development teams to assess existing pipelines and data products, identify improvements and deliver practical modernization incrementally. Build reliable data pipelines and curated datasets on Azure Databricks using Apache Spark, Python and SQL. Develop ingestion and transformation patterns for batch and, where needed, streaming and near-real-time data. Apply appropriate data modeling and Lakehouse layering patterns, including Bronze, Silver and Gold where they fit the use case. Apply suitable Databricks processing and serving patterns for the workload and build secure data sharing solutions for consumers within and across platforms. Design data products with clear purpose, ownership, documentation, interfaces and consumer expectations. Write clean, modular and reusable code; apply suitable design patterns, code reviews‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ and documentation to support long-term maintainability. Build automated tests and debugging practices into development so changes are testable and issues can be diagnosed efficiently. Reference: TILorEbnrMvcOQ Deliver trusted, governed data Implement data quality checks, validation, reconciliation and automated tests throughout the data lifecycle. Apply data contracts and manage schema evolution so changes are understood and safe for consumers. Use Databricks Unity Catalog to implement and maintain cataloging, lineage, classification and access controls in collaboration with the Data Architect and governance stakeholders. Protect sensitive financial and personal information by following privacy, security and compliance requirements. Make data products discoverable and understandable through clear metadata and documentation. Operate and improve solutions Deploy, orchestrate and operate production-grade data pipelines, with monitoring, alerting, error handling and recovery practices. Use the tools best suited to the solution rather than relying on one prescribed orchestration product. Troubleshoot data and pipeline issues, improve reliability, and support the ongoing needs of data product consumers. Diagnose"
-  },
-  {
-   "source": "infostud",
-   "id": "769092",
-   "title": "Senior Full Stack Web Developer",
-   "company": "CETIN d.o.o.",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "PHP",
-    "MySQL",
-    "Linux",
-    "JavaScript",
-    "CSS",
-    "HTML5",
-    "NoSQL",
-    "Git",
-    "Docker",
-    "PostgreSQL",
-    "Redis",
-    "CSS3",
-    "SCRUM",
-    "Programiranje",
-    "Laravel",
-    "MongoDB",
-    "Vue.js",
-    "Agile",
-    "RESTful",
-    "LESS"
-   ],
-   "posted": "2026-11-27",
-   "expires": "11.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/senior-full-stack-web-developer/cetin-doo/769092",
-   "summary": "Senior full stack engineer to design and evolve scalable web applications and architecture that operate reliably in production. The role focuses on building backend services and APIs, optimizing database schemas, owning deployments and mentoring engineers to raise team delivery quality.",
-   "matched": [
-    "data engineer",
-    "backend",
-    "linux",
-    "it support"
-   ],
-   "first_seen": "2026-11-27T09:48:33+00:00",
-   "details": "O poslodavcu Senior Full Stack Web Developer About US: CETIN is a service provider for the digital business ecosystem, delivering connectivity, data center, cloud, and cybersecurity services. As a leading national and international interconnection hub in the CEE region, CETIN holds a unique position in the Serbian market.‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ Born in telecom, with deep engineering expertise, the company provides secure, reliable, and high‑availability infrastructure for businesses whose operations depend on performance, resilience, and trust. With all services internally developed and validated, CETIN ensures proven quality, scalability, and operational excellence, enabling partners and customers to focus on their core business while digital ecosystems connect, scale, and grow across the region. CETIN offers an environment for people so they can grow, continually learn, and build deep expertise, while being respected and supported to do their best. Join us and build your‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ expertise by working on meaningful projects and complex and large‑scale systems. KEY RESPONSIBILITIES: Design, develop, and maintain web applications in line with business requirements Contribute to system architecture and technical decision-making for new and existing solutions Design, optimize, and maintain relational database schemas and queries Build and maintain backend services and RESTful APIs Build and refine user interfaces Conduct code reviews and help define coding standards and version control best practices Own deployments and contribute to CI/CD processes and release management Troubleshoot production issues and deliver fixes backed by appropriate automated tests Mentor less experienced developers and share knowledge across‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ the team Take part in agile (Scrum/Kanban) ceremonies, including planning, estimation, and retrospectives AI assisted coding (“vibe” coding, agentic coding, agentic engineering) Reference: TILorEbnrMvcOQ REQUIRED QUALIFICATIONS AND SKILLS: Experience: 5+ years of professional full-stack web development, including experience on production systems at scale Backend: Strong proficiency in PHP 8.2+ and object-oriented programming, with solid knowledge of design patterns and SOLID principles Framework: Strong proficiency in Laravel (routing, Eloquent, middleware, service providers, queues, events, scheduling) Architecture: Proven experience designing application architecture and making technical trade-off decisions Database: Strong proficiency in MySQL, including relational schema design, indexing, and query optimization Admin UI: Solid experience with Filament and‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ Livewire Frontend: Proficiency in HTML5, CSS3 and Tailwind CSS; solid experience with vanilla JavaScript and Alpine.js Testing: Experience writing automated tests with PHPUnit or Pest Deployment: Experience with CI/CD pipelines, Linux server environments, and deploying Laravel applications Version control: Proficiency with Git and collaborative branching workflows (e.g. Git Flow, trunk-based) Soft skills: Strong communication in Serbian and English, ownership mindset, team collaboration, and a problem-solving orientation NICE TO HAVE: Knowledge of or experience in the telecommunications industry (e.g. billing systems, OSS/BSS, network provisioning) Experience with agentic programming (skills, artifacts, agents design) Experience with PostgreSQL "
-  },
-  {
-   "source": "infostud",
-   "id": "769057",
-   "title": "Software Engineering Intern – PHP/LAMP",
-   "company": "eKapija.com d.o.o.",
-   "location": "Beograd | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [
-    "PHP",
-    "SQL",
-    "CSS",
-    "LAMP",
-    "Prakse",
-    "AI/ML"
-   ],
-   "posted": "2026-11-27",
-   "expires": "27.12.2026",
-   "salary": "neto 50.000 - 60.000 RSD (mesečno) ",
-   "url": "https://poslovi.infostud.com/posao/software-engineering-intern-php-lamp/ekapijacom-doo/769057",
-   "summary": "This six month paid internship provides hands-on LAMP backend experience and training to become a Junior Software Engineer. The intern will contribute code, map platform architecture, and document core features while learning under direct senior mentorship.",
-   "matched": [
-    "data engineer",
-    "backend",
-    "sql",
-    "data platform",
-    "junior"
-   ],
-   "first_seen": "2026-11-27T09:48:33+00:00",
-   "details": "O poslodavcu Founded in 2005, eKapija is the leading B2B portal and investment platform across Serbia, Bosnia and Herzegovina, and Montenegro. Under the motto \"The Daily Habit of the Successful,\" we provide over 20,000 decisionmakers with daily business intelligence, tender alerts, and a database of 430,000+ companies in local languages, English, and German. As we continue growing our digital platform, we are offering a paid internship for an‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ aspiring developer ready to kick-start their career in IT. Software Engineering Intern – PHP/LAMP (Paid Internship) We are offering a 6-month paid internship designed as a practical learning experience and a pathway into a Junior Software Engineer role. You will work alongside your mentor (Senior SW Engineer), getting hands-on exposure to how a high-traffic web portal is built, maintained, and improved. This role is ideal for someone who likes taking initiative. You will have clear direction, learning milestones, and regular code reviews, along with the freedom to explore the codebase and tackle tasks proactively. What We’re Looking For Essential Good hands-on experience with PHP (through university coursework, personal projects, or previous practice) and a solid grasp of backend web fundamentals. Proactive and curious—you take initiative, enjoy researching‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ solutions on your own first, and make the most of independent learning time. Basic familiarity with how web applications work (HTML, CSS, SQL, HTTP) and a general understanding of Agile development. Strong curiosity and willingness to learn modern AI-assisted development tools to boost your learning curve and productivity. Good problem-solving instincts and an interest in dissecting how complex systems work. Good communication skills and a commitment to learning how to write clean, reliable code. Reference: TILorEbnrMvcOQ Nice to Have Currently enrolled in (final year) or recently graduated from a Bachelor’s or Master’s program in Computer Science, Software Engineering, or a related field. Any prior familiarity with the broader LAMP stack (Linux, Apache, MySQL), Java, or version control tools like Git. What You’ll Do Investigate how the eKapija portal is‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ structured under the hood and map out how its components and modules work together. Practice writing quality code by building small new features and updating existing ones, guided by regular code reviews. Learn how to use AI coding assistants to explore the codebase, research solutions, generate and refactor code, spot potential security vulnerabilities, write tests, and speed up debugging and documentation. Create architectural diagrams and write clear documentation for core platform features as part of your onboarding. Dive into our database structure, practice writing queries, and assist with basic performance optimization tasks. What You’ll Learn Gain practical exposure to the LAMP stack (Linux, Apache, MySQL, PHP) in a live production environment, with opportunities to explore Java and other ecosystem‌​⁠​‍​​‍⁠‍‍​‍‍⁠​‌​‌‍⁠‍‌⁠‍‍⁠​⁠​‍⁠⁠‌⁠​​⁠‍‌ technologies. Learn how to use AI tools effectively as a daily co-pilot to research faster, catch potential security flaws early, and solve technical hurdles independently. Understand how large-scale business data is structured, queried, and optimized for performance. See firsthand how a real web product is planned, built, tested, and m"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-fivetran-resident-solution-architect",
-   "title": "Resident Solution Architect",
-   "company": "Fivetran",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-27",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/fivetran-resident-solution-architect",
-   "summary": "Headquarters: Remote, Colorado, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day ",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-27T09:48:33+00:00"
   }
  ]
 }
