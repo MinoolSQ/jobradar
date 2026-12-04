@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T09:15:02+00:00",
+ "generated_at": "2026-12-04T08:19:39+00:00",
  "window_days": 3,
- "cutoff": "2026-11-30",
- "count": 51,
- "new_count": 14,
+ "cutoff": "2026-12-01",
+ "count": 56,
+ "new_count": 20,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,27 +12,27 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 15,
+   "vraceno": 16,
    "strane": 1,
    "stop": "kraj"
   },
   "data inzenjer": {
-   "vraceno": 4,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 17,
+   "vraceno": 22,
    "strane": 1,
    "stop": "kraj"
   },
   "etl": {
-   "vraceno": 1,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "databricks": {
-   "vraceno": 2,
+   "vraceno": 1,
    "strane": 1,
    "stop": "kraj"
   },
@@ -57,17 +57,17 @@
    "stop": "kraj"
   },
   "aws": {
-   "vraceno": 3,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 11,
+   "vraceno": 12,
    "strane": 1,
    "stop": "kraj"
   },
   "kubernetes": {
-   "vraceno": 2,
+   "vraceno": 1,
    "strane": 1,
    "stop": "kraj"
   },
@@ -82,28 +82,28 @@
    "stop": "kraj"
   },
   "devops": {
-   "vraceno": 2,
+   "vraceno": 1,
    "strane": 1,
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 8,
+   "vraceno": 9,
    "strane": 1,
    "stop": "kraj"
   },
   "cloud": {
-   "vraceno": 5,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "linux": {
    "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
+  "linux": {
+   "vraceno": 4,
+   "strane": 1,
+   "stop": "kraj"
+  },
   "it tehnicar": {
-   "vraceno": 34,
-   "strane": 2,
+   "vraceno": 25,
+   "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
@@ -112,32 +112,32 @@
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 67,
+   "vraceno": 69,
    "strane": 3,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 126,
-   "strane": 5,
+   "vraceno": 110,
+   "strane": 4,
    "stop": "kraj"
   },
   "help desk": {
-   "vraceno": 5,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 23,
+   "vraceno": 25,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 62,
-   "strane": 3,
+   "vraceno": 57,
+   "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 10,
+   "vraceno": 7,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,453 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 82,
+   "vraceno": 76,
    "strane": 3,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "769964",
+   "title": "Administrator poslovne aplikacije",
+   "company": "Asip Prevent d.o.o.",
+   "location": "Novi Sad",
+   "remote": false,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-03",
+   "expires": "18.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/administrator-poslovne-aplikacije/asip-prevent-doo/769964",
+   "summary": "Pozicija je namenjena osobi koja će administrirati internu poslovnu aplikaciju i obezbediti tačnost podataka i pouzdano funkcionisanje sistema. Kandidat će pružati podršku korisnicima, učestvovati u testiranju i predlagati unapređenja koja će unaprediti poslovne procese.",
+   "matched": [
+    "podaci",
+    "sistem administrator",
+    "administrator",
+    "it podrska"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00",
+   "details": "O poslodavcu ASIP Prevent je vodeća kompanija u oblasti HSE usluga. Osnovana 2013. godine, danas posluje u 11 gradova širom Srbije i okuplja više od 150 zaposlenih, uz kontinuirani rast i razvoj. Prepoznatljiva je po profesionalnosti, ali i toplini i posvećenosti svojim zaposlenima. O kulturi razvoja najbolje svedoči činjenica⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ da su gotovo svi menadžeri napredovali sa operativnih pozicija, kao i kontinuirano ulaganje u edukaciju zaposlenih, modernizaciju procesa i inovacije koje unapređuju poslovanje. Kako bismo podržali dalji rast kompanije kroz digitalizaciju, tražimo osobu koja dobro razume poslovne procese i ume da ih podrži kroz administraciju poslovnog softvera i podršku kolegama u njegovom korišćenju. Tvoj radni dan na ovoj poziciji Radićeš na novoj, interno razvijenoj aplikaciji koja objedinjuje funkcionalnosti ERP, DMS i CRM sistema. Tvoj glavni zadatak biće da detaljno upoznaš njene funkcionalnosti⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ i poslovnu logiku, preuzmeš administraciju i doprineseš pouzdanom radu sistema kroz pomaganje korisnicima u rešavanju problema. Konkretnije, tvoje odgovornosti će biti: Administracija aplikacije: upravljanje korisničkim nalozima i pravima pristupa, održavanje šifarnika, šablona i podešavanja. Kontrola kvaliteta i usklađenosti podataka, analiza složenijih nepravilnosti i sprovođenje ili koordinacija ispravki. Pružanje podrške korisnicima, od utvrđivanja uzroka problema do rešavanja ili eskalacije razvojnom timu. Učešće u testiranju novih funkcionalnosti i proveri rada aplikacije nakon puštanja izmena. Obuka korisnika i održavanje korisničkih uputstava i baze znanja. Predlaganje unapređenja aplikacije i poslovnih procesa na osnovu potreba korisnika i uočenih problema. Reference: 8AebWshotX-jPw Kakvo iskustvo i znanje⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ očekujemo? Najmanje tri godine iskustva u administraciji poslovnih sistema (ERP, DMS, CRM) i aplikativnoj podršci; Razumevanje poslovnih procesa i razvoja softvera, uz iskustvo u konfiguraciji aplikacija, upravljanju pristupima i podacima; Napredno poznavanje Excela, rad sa ticketing sistemima i alatima za udaljenu podršku (Atera, AnyDesk); Poznavanje SQL-a za analizu podataka i kreiranje procedura za izveštavanje; Iskustvo u postavljanju API servisa i testiranju zahteva kroz Postman i CLI alate. Dodatnu prednost predstavljaju iskustvo u uvođenju i testiranju poslovnog softvera i obuci korisnika, kao i poznavanje⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ alata za izveštavanje, automatizaciju i analitiku (Power BI, n8n, PostHog). Šta nudimo? Priliku da od ranih faza učestvuješ u uvođenju, unapređenju i razvoju poslovne aplikacije. Hibridni model rada, uz dolazak u kancelariju tokom početnog perioda radi upoznavanja aplikacije, procesa i tima. Radno vreme od 7.30 do 15.30. „Happy Friday“ – skraćeno radno vreme svakog drugog petka. Obezbeđen prevoz od kuće do posla i nazad. Mogućnost stručnog usavršavanja kroz obuke i konferencije. Privatno zdravstveno osiguranje i dva dodatna slobodna dana godišnje. Proces selekcije smo organizovali u tri koraka: Prijavi se putem Infostuda; Online procena i prvi krug intervjua - Ako uđeš u uži izbor, pozvaćemo⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ te da popuniš onlajn testove, a zatim ćemo se bolje upoznati i kroz onlajn intervju; Razgovor uživo sa CTO-om i direktorom sektora podrške - Ukoliko prođeš prethodnu fazu, sledi prilika da detaljnije upoznaš poziciju, tim i izazo"
+  },
+  {
+   "source": "infostud",
+   "id": "770010",
+   "title": "Data Engineer Intern",
+   "company": "Robert Bosch d.o.o.",
+   "location": "Šimanovci",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Prakse",
+    "BI"
+   ],
+   "posted": "2026-12-04",
+   "expires": "19.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/data-engineer-intern/robert-bosch-doo/770010",
+   "summary": "Praksa Data Engineer ima cilj da podrži razvoj izveštavanja i automatizacije kroz pripremu podataka i razvoj Power BI rešenja. Kandidat će unapređivati podatke, testirati rešenja i istraživati AI pristupe kako bi pojednostavio procese i omogućio bolju analitiku.",
+   "matched": [
+    "data engineer",
+    "it support"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00",
+   "details": "O poslodavcu Do you want to shape beneficial technologies with your ideas? If so, join us as Data Engineer Intern Job Description Supporting the development and improvement of Power BI reports and dashboards Supporting the development and testing of business applications⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and automated workflows Exploring and supporting AI-based solutions and AI agents for relevant business processes Supporting data preparation, transformation and integration for reporting and digital solutions Identifying opportunities to simplify and automate existing processes Testing, documenting and continuously improving developed solutions Supporting MCR-related project and budget data management activities when needed Reference: 8AebWshotX-jPw Qualification Bachelor’s degree completed or currently in the final stage of studies, preferably in IT, Computer Science, Software Engineering,⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ Information Systems, Automation or a related technical field Strong interest in digitalization, data analytics, application development, automation and AI Basic understanding of programming and working with data Independent, structured and reliable way of working Availability for stable and continuous engagement Good English skills Ability to present at least one relevant university, internship or personal project demonstrating practical experience with data, software development, analytics, automation or AI Benefits The help of⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ a mentor that will guide you through your own projects Experienced colleagues and an international environment that will help you grow your knowledge and skills Being part of a great team that will challenge you personally and professionally Paid full-time internship with flexible working hours, so you can be on track with faculty activities Free lunch at the canteen and organized transportation Access to the latest tools⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and technology from the market At our location in Pećinci, we develop, test and produce wiper systems, wiper motors and arms, as well as comfort actuators. For more than a decade, we have been providing a wide range of products to our customers, with a clear view, regardless of the weather conditions. Our goal is to create smart solutions and bring safety and⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ comfort to people's lives. Interested? Get ready to Start #LikeA Bosch If you believe this internship is made for you, please send your CV in English using the Apply button. It will be a pleasure to meet you. Only shortlisted candidates will be contacted. Bosch Srbija Bosch Grupa Grupa Bosch je vodeći dobavljač tehnologija i usluga. Zapošljava oko 412.400 saradnika širom sveta (od 31. decembra 2025. godine). Grupa Bosch sastoji se od firme Robert Bosch GmbH i oko 470 filijala i regionalnih društava u oko 60 zemalja. Delatnost kompanije podeljena je u četiri poslovna sektora: Mobility, Industrial Technology, Consumer Goods, i Energy and Building Technology. Strateški cilj Bosch grupe je da otkriva tehnologije za povezan život i da poboljšava kvalitet… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"Na kojoj poziciji radiš i šta sve tvoja pozicija obuhvata? Trenutno sam na praktikantskoj poziciji Supply and Demand Planner Intern. Moj posao se najviše zasniva na podršci ostalim planerima i…\" Pročitajte celo iskustvo Beneficije Edukacija, profesionalni razvoj Organizovan"
+  },
+  {
+   "source": "infostud",
+   "id": "769961",
+   "title": "Database Admin III",
+   "company": "IGT D&B d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "SQL",
+    "Oracle",
+    "Sistemska administracija"
+   ],
+   "posted": "2026-12-03",
+   "expires": "02.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/database-admin-iii/igt-d-b-doo/769961",
+   "summary": "The Database Administrator ensures reliability performance and availability of enterprise Oracle databases that support Sports Betting systems. The role focuses on installation configuration tuning backup and recovery while collaborating with development and infrastructure teams to maintain high availability and security.",
+   "matched": [
+    "sql",
+    "administrator",
+    "it support"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00",
+   "details": "O poslodavcu Your growth matters. At IGT, we're building a culture where people Innovate with Purpose, Compete Intensely & Win, Lead with Heart, Make It Matter, and Create Value. Grow your⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ career while helping shape what's next. Build what's next at IGT. Position Overview Join our Database Administration team and play a key role in managing and supporting Oracle database environments that power business-critical systems across our Sports Betting department. As a Database Administrator, you will be responsible for the installation, configuration, maintenance, monitoring,⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and performance optimization of Oracle databases throughout their lifecycle, from development environments to high-availability production systems. In this role, you will collaborate closely with software developers, project managers, and infrastructure teams to ensure database reliability, security, and optimal performance. You will have the opportunity to work on complex enterprise-scale Oracle environments, contribute⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ to performance tuning initiatives, participate in backup and recovery processes, and support the continuous improvement of database operations. Responsibilities Oracle software installation, setup, and upgrades; Provide day-to-day database administration, maintenance, monitoring, and operational support across all environments; Monitor and maintain database performance, availability, and security; Manage Oracle RMAN backup and recovery processes; Collaborate with development teams on⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ performance tuning and issue resolution; Work closely with network and system administrators to support infrastructure-related activities. Reference: 8AebWshotX-jPw Qualifications University degree (ETF, PMF, or FON preferred) or equivalent professional experience; Hands-on experience installing, configuring, and administering Oracle databases; Good knowledge of operating systems; Strong verbal and written communication skills in English; Strong analytical, technical, and problem-solving skills; Ability to identify⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and resolve issues efficiently while following Oracle best practices. Preferred Qualifications 4+ years of experience as an Oracle DBA in a corporate environment; Experience supporting high-availability database environments and strategies. IGT is a global leader in gaming. We deliver entertaining and responsible gaming experiences for players across global channels and regulated segments through gaming machines, sports betting and digital. Leveraging a wealth of compelling content, substantial investment in innovation, player… Više o poslodavcu Više o poslodavcu na HelloWorld Beneficije Flexible working hours Private health insurance Family & Parenthood Health and wellbeing Work equipment provided Work from home Team building Education, professional development Mentorship program Remote work Trainings, courses, conferences Awards, bonuses, gifts Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pol"
+  },
+  {
+   "source": "infostud",
+   "id": "769904",
+   "title": "Game Mathematician",
+   "company": "IGT D&B d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "C#",
+    "C++",
+    "Python",
+    "C"
+   ],
+   "posted": "2026-12-03",
+   "expires": "02.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/game-mathematician/igt-d-b-doo/769904",
+   "summary": "This role develops and validates game math logic to ensure accurate and compliant payout behavior across assigned markets. The mathematician codes math into engines analyzes results and collaborates with cross functional teams to deliver market ready games.",
+   "matched": [
+    "python",
+    "data engineer",
+    "it support"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00",
+   "details": "O poslodavcu Your growth matters. At IGT, we're building a culture where people Innovate with Purpose, Compete Intensely & Win, Lead with Heart, Make It Matter, and Create Value. Grow your career while helping shape what's next. Build what's next at IGT. Description: Game mathematicians are responsible for developing, coding, and iterating on math game logic for game project initiatives. Projects may include new game creation or adapt game math logic to assigned market for conversions. Game math logic must⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ ultimately conform to quality, regulatory, and jurisdictional requirements in addition to the overall design vision for the game, set by the Producer. This role works on a cross-functional game development team including Producers, Project Managers, Graphic Artists, Software Developers, Technical Artists, Test Engineers, and, occasionally, 3rd party contractors. Game mathematicians are expected to calculate and/or simulate the expected payout of games and collaborate with other Mathematicians, Software Developers, Test Engineers, and Producers to identify sources of deviations in payout results. Central to the position is the mathematician’s ability to build collaborative relationships and drive results. Essential Functions: Develop and write game math logic including coding integration into math engine with mentor oversight. Adapt game logic to assigned market for conversions by collaboration with other mathematicians and/or review of original game math logic. Data analytics through use of statistical tools and techniques to analyze field data, identify optimal game features, and leverage process control. Contribute to the⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ independent game verification or peer review processes including calculation programs and/or simulations to verify accuracy of game logic. Thoroughly document game math logic and maintain it in designated location throughout the game development process. Communicate the game math logic to the software development team prior to development start of new games by hand-off meetings and documentation/reports. Field and address customer requests and concerns related to game function and math logic. Thoroughly seek out support, feedback, best practices, and market insights from mathematician team members and others involved in the game development process. Provide support to higher-level game mathematician team members with project development of math for low to moderate complexity game products to assigned market(s) to strengthen knowledge. Stay relevant to the market and industry by researching and playing games. Successful completion & launch of games to assigned markets. Support and learn payout tuning based on producer design vision and instruction. Reference: 8AebWshotX-jPw Skills Development: Business & Role Learning the game mathematician role & responsibilities through discussions with⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ other mathematicians and asking questions of mentor. Learning the game development process and how tasks of game mathematicians integrate into the process. Learning IGT product lines. Learning math engines that integrate game math logic into the end-user game. Technical Developing an understanding of game design theory. Strengthening skill set in relevant programming language. Developing proficiency in data analytics and MS Excel. Soft Skills Identify key factors that determine prioritization of project assignment"
+  },
+  {
+   "source": "infostud",
+   "id": "769948",
+   "title": "IT Security Expert",
+   "company": "Yettel Bank AD",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "Linux",
+    "VPN",
+    "QA",
+    "Sistemska administracija",
+    "Hardware"
+   ],
+   "posted": "2026-12-03",
+   "expires": "18.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-security-expert/yettel-bank-ad/769948",
+   "summary": "This role protects customer data transactions and banking services by developing and operating security controls across networks systems and applications. The specialist will reduce risk through risk assessments cryptography SIEM monitoring penetration testing and incident response.",
+   "matched": [
+    "data platform",
+    "linux",
+    "it support"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00",
+   "details": "O poslodavcu Digital banking moves fast. Security has to move faster. Join us as an IT Security Expert Building the bank of the future means protecting much more than systems. It means protecting customer data, transactions, trust and the services people rely on every day. As an IT Security Expert , you will work across operational security, network protection, risk analysis, cryptography, penetration testing and incident management. We are looking for someone who takes ownership, thinks critically and is ready to⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ dig deeper when something does not look right. What will you do? Risk & Security Management Participate in IT security risk assessments; Recommend corrective and preventive measures and monitor their implementation; Define security requirements for new projects and provide security guidance to architects and developers; Monitor security trends and recommend new measures, technologies and improvements; Review exceptions to security controls and assess the associated risks. Reference: 8AebWshotX-jPw Cryptography & PKI Manage PKI activities within the Bank, including issuing, registering and archiving user and server certificates; Support employees with certificate issuance and installation; Recommend appropriate cryptographic methods, including encryption, hashing and electronic signatures; Contribute to identity and access management activities. Operational Security & SIEM Design and implement security systems and technologies; Monitor and analyse network traffic to identify potential internal and external threats; Monitor and protect security infrastructure, including firewalls, VPN, Wi-Fi, RADIUS, MDM and Group Policy; Analyse security logs, network data and other indicators of compromise; Investigate security incidents and preserve relevant evidence; Analyse malware, recommend remediation and propose preventive measures; Review⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and approve access rights to production systems; Contribute to the continuous improvement of incident management processes. Penetration Testing & Vulnerability Management Perform security assessments and penetration testing; Verify remediation after identified vulnerabilities have been addressed; Identify security weaknesses across hardware, software, databases and network configurations; Assess the security of mobile platforms; Work with relevant teams to ensure identified security risks are properly remediated; Use vulnerability scanning solutions to identify and assess potential weaknesses. Compliance & Security Awareness Prepare documentation for internal and external audits; Monitor compliance with internal security requirements; Review security requirements within supplier and contractual documentation; Perform security control reviews; Propose updates to existing security policies and contribute to creating new ones; Participate in security awareness and employee training activities. What will help you succeed? University degree in a relevant field; At least 3 years of relevant professional experience; Proven professional experience as a Cyber Security Specialist, IT Security Specialist or in a similar role; Strong understanding of ISMS and IT security architecture; Strong knowledge of IT networks, cryptography⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and PKI; Practical experience with SIEM and security event analysis; Hands-on experience analysing large volumes of logs, network data and other attack artefacts; Exper"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138465",
+   "title": "Account Executive, Healthcare (BeLux)",
+   "company": "Everpure",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-02",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-healthcare-belux-everpure-1138465",
+   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-databricks-associate-forward-deployed-engineer-fde",
+   "title": "Associate Forward Deployed Engineer (FDE)",
+   "company": "Databricks",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-04",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde",
+   "summary": "Headquarters: Remote - Brazil; Sao Paulo, Brazil CSQ427R44 As an Associate Forward Deployed Engineer (FDE) at Databricks, you'll be in a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. You'll work directly with enterprise customers to build and productionize Data & AI solutions on the Databricks platform. This early-career role is ideal",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "769864",
+   "title": "Engineering Manager - Data API",
+   "company": "Supabase",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sql",
+    "rest"
+   ],
+   "posted": "2026-12-03",
+   "expires": "18.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Engineering-Manager-Data-API/Supabase/769864",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 18.12.2026. SQL REST Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Engineering Manager - Data API Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Engineering Manager - Data API Supabase Inostranstvo | Rad od kuće 18.12.2026. SQL REST senior About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for an Engineering Manager to lead the Data APIs team at Supabase. The Data API builds a REST API from your Postgres schema. It is built on PostgREST, an open source project, and it updates as the schema changes. Each request becomes a single SQL statement, and Postgres roles, grants and Row Level Security decide what each caller can read and write. Requests pass through an API gateway with key authentication. The team works on how these requests are routed, authenticated and run, and on contributing to PostgREST upstream. The API must stay fast and predictable for every kind of schema, from small projects to large ones. Because the API sits in front of the customer’s database, a change here can affect how every app reads and writes its data. The Engineering Manager is a people, delivery and technical role. We don’t expect you to write production code. We do expect you to join design discussions and help set the bar for engineering quality, testing and operations. You will lead experienced engineers who hold strong technical opinions. You will work with Product, Design and other engineering teams, such as Auth and Platform, on how developers reach their data. You will shape how the team plans, ships and responds to incidents. What You’ll Be Responsible For Team & People Build a healthy, high-trust team culture in a remote-first, globally distributed environment. Run 1:1s, performance management, career development, and onboarding for your direct reports. Handle people admin (leave, time off, etc.) for your team. Hiring Own the hiring plan for your team and act as Hiring Manager. First round of interviewer for all roles on the team. Partner with Talent Acquisition to source, interview, and close strong candidates. Contribute to headcount planning, org design, and the evolution of engineering leadership at Supabase. Delivery & Roadmap Own the team's roadmap and project management (Linear), driving accountability and clear milestones. Manage workflow intake and Slack triage. These are the team’s primary inboxes for cross-team requests. You decide what gets routed where, prioritized, or pushed back on. Own the team's weekly updates and keep stakeholders aligned without creating overhead. Organize effort against support tickets and maintain the team's SLO. Surface risks, dependencies, and tradeoffs early and clearly to leadership. Incident Commander Train as an Incident Commander. Drive coordination, resolution, and post-incident follow-up. Lead blameless post-incident reviews You Might Be a Good Fit If You We don’t expect anyone to have all of these. If you match most of them and the role interests you, we’d like to hear from you. Have 5+ years of engineering background, with enough depth to be credible with engineers building complex systems. Have 3+ years managing remote, globally distributed engineering teams that work asynchronously across time zones. Have managed a team that runs a critical, customer-facing service, and led it ",
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "769866",
+   "title": "Founding Engineer, AI and Geometry / CAD",
+   "company": "Clera",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "cad",
+    "python",
+    "3d",
+    "typescript"
+   ],
+   "posted": "2026-12-03",
+   "expires": "18.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Founding-Engineer-AI-and-Geometry-CAD/Clera/769866",
+   "summary": "Clera Inostranstvo, Inostranstvo | Rad od kuće 18.12.2026. CAD Python 3D TypeScript Junior global.searchSelectItemEvents = {\"769845\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_769845\",\"item_name\":\"Lead Software Engineer\",\"item_index\":0,\"item_brand\":\"Pollard Digital Solutions\",\"item_category\":\"Technical Lead\",\"item_category2\":\"Programiranje\",\"item_category3\":\"senior\",\"item_categor",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Founding Engineer, AI and Geometry / CAD Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Founding Engineer, AI and Geometry / CAD Clera Inostranstvo | Rad od kuće 18.12.2026. CAD Python 3D TypeScript junior About the Role Join an early-stage AI and AEC software team building a new BIM authoring tool designed for AI agents. You will help shape its geometry and data foundations, with the opportunity to grow into a technical leadership role. What You'll Do Build the geometry and data core of a new BIM authoring tool. Develop AI agents that plan and edit real building models. Create generative design capabilities that account for building codes and client constraints. What We're Looking For Professional experience shipping production software; one to two years may be suitable with a substantial track record of building projects independently. Hands-on experience with 3D geometry or CAD, such as geometry kernels, B-rep, meshes, CAD APIs, IFC, or Revit. Regular experience building with LLMs and AI agents as part of day-to-day engineering work. A generalist approach, with the ability to work across the stack and become productive in unfamiliar areas. Startup or founder experience, and interest in an early-stage environment. Fluent English. German is not required. Additional relevant experience includes technical leadership or architecture ownership, AEC or BIM software, Python, PyTorch, TypeScript, three.js, and generative or multimodal models for 3D or visual data. Compensation & Benefits Stock options are offered. Visa sponsorship is not available; candidates must be authorized to work in the EU, UK, or Switzerland without sponsorship. Location Fully remote in the United Kingdom, Switzerland, or elsewhere in Europe. Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. [email protected] :~# Helloworld.rs koristi kolačiće kako bi ti pružao najbolje korisničko iskustvo. Nastavkom korišćenja sajta smatraćemo da imamo saglasnost sa korišćenjem kolačića. Više o kolačićima možeš pročitati ovde . U redu Kontaktiraj nas Text... Ime E-mail Tema * Izaberi sa liste Problem pri slanju prijave za posao Problem sa registracijom ili loginom Odjava sa mejling liste Aktivacija ili deaktivacija korisničkog naloga Ostalo Poruka Pošalji Odustani Greška ... Ok Budi obavešten! Prati kompaniju i ne propusti nove važne informacije. Dobićeš email obaveštenje kada poslodavac objavi novi oglas za posao, kada neko podeli platu, iskustvo o radu ili sa intervjua. Prati Odustani Tvoj Infostud profil je spreman Jedan korak te deli do kreiranog profila. Završi popunjavanje",
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-anthropic-it-systems-engineer-client-platform-engineer-macos",
+   "title": "IT Systems Engineer, Client Platform Engineer, macOS",
+   "company": "Anthropic",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-04",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-macos",
+   "summary": "Headquarters: Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, an",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-sezzle-junior-software-engineer-argentina",
+   "title": "Junior Software Engineer (Argentina)",
+   "company": "Sezzle",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-04",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina",
+   "summary": "Headquarters: Argentina, Remote The salary range for this role is $1,500 - $2,700 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming pay",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-sezzle-junior-software-engineer-brazil",
+   "title": "Junior Software Engineer (Brazil)",
+   "company": "Sezzle",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-04",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil",
+   "summary": "Headquarters: Brazil, Remote The salary range for this role is $1,500 - $2,700 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming paymen",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-keeper-security-qa-analyst-keeper-app-backend-platform",
+   "title": "QA Analyst, Keeper App (Backend & Platform)",
+   "company": "Keeper Security",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-03",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
+   "summary": "Headquarters: Remote, US Keeper Security is hiring a talented QA Analyst to join our Keeper App team and focus on testing the backend systems that power Keeper’s enterprise applications, including EPM, Vault and Admin Console. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecur",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "769865",
+   "title": "Redteam Attack Researcher",
+   "company": "FAR.AI",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-03",
+   "expires": "18.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Redteam-Attack-Researcher/FAR.AI/769865",
+   "summary": "FAR.AI Inostranstvo, Inostranstvo | Rad od kuće 18.12.2026. Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Redteam Attack Researcher Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Redteam Attack Researcher FAR.AI Inostranstvo | Rad od kuće 18.12.2026. senior About Us FAR.AI is a non-profit AI research institute working to ensure advanced AI is safe and beneficial for everyone. Our mission is to facilitate breakthrough AI safety research, advance global understanding of AI risks and solutions, and foster a coordinated global response. Since our founding in July 2022, we've grown to 50+ staff , published 40+ academic papers , and convened leading AI safety events . Our work is recognized globally, with publications at premier venues such as NeurIPS, ICML including a Best Paper Honorable Mention in 2026 , and ICLR, and features in the Financial Times , Nature News , Wired Magazine and MIT Technology Review . We conduct pre-deployment testing on behalf of frontier developers such as OpenAI, independent evaluations for governments including the EU AI Office , and publish the AI Security Leaderboard based on our red-teaming expertise. We help steer and grow the AI safety field through developing research roadmaps with renowned researchers such as Yoshua Bengio; running FAR.Labs , an AI safety-focused co-working space in Berkeley housing 40+ members; and supporting the community through targeted grants to technical researchers. The Role You will personally break the most heavily defended frontier AI models, find universal jailbreaks, build the tools that scale these jailbreaks, and write reports with credible mitigations that frontier developers and AI Safety Institutes can act on. You will report to Edward Yee and Kellin Pelrine, who lead the Frontier Safety of FAR.AI . Why are we hiring for this role? Frontier AI safeguards keep getting stronger, so attacks that worked in the past stop working now. To keep finding new vulnerabilities and push frontier AI towards higher safety standards, we need fresh ideas from red-team attackers like you. You bring creativity and work alongside fellow red-team researchers; we provide tools and partnerships for you to turn ideas into real impact on frontier labs and safety institutes. The role starts as a contract, but we don't see it as a one-off: we hope to bring strong contractors on as long-term members of the team. Key Responsibilities Find universal or near-universal jailbreaks on heavily defended frontier models, adapting known attacks and inventing new techniques when known ones get patched Help build the tools that scale attacks: implement code to our automated testing toolkit Disclose vulnerabilities for real-world impact: rank findings by severity and universality, separate real failures from noise, and write short, exact reports with mitigations that frontier developers and AI Safety Institutes can act on Required Qualifications Hands-on experience breaking frontier models’ safeguards Ability to build attack harnesses and automation, in code that others can extend Judgment about importance of findings, and good communication of results Preferred Qualifications Published novel attack classes, in papers or well-known public disclosures Prior red-teaming/vulnerability disclosure work with frontier labs or AI Safety Institutes Depth in CBRN, cyber, agent or multimodal attacks Logistics You will be a contractor of FAR.AI , a 501(c)(3) nonprofit. Location : Remote globally Hours : Full-time (40 hours/week) Compensation: 40-60 USD per hour. Compensation is determined by",
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-keeper-security-sales-engineer-devops",
+   "title": "Sales Engineer, DevOps",
+   "company": "Keeper Security",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-04",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-devops",
+   "summary": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Sales Engineer, DevOps to join our B2B sales team. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is pub",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-reddit-senior-backend-engineer-compliance-engineering",
+   "title": "Senior Backend Engineer, Compliance Engineering",
+   "company": "Reddit",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-03",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering",
+   "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-ping-identity-senior-site-reliability-engineer",
+   "title": "Senior Site Reliability Engineer",
+   "company": "Ping Identity",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-04",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-site-reliability-engineer",
+   "summary": "Headquarters: Italy - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our ",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "769863",
+   "title": "Software Engineer - Storage",
+   "company": "Supabase",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "node",
+    "ios",
+    "aws",
+    "docker",
+    "postgresql",
+    "azure",
+    "typescript",
+    "cloud",
+    "kubernetes"
+   ],
+   "posted": "2026-12-03",
+   "expires": "18.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Software-Engineer-Storage/Supabase/769863",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 18.12.2026. Node Node.js iOS AWS Docker PostgreSQL Azure TypeScript Cloud Kubernetes Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Software Engineer - Storage Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Software Engineer - Storage Supabase Inostranstvo | Rad od kuće 18.12.2026. Node Node.js iOS AWS Docker PostgreSQL Azure TypeScript Cloud Kubernetes senior About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role Supabase Storage is a scalable and high performance object storage service and is one of our fastest growing services. The current landscape of tools for uploading, storing, processing and delivering assets is complicated. Developers are forced to think about regions, caching, codecs and security before they can start uploading anything. We are looking for engineers to solve this problem once and for all! You will be working across the entire stack - client libraries, CLI, CDN, the storage server and the deployment infrastructure. One day, you might focus on improving upload resilience in iOS applications; the next, you could be optimizing the S3 protocol for efficient retries or finding ways to accelerate upload processing. You will be contributing to both our open source server and upstream dependencies we use, like the TUS server . This role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that scale to millions. What You’ll Be Responsible For Improving our analytics bucket offering and improving the storage of open file formats like iceberg and ducklake Asset optimization to speed up delivery for websites and mobile applications Building out our edge network to speed up uploads and build features like automatic cache invalidation Improve the performance, observability, and reliability of our storage server Work with the frontend team to build a fast, powerful storage explorer Improve our APIs, client libraries and CLI to provide an exceptional end-to-end DX for our users Resolve escalated support issues, while also identifying and resolving systemic issues across the platform You Might Be a Good Fit If You Have 5+ years backend engineering experience of running Rust and Tokio in production Have experience with highly scalable, distributed systems Are comfortable with working across the stack - backend application development, some infrastructure work including deploying, monitoring and scaling the service Posses familiarity with observability tools (OpenTelemetry, Prometheus, Grafana) and performance tuning Have experience with production-grade PostgreSQL usage, including tuning and troubleshooting Demonstrate an ownership mentality: driving projects end-to-end Display empathy towards developer experience Nice-to-have Experience with TypeScript and Node.js Prior experience working on developer tools Solid knowledge of cloud infrastructure (AWS, GCP or Azure) and containerization (Docker, Kubernetes) Direct experience designing and operating large file upload/download pipelines at scale Deep, practical CDN integration and optimization knowledge Experience with image and video processing tools (sharp, dssim, ffmpeg), formats and codecs (AVIF, WebM, Brotli) is a plus Experience with the frontend ecosystem (Next.js, React, etc) is a plus What We Offer Fully Remote We hire globally. We believe you can do your best work from",
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138489",
+   "title": "Technical Senior Manager",
+   "company": "Coalfire",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-03",
+   "expires": null,
+   "salary": "98000-163000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-senior-manager-coalfire-1138489",
+   "summary": "About Coalfire Â Coalfire is on a mission to make the world a safer place by solving our clientsâ hardest cybersecurity challenges. We work at the cutting edge of technology to advise, assess, automate, and ultimately help companies navigate the ever-changing cybersecurity landscape. We are headquartered in Chicago, Illinois with offices across the U.S. and U.K., and we support clients around th",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138487",
+   "title": "Transformation and Change Management Consultant",
+   "company": "Crosslake Technologies",
+   "location": "UK Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-03",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-transformation-and-change-management-consultant-crosslake-technologies-1138487",
+   "summary": "(This role can be based from anywhere in Europe on a fully remote basis) Transformation and Change Management Practitioner Â What we believe Technology is no longer just an enabler of business strategy. It is the business strategy. And with AI reshaping how companies operate, compete and grow â while rapidly accelerating the pace of change â the stakes have never been higher. Our role Weâre ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-04T08:19:39+00:00"
+  },
   {
    "source": "infostud",
    "id": "769818",
@@ -879,48 +1320,6 @@
   },
   {
    "source": "remoteok",
-   "id": "remoteok-1138367",
-   "title": "Intermediate Backend Engineer",
-   "company": "GitLab",
-   "location": "Canada Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-30",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-02T04:47:06+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138368",
-   "title": "Manager, SMB Regional Sales",
-   "company": "GitLab",
-   "location": "EMEA",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-11-30",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-smb-regional-sales-gitlab-1138368",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-02T04:47:06+00:00"
-  },
-  {
-   "source": "remoteok",
    "id": "remoteok-1138378",
    "title": "Pipeline MSL, Immunology - French Speaking",
    "company": "AbbVie",
@@ -956,27 +1355,6 @@
    "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b",
    "matched": [
     "weworkremotely"
-   ],
-   "first_seen": "2026-12-02T04:47:06+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138366",
-   "title": "Senior District Manager",
-   "company": "Snowflake",
-   "location": "Europe",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-30",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-district-manager-snowflake-1138366",
-   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
-   "matched": [
-    "remoteok"
    ],
    "first_seen": "2026-12-02T04:47:06+00:00"
   },
@@ -1078,106 +1456,6 @@
    "first_seen": "2026-12-02T04:47:06+00:00"
   },
   {
-   "source": "infostud",
-   "id": "769229",
-   "title": "Data & Analytics Engineer (Databricks)",
-   "company": "Humans Here",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "SQL",
-    "Python",
-    "Programiranje",
-    "Cloud"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/data-analytics-engineer-databricks/humans-here/769229",
-   "summary": "This role exists to build and operate production Lakehouse data platforms that turn complex operational data into trusted consumption ready data products for long term client engagements in hospitality and travel. The senior engineer will lead pipeline engineering, platform governance and later analytical modelling while collaborating directly with client architecture and security teams.",
-   "matched": [
-    "python",
-    "data engineer",
-    "etl",
-    "databricks",
-    "sql",
-    "data platform",
-    "cloud"
-   ],
-   "first_seen": "2026-12-01T04:00:43+00:00",
-   "details": "O poslodavcu Work Model: Flexible hybrid (office or home, your choice) Experience Level: Senior (4+ years) About the Role At Humans Here, we are looking for an experienced Data & Analytics Engineer to lead the data work on two new, long-term client engagements, in hospitality and travel industries. At first, most of the work is engineering: building production pipelines and Databricks infrastructure that turn data​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ from complex operational systems into trusted, well-governed data products. Over time, the balance shifts toward analytics and fine-tuning: modelling, analysis, and insight on the platforms you've built. You'll join early and work directly with the clients' architecture, security, and business teams, alongside Vox Code colleagues on our other data projects. We're bringing in outside experience to strengthen the team, so your ideas on how we build and run data platforms will be heard. You'll work with Databricks, Unity Catalog, Delta Lake, Delta Sharing, and Microsoft SQL Server. Key Responsibilities Build and run production ingestion and transformation pipelines, from source extraction to curated, consumption-ready data products: incremental, scalable, and Lakehouse-based. Design data products and analytical models​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ with clear documentation, metadata, and ownership. Write and optimize complex SQL and PySpark transformations. Build in data quality and reconciliation controls, so source and target always agree and you can prove it. Set up secure data sharing with internal and external consumers, including access controls and consumer onboarding. Implement governance and security: permissions, service identities, data classification, and auditability. Orchestrate, schedule, and monitor pipelines across DEV, UAT, and Production, with solid failure handling and reprocessing. Work directly with the clients' security and architecture teams to take the platforms live. As the platforms mature, take on more analytics: data modelling, ad-hoc analysis, and insights for business stakeholders. Reference: DLivzw6aSRTyOA Requirements 4+ years in data engineering, analytics engineering, or data platform development. Strong SQL: complex​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ queries, CTEs, window functions, and query optimization. Hands-on production experience with Databricks or a comparable cloud data platform. Python for data work, particularly PySpark or Pandas. Solid ETL/ELT and incremental loading experience, plus analytical data modelling in a warehouse or Lakehouse. Experience running pipelines in production: scheduling, monitoring, troubleshooting, and chasing down data quality issues. Working knowledge of data governance, access control, and security in data platforms. Comfortable with a working day that overlaps US business hours (afternoon and evening CET). And the usual: you think clearly, write clearly in English, own what you ship, and can explain a row-count mismatch to a non-technical stakeholder without anyone panicking. Nice to Have Unity Catalog, Delta Sharing, Lakeflow / Delta Live Tables, or Databricks Workflows. Extracting​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ data from enterprise operational systems (ERP or similar), especially on Microsoft SQL Server. Analytics engineering practices: modular SQL, testing, documentation, and version control. CI/CD and infrastructure-as-code for data platforms (e.g. Databricks Asset Bundles, Terraform, Azure"
-  },
-  {
-   "source": "infostud",
-   "id": "769304",
-   "title": "KICKSTART - Application Support Specialist - Intern",
-   "company": "Yettel d.o.o.",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Podrška",
-    "Express"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/kickstart-application-support-specialist-intern/yettel-doo/769304",
-   "summary": "The intern will ensure smooth operation of business applications by providing first line support to users and resolving reported issues. The role requires close collaboration with development teams to maintain system availability, update data, and support testing of new functionalities.",
-   "matched": [
-    "data engineer",
-    "it support"
-   ],
-   "first_seen": "2026-12-01T04:00:43+00:00",
-   "details": "O poslodavcu As part of the KICKSTART internship, as an Application Support Intern, you will provide 1.5-line support for business application users. You will collaborate with business application users​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ (our colleagues) and development teams to ensure the smooth functioning of business processes. What we will expect from you: Providing support to first-line teams (our employees) in using business applications essential to their daily work; Resolving issues reported by business application users; Providing first-line teams with feedback on system operability and availability; Collaborating with​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ IT development teams to resolve reported tickets and identify potential business application improvements; Updating and administering data in systems related to new products, campaigns, and business rules, as well as maintaining customer data; Monitoring system performance and availability; Participating in testing newly developed system functionalities. Reference: DLivzw6aSRTyOA For a good start you will need: A university​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ degree (or be in your final year of studies) from the School of Electrical Engineering, Faculty of Mathematics; Faculty of Organizational Sciences – IT or a related program; Strong communication and teamwork skills; Analytical mindset; Interest in developing a career in IT support. Why we think you should apply: Paid 9-month internship with career development opportunities. Mobile phone and​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ tariff package with unlimited internet. Opportunity to participate in the business decision-making process of a large multinational company. An environment where you can freely express opinions and ideas, experiment with new AI tools, and inspire new ways of doing things. A unique and inspiring atmosphere full of talented people willing to share​​⁠​‍⁠‍​‍‍⁠⁠⁠​⁠⁠​​⁠‍‍‌‍‍‌​‍‌​‌‌​⁠⁠​‍​⁠‍​ their professional knowledge. Please include your references in your CV, as reference check is an integral part of our selection process. We hope to meet you soon! Yettel d.o.o. Yettel je deo Etisalat PPF Telecom Grupe, koja je nastala iz partnerstva PPF Grupe i Emirates Telecommunication Group („Etisalat”). Etisalat PPF Telecom Grupa usmerena je na pružanje vrhunskog korisničkog iskustva u oblasti telekomunikacionih i digitalnih usluga u zemljama Centralne i Istočne Evrope. Yettel, deo Etisalat PPF Telecom Grupe, ima skoro tri miliona korisnika u Srbiji i do marta 2022. godine poslovao je pod imenom Telenor Srbija. Kompanija je prisutna na tržištu od 2006. godine i… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"Odabrao sam Yettel kako bih se upoznao sa radom korporacije. Zanimalo me je kako funkcioniše komunikacija i rad u tako velikom sistemu. Najviše me je iznenadila posvećenost ljudi u timu da mi na…\" Pročitajte celo iskustvo Beneficije Edukacija, profesionalni razvoj Wellness Sport i rekreacija Dobrovoljno zdravstveno osiguranje Dodatni slobodni dani Fleksibilno radno vreme Nagrade, bonusi, pokloni Obezbeđena oprema za rad Porodica i roditeljstvo Obuke, konferencije Hrana i piće Otkup opreme Rad od kuće Društvena odgovornost Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu"
-  },
-  {
-   "source": "infostud",
-   "id": "769407",
-   "title": "Službenik IT podrške",
-   "company": "ProCredit Bank",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Podrška"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/sluzbenik-it-podrske/procredit-bank/769407",
-   "summary": "",
-   "matched": [
-    "it podrska",
-    "help desk",
-    "it support"
-   ],
-   "first_seen": "2026-12-01T04:00:43+00:00",
-   "details": "O poslodavcu Reference: DLivzw6aSRTyOA ProCredit Bank ProCredit banka je po mnogo čemu specifična i nije tipična banka. To ćeš uvideti nakon što pročitaš redove koji slede. Dozvoli nam da se predstavimo, a nadamo se da ćemo imati priliku i da se upoznamo. Koji su naši principi? Verujemo da jedino kroz transparentnu komunikaciju, kako sa klijentima, tako i interno, možemo da postignemo uspešno poslovanje i stvorimo zdravo radno okruženje u kom se svaki zaposleni razvija i oseća prijatno. U odnosu sa… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Help Desk / Support Službenik IT podrške Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Employer branding studio Poslovi Infostud vodeća platforma za zapošljavanje u Srbiji, deo centra za zapošljavanje i razvoj karijere - Infostud. © Infostud rešenja d.o.o. Subotica , 2000 - 2026 . Sadržaj sajta Poslovi.infostud.com je vlasništvo Infostuda . Zabranjeno je njegovo preuzimanje bez dozvole Infostuda , zarad komercijalne upotrebe ili u druge svrhe, osim za lične potrebe posetilaca sajta. Uslovi korišćenja. Početna Poslodavci Poslovi Sačuvano Moj nalog"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138358",
-   "title": "Cyber Security Manager (Governance, Risk and Compliance)",
-   "company": "Fortune Brands",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-11-30",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-cyber-security-manager-governance-risk-and-compliance-fortune-brands-1138358",
-   "summary": "Company Description Fortune Brands Innovations (NYSE: FBIN) is an industry-leading home, security and digital products company with a portfolio of trusted brands, including Moen, House of Rohl, Therma-Tru, Larson, Master Lock, Yale residential, and Sentry Safe. We are building a company that is determined to win, and we are clear about how: strong brands, great people, and disciplined execution. Y",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-01T04:00:43+00:00"
-  },
-  {
    "source": "weworkremotely",
    "id": "wwr-mantech-devops-engineer",
    "title": "DevOps Engineer",
@@ -1195,197 +1473,6 @@
     "weworkremotely"
    ],
    "first_seen": "2026-12-01T04:00:43+00:00"
-  },
-  {
-   "source": "infostud",
-   "id": "769278",
-   "title": "DevOps Engineer",
-   "company": "Pollard Digital Solutions",
-   "location": "Beograd | Hibrid",
-   "remote": false,
-   "hybrid": true,
-   "tags": [
-    "Backbone",
-    "AWS",
-    "DevOps",
-    "Programiranje",
-    "Cloud",
-    "Microservices",
-    "Kubernetes"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/devops-engineer/pollard-digital-solutions/769278",
-   "summary": "This role exists to build and scale cloud native infrastructure that supports high traffic iLottery services and ensures reliability under heavy load. The successful candidate will drive automation and observability improvements and mentor engineers to raise platform resilience and deployment velocity.",
-   "matched": [
-    "aws",
-    "kubernetes",
-    "devops",
-    "cloud",
-    "administrator",
-    "it support"
-   ],
-   "first_seen": "2026-11-30T10:01:51+00:00",
-   "details": "O poslodavcu We are on the lookout for a DevOps Engineer to join our team! Our DevOps engineers build the infrastructure that powers our entire iLottery platform. From high-traffic APIs to rock-solid deployment pipelines, they make sure everything runs fast, smooth, and secure - no matter how many millions of players are online. We're looking for a DevOps Engineer who can take things to the next‌​​​‍​‌‍‌​⁠‌​‌‍⁠‍‍‌⁠​​⁠​‌‍‍​‍‍​‍⁠⁠‌​‍‍‍‍ level. Someone who thrives on tough challenges, loves mentoring others, and knows how to turn complex systems into reliable, automated machines that just work. This is a high-impact role with real scope to shape how we scale, ship, and operate. Who We Are Pollard Digital Solutions - Europe is a full-solution supplier of lottery management and iLottery technology for lottery markets. We're a division of Pollard Banknote Ltd - a leading partner to 60 lotteries worldwide, known for high quality instant ticket products, licensed games, retail merchandising solutions, and innovation. Established in 1907 and headquartered in Winnipeg, Canada, Pollard Banknote is publicly traded on the Toronto Stock Exchange (PBL). Our objective is to deliver the most innovative solutions that will render industry-leading returns to good causes in an ethically responsible way. We pride ourselves on‌​​​‍​‌‍‌​⁠‌​‌‍⁠‍‍‌⁠​​⁠​‌‍‍​‍‍​‍⁠⁠‌​‍‍‍‍ a collaborative and inclusive workplace - where creativity, team spirit, and respect are core to how we work. What We Offer: A truly collaborative and supportive working environment Modern office space with on-site parking Private health insurance Coverage for medical treatments outside of Serbia Learning and development budget Profit sharing – every role plays a part in our success Budget for sports activities Team-building and social activities Employee referral bonuses Hybrid work environment Additional employee perks Reference: QIZNG6cMaKL0qg What You'll Do: Design Infrastructure for Scale: Architect and evolve our microservices-based Cloud infrastructure to support rapid growth and global demand, with an emphasis on resilience, scalability, and automation. Optimize the Cloud Backbone: Lead the design, implementation, and tuning of our AWS environment, balancing performance, security, and cost across services and accounts. Build Deployment Confidence: Design and maintain GitHub workflows and CI/CD pipelines that streamline delivery while enforcing quality, security, and reliability at‌​​​‍​‌‍‌​⁠‌​‌‍⁠‍‍‌⁠​​⁠​‌‍‍​‍‍​‍⁠⁠‌​‍‍‍‍ every stage. Own Kubernetes, End to End: Manage and optimize our Kubernetes clusters in production, embedding operational best practices and ensuring high availability and observability. Partner Across the Stack: Act as a bridge between application teams and infrastructure, enabling fast, safe, and consistent delivery through reusable DevOps tooling. Automate the Lifecycle: Embed DevOps principles across the SDLC—driving automation, infrastructure-as-code (e.g. Terraform), and shift-left practices across teams. Engineer for Reliability: Continuously improve system performance, availability, and monitoring to ensure world-class service reliability. Secure by Design: Apply deep knowledge of AWS and application security to implement proactive safeguards, enforce compliance, and protect against emerging threats. Promote secure-by-default configurations through templates and reusable modules. Grow Others as You Grow: Enjoy mentoring others, sharing knowledge and guiding them th"
-  },
-  {
-   "source": "helloworld",
-   "id": "769292",
-   "title": "Information Security Specialist - Contract",
-   "company": "Whisk.com",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops",
-    "foundation",
-    "soc"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Information-Security-Specialist-Contract/Whisk.com/769292",
-   "summary": "Whisk.com Inostranstvo, Inostranstvo | Rad od kuće 15.12.2026. DevOps Foundation SoC Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Information Security Specialist - Contract Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Information Security Specialist - Contract Whisk.com Inostranstvo | Rad od kuće 15.12.2026. DevOps Foundation SoC senior About Samsung Food (Whisk) At Samsung Food (you might know us as Whisk), we are pioneering the future of everyday care and health — helping individuals and families around the world live better through connected, proactive, and personalized experiences. Our mission is to connect food, health, and home across the Samsung ecosystem, turning data from your devices into personalized guidance that supports you and your loved ones. We work at the intersection of AI, nutrition, behavior change, and digital health. The Samsung Food app was included in Google Play’s Best of 2020 Everyday Essentials list, has been regularly featured on the Apple App Store, and was nominated for a 2021 Webby Award. We’ve also launched Vision AI, which recognises food and meals using our global Food Genome, and developed deep integrations with Samsung Health and SmartThings. We are a remote-first team of more than 100 people in over 30 countries, united by our commitment to innovation and impact. As part of Samsung Electronics, we combine the agility of a startup with the scale of the world’s largest consumer electronics company. Join us and help build technology that improves daily life for tens of millions of people across phones, wearables, TVs, and kitchen appliances in the years to come. Learn more about how we’ve shaped a high-performing global team over the past 14 years. About the Role We have completed the foundational work with an external consultancy, and our ISMS policies and reference documentation are approved. We need an Information Security Specialist to lead the implementation phase and bring our ISMS to a fully operational, certification-ready standard. The Engagement A project-based contractor engagement for the implementation: a defined scope with milestones and an end date, expected to run 4-6 months. Expected effort averages around 30 hours a week; you set your own schedule and methods. Once implementation is complete, there may be an option for a follow-up engagement to maintain our ISMS. That would be a separate engagement, scoped on what we learn during the implementation. What You’ll Do Implementation (the initial project) Develop core ISMS registers, including the Risk Register, Risk Assessment Matrix, Threat Matrix and Statement of Applicability Coordinate risk assessment and the risk treatment plans that follow from it Establish a recurring review processes Drive access control improvements (MFA rollout, offboarding workflows, inactive account checks) with the infrastructure and IT Support owners Close logging and monitoring gaps, including automated alerting, with the infrastructure team Communicate security policies across the organization, , working with IT and Infrastructure on device policies Build and roll out security awareness training, and keep a record of it Complete governance documentation: RACI, Communication Plan, change management process, data classification policy Keep the ISMS policies and reference documents current as implementation shows what needs to change Bring ourISMS to a certification-ready standard, with the evidence in place to show it Possible follow-on engagements Maintain IS registers, policies and control evidence Plan and coordinate the annual internal audit",
-   "first_seen": "2026-11-30T10:01:51+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "769293",
-   "title": "Member of Technical Staff (Enterprise Security Engineer)",
-   "company": "Perplexity AI, Inc.",
-   "location": "Inostranstvo, Inostranstvo",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "linux",
-    "python",
-    "windows",
-    "saas",
-    "oauth",
-    "macos"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Member-of-Technical-Staff-Enterprise-Security-Engineer/Perplexity-AI-Inc/769293",
-   "summary": "Perplexity AI, Inc. Inostranstvo, Inostranstvo 15.12.2026. Linux Python Windows SaaS Oauth macOS Intermediate",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Member of Technical Staff (Enterprise Security Engineer) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Member of Technical Staff (Enterprise Security Engineer) Perplexity AI, Inc. Inostranstvo 15.12.2026. Linux Python Windows SaaS Oauth macOS intermediate About the role Perplexity is growing fast, and every new employee, laptop, SaaS app and integration expands what we have to protect. We want enterprise security that's strong by default, mostly automated, and invisible to people doing their jobs. We're looking for an Enterprise Security Engineer to own the security of how Perplexity works internally: our identities, devices, SaaS applications and corporate access. You'll sit on the Security Engineering team and work closely with IT, building controls and automation together so the secure path is also the easy one. Responsibilities Own identity security: SSO and MFA policy, conditional access and device trust, privileged and admin access, service accounts, and break-glass procedures. Harden our SaaS stack. Manage OAuth app and integration risk, admin roles, sharing and retention settings, and audit logging across our core collaboration and productivity tools. Define and enforce endpoint security baselines with IT, across EDR, device management, disk encryption, OS and browser policy, and software allowlisting. Build access governance that scales: just-in-time and request-based access, regular access reviews, and joiner/mover/leaver automation that removes access promptly and reliably. Write detections for corporate threats such as account takeover, OAuth abuse, data exfiltration, insider risk and malicious extensions, and respond when they fire. Automate everything you can. Write code and infrastructure-as-code to configure systems, remediate drift, and replace manual tickets with self-service workflows. Secure corporate network access and email, including zero-trust remote access, phishing protection and domain security. Partner with IT, People, Legal and GRC on new tools and vendors, security reviews, and evidence for compliance programs. Qualifications 4+ years in security engineering, with significant time on corporate or enterprise security, identity, or endpoint security. Hands-on depth with at least one major identity provider (such as Okta or Entra ID), including SSO, SCIM, MFA and conditional access policy. Experience securing SaaS environments such as Google Workspace or Microsoft 365, Slack, and developer tools, including OAuth and third-party app risk. Experience with endpoint security and device management across macOS (and ideally Windows and Linux), including EDR, MDM and configuration baselines. Proficiency in at least one programming language (such as Python or Go) and comfort building automation against vendor APIs. Experience with infrastructure-as-code is a plus. Experience writing detections and investigating incidents with a SIEM or log platform. Good judgment about trade-offs between security and productivity, and the ability to roll out controls without slowing the company down. Bonus: experience at a fast-growing company where you built enterprise security from an early stage. Bonus: experience securing AI tools and agents in the workplace, such as agent access to SaaS data, browser agents, and AI app governance. Apply Here Upoznaj kompaniju O Kompaniji Poslovi The most powerful answer engine. Powering curiosity with answers backed by up-to-date sources. This is where know",
-   "first_seen": "2026-11-30T10:01:51+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "769285",
-   "title": "Quality Assurance Tester",
-   "company": "Rhea Software d.o.o.",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "qa"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Quality-Assurance-Tester/Rhea-Software-d.o.o/769285",
-   "summary": "Rhea Software d.o.o. 1.5 Rad od kuće 15.12.2026. QA Junior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Quality Assurance Tester Quality Assurance Tester Rhea Software d.o.o. 1.5 Rad od kuće 15.12.2026. QA junior Rhea Software d.o.o. is looking for Quality Assurance Testers. Rhea Software d.o.o , located in Belgrade, was born in 2012 and is one of the main partners of UsableNet Inc. for software quality assurance and development. UsableNet is a global technology leader who pioneered and later became a driving force in the world of accessibility, usability and digital transformation. For more than 17 years, UsableNet have been honing their expertise in UX and delivering world-class digital experiences, which resulted with Mobile Web and App experiences have won awards year after year. If you are a dynamic person who enjoys challenges, who is willing to learn and who likes working in a team, then Rhea Software d.o.o. is the right place for you. We require the following skills: good knowledge of English language knowledge of the basic computer software such as browsers, word processors professionalism and reliability Only shortlisted candidates will be contacted. Apply Here Upoznaj kompaniju O Kompaniji Iskustva Plate Rhea Software d.o.o. je partner za razvoj i osiguravanje kvaliteta kompanije Usablenet, lidera u mobilnim i višekanalnim platformama, čije usluge koristi 25% kompanija sa liste 1000 vodećih magazina Fortune. Rhea Software obezbeđuje sajtove koji se koriste i dobro funkcionišu na svim mobilnim uređajima, koristeći Usablenet transformativnu plaformu. Ova ekskluzivna tehnologija, u čijoj osnovi se nalaze html, js, css, xml i xslt, omogućava programerima da definišu transformaciona pravila kako bi verzije sajtova bile pogodne za sve mobilne uređaje. 1.5 Menadžment kompanije 1.5 Beneficije 1 Balans karijere i privatnog života 3 Timska atmosfera 3 Zadovoljstvo projektima 3.5 Mogućnost napredovanja 2 Iskustvo o radu Iskustvo 22.06.2026 1 Ne preporučuje QA Tester Prethodno zaposlen/a na neodređeno Manje od jedne godine Pozitivno Pojedini mentori su jako dobri i voljni da te nauce svemu, placena praksa Zamerke Jednu osobu u firmi toliko uzdizu u nebesa da kad se ona ne pohvali kao drugi mentori, ljudi dobiju otkaze, a ta osoba unapredjenje :) Korisno? 3 Pročitaj sva iskustva o kompaniji QA Specialist 7 plata 679 € Prosečna neto plata min 450 medijana 600 prosek 679 max 1.150 Test Engineer 1 plata 250 € Prosečna neto plata min 250 Prosek i medijana 250 max 250 QA Tester 1 plata 600 € Prosečna neto plata min 600 Prosek i medijana 600 max 600 Pogledaj profil kompanije Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. [email protected] :~# Helloworld.rs koristi kolačiće kako bi ti pružao najbolje korisničko iskustvo. Nastavkom korišćenja sajta smatraćemo da imamo saglasnost sa korišćenjem kolačića. Više o kolačićima možeš pročitati ovde . U redu Kontaktiraj nas Text... Ime E-mail Tema * Izaberi sa liste Problem pri slanju prijave za posao Problem sa registracijom ili loginom Odjava sa mejling liste Aktivacija ili deaktivacija korisničkog naloga Ostal",
-   "first_seen": "2026-11-30T10:01:51+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "769297",
-   "title": "Senior Application Security Engineer",
-   "company": "RevenueCat",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "ios",
-    "android",
-    "python",
-    "c",
-    "batch",
-    "agile"
-   ],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Senior-Application-Security-Engineer/RevenueCat/769297",
-   "summary": "RevenueCat Inostranstvo, Inostranstvo | Rad od kuće 15.12.2026. iOS Android Python C Batch Agile Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Senior Application Security Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Application Security Engineer RevenueCat Inostranstvo | Rad od kuće 15.12.2026. iOS Android Python C Batch Agile senior RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in annual purchase volume, and we help everyone from a solo developer to the OpenAI mobile team understand and grow their revenue. We're a remote-first team of 180+ people across 30+ countries, guided by values we actually practice: Customer Obsession, Always Be Shipping, Own It, and Balance. This isn't the right fit for everyone. The systems you’ll build here manage billions of dollars and touch hundreds of millions of end users, and we don’t take that lightly. You'll be expected to work hard and hold a high bar for what you ship, alongside some of the sharpest, most driven people you've worked with. If that sounds energizing rather than exhausting, keep reading. The role We are looking for a Senior, proactive Application Security Engineer to work closely with engineering teams, PMs and external parties to ensure that RevenueCat's products are secure. RevenueCat has a fast-shipping culture. Your mission is to help to keep security at that speed, invest in automatic tooling to prevent certain kinds of security issues, identify common patterns and create frameworks that make building secure applications the default, so frictionless that adoption is natural and enthusiastic. Our product is used extensively in top-tier apps, and is used to gate access to paid features. As such it needs to implement novel methods to prevent tampering and keep security high. Other responsibilities will be Participate in security code and system reviews, threat modeling and risk assessments. Support the Bug Bounty program, helping teams on triaging, prioritizing and fixing issues, learning the common issues and using that information to improve the foundations. Collaborate closely with infra security to level up our security posture. About you You have 5+ years in Application Security, including: deep understanding of common security flaws and ways to address them, both in web and mobile app environments. experience with common security tools and services, like SAST tools, proxies, etc. experience identifying security issues through code review. You love building frameworks and automation: You see that the best way to ensure that security and best practices are followed is to make something so easy and joyful to use that nobody wants to use anything else. You are AI-Curious: Youunderstand how LLMs and AI coding tools are changing engineering, you want to embrace and use them effectively to keep security level up. At the same time, you are familiar with new AI security risks regarding MCPs, prompt injection, etc, and want to build safer guardrails for agentic development and AI adoption in the product. You are proactive: You see what is needed, you take action and own problems to turn them into solutions. You are agile : You move fast, iterate quickly, pivot and reprioritize when needed to maximize impact. Ideally, you have Experience securing mobile SDKs (iOS/Android) and backend services (Python) In the first month, you'll Meet your team! Get",
-   "first_seen": "2026-11-30T10:01:51+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-upstart-senior-backend-software-engineer-personal-loans",
-   "title": "Senior Backend Software Engineer, Personal Loans",
-   "company": "Upstart",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-30",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans",
-   "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-30T10:01:51+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-maven-clinic-senior-software-engineer-backend-engineering",
-   "title": "Senior Software Engineer, Backend Engineering",
-   "company": "Maven Clinic",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-30",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering",
-   "summary": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, pa",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-11-30T10:01:51+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "769296",
-   "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
-   "company": "TRM Labs",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-11-30",
-   "expires": "15.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Threat-Intelligence-Analyst-Crypto-Transnational-Crime-Organizations/TRM-Labs/769296",
-   "summary": "TRM Labs Inostranstvo, Inostranstvo | Rad od kuće 15.12.2026. Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) TRM Labs Inostranstvo | Rad od kuće 15.12.2026. senior Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. About the role We're looking for a Blockchain Intelligence Analyst to operate as a high-judgment, high-autonomy individual contributor specializing in transnational criminal organisations. You will use blockchain analytics, open-source and closed-source intelligence, and cryptocurrency attribution to trace the proceeds of drug trafficking, identify the networks that move them, and produce intelligence that helps TRM and its partners disrupt illicit drug activity. This is not a people-management role. We're looking for an experienced analyst who can independently lead complex investigations, develop high-confidence assessments, uncover novel attribution, and raise the team's tradecraft through technical expertise and example. This role will require proactive work with law enforcement partners, often picking up a stalled investigation, finding what was missed, and linking it to other cases. You should be equally comfortable tracing funds across blockchains, identifying laundering and cash-out infrastructure, correlating on-chain and off-chain signals, and turning fragmented data into clear, defensible intelligence that enables partners to make informed operational decisions. The impact you will have Produce finished intelligence on transnational criminal organisations, vendors, facilitators and laundering pathways, including actor profiles, lead packages and attribution assessments suitable for investigative, executive and partner audiences. Lead complex end-to-end blockchain investigations from initial seed indicators, such as addresses, transactions, exchange exposure and infrastructure leads, through to full attribution. Trace illicit proceeds across multiple blockchains, bridges, mixers, peel chains and nested services, identifying controllers, counterparties and cash-out points, including OTC desks, ATM networks and cash-to-crypto services. Correlate on-chain activity with OSINT, closed-source intelligence and off-chain identity or infrastructure signals to build a complete picture of how transnational criminal organisations operate and move value. Own investigative work-streams from discovery through validation and written production, drafting intelligence that is source-cited, auditable and operationally useful. Build and maintain strong working relationships with law enforcement partners, so that our intelligence reflects real investigative tradecraft and gets used. Help strengthen TRM's transnational criminal organisations coverage by contributing new attributions, refining investigative methodology and improving repeatable workflows. Support briefings, partner engagements and capability-building sessions where tracing and attribution tradecraft must be explained clearly and credibly. What success looks like You generate meaningful attribution and investigative leads in cases where t",
-   "first_seen": "2026-11-30T10:01:51+00:00"
   }
  ]
 }
