@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T09:01:26+00:00",
+ "generated_at": "2026-12-06T21:23:52+00:00",
  "window_days": 3,
  "cutoff": "2026-12-03",
- "count": 62,
+ "count": 68,
  "new_count": 7,
  "errors": [],
  "infostud_queries": {
@@ -102,7 +102,7 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 16,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
@@ -158,6 +158,147 @@
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138629",
+   "title": "QA Lead, AI Quality Engineering",
+   "company": "Urrly",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": "125000-155000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+   "summary": "QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses, separate deterministic assertions from scored AI evaluation, and make failures reproducible, actionable, and fast for engineers to diagnose. Youâll join a confidential AI-native healthcare",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T21:23:52+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138619",
+   "title": "Senior Back-End Java Engineer (CX domain)",
+   "company": "Miratech",
+   "location": "Canada Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T21:23:52+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-vetsez-senior-devsecops-integration-engineer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior DevSecOps Integration Engineer (Remote Opportunity)",
+   "company": "VetsEZ",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-06",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/vetsez-senior-devsecops-integration-engineer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Dallas, TX VetsEZ is currently looking for a Senior DevSecOps & Integration Engineer for a 100% remote position supporting a large federal government healthcare modernization project. This role will lead cloud platform engineering, deployment automation, security implementation, and operational readiness for the Next Generation Toxic Exposure Risk Activity (TERA) Automated Gateway (T",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-06T21:23:52+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior Federal Platform Engineer",
+   "company": "Keeper Security",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-06",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Federal Platform Engineer to support the deployment, operation, and sustainment of Keeper solutions across U.S. Government environments, including IL5, IL6, and classified networks. This is a 100% remote position with travel as needed. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizati",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-06T21:23:52+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-txp-senior-qa-automation-engineer-playwright?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior QA Automation Engineer (Playwright)",
+   "company": "TXP",
+   "location": "Europe Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-06",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/txp-senior-qa-automation-engineer-playwright?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Portugal SUMMARY: We’re looking for a hands-on QA Automation Engineer to help build and improve test automation as part of an agile software delivery team. You’ll design and maintain automation frameworks using Playwright and TypeScript, build automated tests for REST APIs, and integrate test suites into CI/CD pipelines. You’ll work closely with developers, testers and product teams ",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-06T21:23:52+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138618",
+   "title": "Site Reliability Engineer (AWS & GCP)",
+   "company": "Miratech",
+   "location": "Canada Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T21:23:52+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138627",
+   "title": "Technology Operations Specialist",
+   "company": "How to Manage a Small Law Firm",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+   "summary": "How To Manage A Small Law Firm (HTM) | Full-Time | Remote + In-Person Executive Support Are you the person everyone calls when technology breaks, access needs to be granted, or something just doesnât add up? At How To Manage A Small Law Firm (HTM) , we move fast. New platforms get adopted quickly, developers need access yesterday, and our leaders rely on technology to keep the business moving. W",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T21:23:52+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1138593",
@@ -237,27 +378,6 @@
    "salary": null,
    "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
    "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T09:01:26+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138606",
-   "title": "Security Lead (Remote - Europe)",
-   "company": "EverAI",
-   "location": "Europe",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": "90000-150000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
-   "summary": "Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI , weâre shaping what it means to connect with AI. With 60 million users and counting , we're not just building products â we're creating entirely new categories. Our flagshi",
    "matched": [
     "remoteok"
    ],
