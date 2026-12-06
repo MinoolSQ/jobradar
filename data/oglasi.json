@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T21:21:55+00:00",
+ "generated_at": "2026-12-06T09:01:26+00:00",
  "window_days": 3,
- "cutoff": "2026-12-02",
- "count": 61,
- "new_count": 3,
+ "cutoff": "2026-12-03",
+ "count": 62,
+ "new_count": 7,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 10,
+   "vraceno": 9,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 28,
+   "vraceno": 24,
    "strane": 1,
    "stop": "kraj"
   },
@@ -62,7 +62,7 @@
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 7,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 7,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
@@ -97,47 +97,47 @@
    "stop": "kraj"
   },
   "linux": {
-   "vraceno": 5,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "it tehnicar": {
-   "vraceno": 24,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "sistem administrator": {
-   "vraceno": 23,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "administrator": {
-   "vraceno": 63,
-   "strane": 3,
-   "stop": "kraj"
-  },
-  "it podrska": {
-   "vraceno": 101,
-   "strane": 4,
-   "stop": "kraj"
-  },
-  "help desk": {
    "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
+  "it tehnicar": {
+   "vraceno": 16,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "sistem administrator": {
+   "vraceno": 12,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "administrator": {
+   "vraceno": 43,
+   "strane": 2,
+   "stop": "kraj"
+  },
+  "it podrska": {
+   "vraceno": 77,
+   "strane": 3,
+   "stop": "kraj"
+  },
+  "help desk": {
+   "vraceno": 1,
+   "strane": 1,
+   "stop": "kraj"
+  },
   "tehnicka podrska": {
-   "vraceno": 24,
+   "vraceno": 18,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 47,
-   "strane": 2,
+   "vraceno": 29,
+   "strane": 1,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 6,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -147,17 +147,160 @@
    "stop": "kraj"
   },
   "windows": {
-   "vraceno": 4,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 74,
-   "strane": 3,
+   "vraceno": 49,
+   "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138593",
+   "title": "Account Executive, China",
+   "company": "Everpure",
+   "location": "Asia",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
+   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T09:01:26+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138597",
+   "title": "Account Executive, Expansion Brazil",
+   "company": "Snowflake",
+   "location": "Latin America",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T09:01:26+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138584",
+   "title": "Head of Global Campaigns",
+   "company": "Asana",
+   "location": "Worldwide",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "marketing"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
+   "summary": "We're hiring a Head of Global Campaigns to own Asana's global pipeline engine. You'll set the strategy for and run full-funnel demand programs across enterprise and commercial segments, turning Asana's agentic platform positioning into campaigns that generate real pipeline and accelerate revenue. You'll lead a team of demand generation strategists and work closely with field marketing, partner mar",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T09:01:26+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138607",
+   "title": "Manager, Solution Engineering (Acquisition)",
+   "company": "Snowflake",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T09:01:26+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138606",
+   "title": "Security Lead (Remote - Europe)",
+   "company": "EverAI",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-05",
+   "expires": null,
+   "salary": "90000-150000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+   "summary": "Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI , weâre shaping what it means to connect with AI. With 60 million users and counting , we're not just building products â we're creating entirely new categories. Our flagshi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-06T09:01:26+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior DevOps Engineer (IL5 / FedRAMP High)",
+   "company": "Keeper Security",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-06",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Remote, US Description Keeper Security is hiring a Senior DevOps Engineer with direct experience building and managing infrastructure in IL5-compliant environments. This is a 100% remote position, with the opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecurity software is trusted by millions of people a",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-06T09:01:26+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior DevOps Engineer, EMEA",
+   "company": "Keeper Security",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-06",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: County Cork, Ireland; Remote, Ireland Description Keeper Security is hiring an experienced Senior DevOps Engineer to join our Engineering team and help build, automate and operate the cloud infrastructure that supports Keeper’s global cybersecurity platform. Qualified candidates must permanently reside in Ireland. This is a hybrid position for those living within a commutable distanc",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-06T09:01:26+00:00"
+  },
   {
    "source": "weworkremotely",
    "id": "wwr-solvative-data-engineer-immediate-joining-needed?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -628,25 +771,6 @@
    "salary": null,
    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-05T09:20:14+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-upstart-senior-engineering-manager-site-reliability?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Engineering Manager, Site Reliability",
-   "company": "Upstart",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-02",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-site-reliability?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b",
    "matched": [
     "weworkremotely"
    ],
@@ -1154,7 +1278,7 @@
    "expires": "19.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Engineering-Manager-Warehouse/Supabase/770050",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 19.12.2026. Foundation Senior Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 19.12.2026. Foundation Senior",
    "matched": [
     "helloworld"
    ],
@@ -1177,7 +1301,7 @@
    "expires": "19.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Software-Engineer-Pipelines/Supabase/770051",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 19.12.2026. Cloud Kubernetes Senior Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 19.12.2026. Cloud Kubernetes Senior",
    "matched": [
     "helloworld"
    ],
@@ -1313,27 +1437,6 @@
    "details": "O poslodavcu Digital banking moves fast. Security has to move faster. Join us as an IT Security Expert Building the bank of the future means protecting much more than systems. It means protecting customer data, transactions, trust and the services people rely on every day. As an IT Security Expert , you will work across operational security, network protection, risk analysis, cryptography, penetration testing and incident management. We are looking for someone who takes ownership, thinks critically and is ready to⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ dig deeper when something does not look right. What will you do? Risk & Security Management Participate in IT security risk assessments; Recommend corrective and preventive measures and monitor their implementation; Define security requirements for new projects and provide security guidance to architects and developers; Monitor security trends and recommend new measures, technologies and improvements; Review exceptions to security controls and assess the associated risks. Reference: 8AebWshotX-jPw Cryptography & PKI Manage PKI activities within the Bank, including issuing, registering and archiving user and server certificates; Support employees with certificate issuance and installation; Recommend appropriate cryptographic methods, including encryption, hashing and electronic signatures; Contribute to identity and access management activities. Operational Security & SIEM Design and implement security systems and technologies; Monitor and analyse network traffic to identify potential internal and external threats; Monitor and protect security infrastructure, including firewalls, VPN, Wi-Fi, RADIUS, MDM and Group Policy; Analyse security logs, network data and other indicators of compromise; Investigate security incidents and preserve relevant evidence; Analyse malware, recommend remediation and propose preventive measures; Review⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and approve access rights to production systems; Contribute to the continuous improvement of incident management processes. Penetration Testing & Vulnerability Management Perform security assessments and penetration testing; Verify remediation after identified vulnerabilities have been addressed; Identify security weaknesses across hardware, software, databases and network configurations; Assess the security of mobile platforms; Work with relevant teams to ensure identified security risks are properly remediated; Use vulnerability scanning solutions to identify and assess potential weaknesses. Compliance & Security Awareness Prepare documentation for internal and external audits; Monitor compliance with internal security requirements; Review security requirements within supplier and contractual documentation; Perform security control reviews; Propose updates to existing security policies and contribute to creating new ones; Participate in security awareness and employee training activities. What will help you succeed? University degree in a relevant field; At least 3 years of relevant professional experience; Proven professional experience as a Cyber Security Specialist, IT Security Specialist or in a similar role; Strong understanding of ISMS and IT security architecture; Strong knowledge of IT networks, cryptography⁠⁠​​​​‌⁠‍‌‍⁠‌‌‍‍⁠​‍​‌‍‍​‍⁠‌‌‌⁠⁠⁠‍‍​⁠​⁠⁠⁠ and PKI; Practical experience with SIEM and security event analysis; Hands-on experience analysing large volumes of logs, network data and other attack artefacts; Exper"
   },
   {
-   "source": "remoteok",
-   "id": "remoteok-1138465",
-   "title": "Account Executive, Healthcare (BeLux)",
-   "company": "Everpure",
-   "location": "Europe",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-02",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-healthcare-belux-everpure-1138465",
-   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-04T08:19:39+00:00"
-  },
-  {
    "source": "helloworld",
    "id": "769864",
    "title": "Engineering Manager - Data API",
@@ -1358,31 +1461,6 @@
   },
   {
    "source": "helloworld",
-   "id": "769866",
-   "title": "Founding Engineer, AI and Geometry / CAD",
-   "company": "Clera",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "cad",
-    "python",
-    "3d",
-    "typescript"
-   ],
-   "posted": "2026-12-03",
-   "expires": "18.12.2026.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Founding-Engineer-AI-and-Geometry-CAD/Clera/769866",
-   "summary": "Clera Inostranstvo, Inostranstvo | Rad od kuće 18.12.2026. CAD Python 3D TypeScript Junior global.searchSelectItemEvents = {\"770116\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_770116\",\"item_name\":\"Direktor\\/ka sektora informacionih tehnologija\",\"item_index\":0,\"item_brand\":\"Addiko Bank a.d.\",\"item_category\":\"IT Manager\",\"item_category2\":\"Menad\\u017ement\",\"item_category3\":\"senior\",",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Founding Engineer, AI and Geometry / CAD Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Founding Engineer, AI and Geometry / CAD Clera Inostranstvo | Rad od kuće 18.12.2026. CAD Python 3D TypeScript junior About the Role Join an early-stage AI and AEC software team building a new BIM authoring tool designed for AI agents. You will help shape its geometry and data foundations, with the opportunity to grow into a technical leadership role. What You'll Do Build the geometry and data core of a new BIM authoring tool. Develop AI agents that plan and edit real building models. Create generative design capabilities that account for building codes and client constraints. What We're Looking For Professional experience shipping production software; one to two years may be suitable with a substantial track record of building projects independently. Hands-on experience with 3D geometry or CAD, such as geometry kernels, B-rep, meshes, CAD APIs, IFC, or Revit. Regular experience building with LLMs and AI agents as part of day-to-day engineering work. A generalist approach, with the ability to work across the stack and become productive in unfamiliar areas. Startup or founder experience, and interest in an early-stage environment. Fluent English. German is not required. Additional relevant experience includes technical leadership or architecture ownership, AEC or BIM software, Python, PyTorch, TypeScript, three.js, and generative or multimodal models for 3D or visual data. Compensation & Benefits Stock options are offered. Visa sponsorship is not available; candidates must be authorized to work in the EU, UK, or Switzerland without sponsorship. Location Fully remote in the United Kingdom, Switzerland, or elsewhere in Europe. Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. [email protected] :~# Helloworld.rs koristi kolačiće kako bi ti pružao najbolje korisničko iskustvo. Nastavkom korišćenja sajta smatraćemo da imamo saglasnost sa korišćenjem kolačića. Više o kolačićima možeš pročitati ovde . U redu Kontaktiraj nas Text... Ime E-mail Tema * Izaberi sa liste Problem pri slanju prijave za posao Problem sa registracijom ili loginom Odjava sa mejling liste Aktivacija ili deaktivacija korisničkog naloga Ostalo Poruka Pošalji Odustani Greška ... Ok Budi obavešten! Prati kompaniju i ne propusti nove važne informacije. Dobićeš email obaveštenje kada poslodavac objavi novi oglas za posao, kada neko podeli platu, iskustvo o radu ili sa intervjua. Prati Odustani Tvoj Infostud profil je spreman Jedan korak te deli do kreiranog profila. Završi popunjavanje",
-   "first_seen": "2026-12-04T08:19:39+00:00"
-  },
-  {
-   "source": "helloworld",
    "id": "769865",
    "title": "Redteam Attack Researcher",
    "company": "FAR.AI",
@@ -1394,7 +1472,7 @@
    "expires": "18.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Redteam-Attack-Researcher/FAR.AI/769865",
-   "summary": "FAR.AI Inostranstvo, Inostranstvo | Rad od kuće 18.12.2026. Senior",
+   "summary": "FAR.AI Inostranstvo, Inostranstvo | Rad od kuće 18.12.2026. Senior global.searchSelectItemEvents = {\"769118\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_769118\",\"item_name\":\"Enterprise Data Architect\",\"item_index\":0,\"item_brand\":\"Telesign\",\"item_category\":\"IT Architect\",\"item_category2\":\"\",\"item_category3\":\"senior\",\"item_category4\":\"Brand\",\"item_category5\":\"office\",\"item_variant\":",
    "matched": [
     "helloworld"
    ],
@@ -1475,28 +1553,6 @@
   },
   {
    "source": "infostud",
-   "id": "769818",
-   "title": "Guided Transcription Operator",
-   "company": "Allyant",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "Podrška"
-   ],
-   "posted": "2026-12-02",
-   "expires": "01.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/guided-transcription-operator/allyant/769818",
-   "summary": "This entry level role converts educational print materials into accessible formats for blind and low vision users by operating proprietary conversion software and preparing final documents. The successful candidate will ensure accuracy and usability through meticulous formatting proofreading and tactile graphic production.",
-   "matched": [
-    "administrator"
-   ],
-   "first_seen": "2026-12-03T09:15:02+00:00",
-   "details": "O poslodavcu DUTIES: Learning a custom built software to create accessible documents for the blind and low vision consumer in the education marketplace. Working within MS Word to format and proofread documents that have‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ been initially processed and transcribed using the custom built software. This includes: receiving documents in a PDF format, running documents through the proprietary software, following the rules, guidelines and prompts to make decisions regarding the formatting of the documents. Producing tactile graphics using graphic software to transform print illustrations, maps, images, diagrams, etc. into readable tactual format for the‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ blind. Reference: VIR_uPgOJc3kQw QUALIFICATIONS: A minimum of a 2 year college diploma, or equivalent, is required. This is an entry level role; some previous experience working in an office or production setting would be an asset. Experience in writing reports and document structuring is an asset. KNOWLEDGE: Proficient in using Microsoft office tools (Microsoft Word, Excel) and Adobe Acrobat, PDF. Experience working with graphic software, such as InDesign or‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ Corel Draw, would be considered an asset. Knowledge of braille and/or accessible formats would be considered an asset. SKILLS: Strong proof reading skills. Strong attention to detail. Strong ability to prioritize tasks and troubleshoot problems and issues. Well organized and have logical problem solving skills. Good relationship and team building skills. Good interpersonal skills. Desktop publishing skills would be considered an asset. ABILITIES: Exceptional attention to detail and accuracy and ability‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ to learn things quickly. Ability to manipulate word, learn a user interface to create tactile graphics or document layout formatting. Ability to learn technical details and provide feedback on user experience for the tools used. Ability to work in a dynamic team environment. Ability to take initiative and work independently. Ability to remain calm under the pressure of tight deadlines. LANGUAGE: Excellent oral and written‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ communication skills in English. Fluency in French and/or Spanish would be an asset. Please submit your resume and motivational letter in English. PLEASE DO NOT include your photo, date of birth or marital status! Allyant 885 Meadowlands Drive East, Suite 401, Ottawa K2C 3N2, Canada Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Administracija Administrativni radnik Guided Transcription Operator Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Employer branding studio Poslovi Infostud vodeća "
-  },
-  {
-   "source": "infostud",
    "id": "769845",
    "title": "Lead Software Engineer",
    "company": "Pollard Digital Solutions",
@@ -1527,70 +1583,6 @@
    ],
    "first_seen": "2026-12-03T09:15:02+00:00",
    "details": "O poslodavcu Who We Are Pollard Digital Solutions - Europe is a full-solution supplier of lottery management and iLottery technology for lottery markets. We’re a division of Pollard Banknote Ltd – a leading partner to 60 lotteries worldwide, known for high quality instant ticket products, licensed games, retail merchandising solutions, and innovation. Established in 1907 and headquartered in Winnipeg, Canada, Pollard Banknote is publicly traded on the Toronto Stock Exchange (PBL). Our objective is to deliver the most innovative solutions‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ that will render industry-leading returns to good causes in an ethically responsible way. We pride ourselves on a collaborative and inclusive workplace – where creativity, team spirit, and respect are core to how we work. We’re hiring a Lead Software Engineer to take on a pivotal role within one of our high-impact, cross-functional product development teams. As a senior individual contributor, you’ll lead by example – shaping system design, mentoring engineers, and driving the technical direction of your team. You will work closely with peers across Product, Architecture, and Engineering to ensure that we deliver scalable, secure, and maintainable systems that meet user needs. This is a hands-on role for someone who enjoys both building software and elevating the capabilities of those around them. You’ll be expected to influence architectural decisions, champion engineering best practices, and contribute to the growth of‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ a culture grounded in technical excellence, ownership, and continuous improvement. What We Offer A truly collaborative and supportive working environment Modern office space with on-site parking Private health insurance Coverage for medical treatments outside of Serbia Learning and development budget Profit sharing – every role plays a part in our success Budget for sports activities Team-building and social activities Employee referral bonuses Hybrid work environment Additional employee perks Reference: VIR_uPgOJc3kQw What You’ll Do Lead technical direction for a cross-functional development team, breaking down complex challenges and guiding high-quality engineering solutions. Deliver production-ready software end-to-end: design, build, and maintain scalable backend and/or full-stack systems that are secure, observable and resilient. Set and uphold coding standards and software quality practices through code reviews, pair programming, and mentorship. Shape and evolve the system architecture, collaborating closely with Architects and Engineering Managers to align on long-term technical goals. Take part in the full software development lifecycle – from ideation to production monitoring.‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ Drive technical discovery and delivery planning, contributing to the refinement of team backlogs and proactively identifying risks or opportunities. Own code quality: write clean, well-tested, maintainable code; adopt CI/CD, logging and telemetry practices; address technical debt and support your team in continuously improving software quality. Mentor and grow other engineers, providing guidance, feedback, and technical coaching across the team. Collaborate deeply: participate in code reviews, pairing, and shared learning sessions; work with Product and Architecture to scope and deliver features that bring value to our users. Improve the way we build: refine pipelines, tooling, and team "
-  },
-  {
-   "source": "infostud",
-   "id": "769692",
-   "title": "Technical Services Account Manager - Nights",
-   "company": "GoDaddy",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "PHP",
-    "Linux",
-    "Windows",
-    "WordPress",
-    "CMS",
-    "Podrška",
-    "DNS"
-   ],
-   "posted": "2026-12-02",
-   "expires": "01.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/technical-services-account-manager-nights/godaddy/769692",
-   "summary": "This role provides frontline technical support for server hosting customers across phone chat and ticket channels. The primary impact is ensuring server reliability by diagnosing issues performing root cause analysis and guiding customers to resolution during a fixed night shift.",
-   "matched": [
-    "data platform",
-    "linux",
-    "help desk",
-    "it support",
-    "windows"
-   ],
-   "first_seen": "2026-12-03T09:15:02+00:00",
-   "details": "At GoDaddy, the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely. This is a‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ remote position, so you’ll be working remotely from your home. You may occasionally visit a GoDaddy office to meet with your team for events or meetings. As a Technical Services Account Manager, you’ll provide technical support to server customers across phone, chat and ticket channels. You’ll diagnose common server issues, guide customers toward resolutions and help deliver a positive customer experience. This role works a set 5-day shift across a 7-day operation, from 12:00am to 8:00am. What you'll get to do... Troubleshoot server uptime, connectivity, disk space and performance issues Review server, access and error logs to identify common problems Support‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ customers with cPanel and Plesk Assist with DNS setup, SSL installation, PHP versions/modules and databases Help customers recover server access and reset credentials Support local backup setup and disaster recovery Assist with email and FTP client configuration Troubleshoot common CMS and website issues Carry out root cause analysis for common server errors Provide basic account management support Continuously develop your technical knowledge to provide effective, up-to-date customer support Reference: VIR_uPgOJc3kQw Your experience should include... Hosting knowledge: Strong understanding of hosting environments, including shared hosting, Windows and Linux VPS, DNS, SSL, backups and PHP Web technologies: Good knowledge of WordPress‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ and other CMS platforms, plus CDN and WAF technologies Customer & communication skills: Excellent customer service with strong written and verbal communication skills across multiple channels Problem solving: Able to multitask, prioritise and independently troubleshoot complex website and hosting issues You might also have... GoDaddy experience: Knowledge of GoDaddy hosting platforms and Content Migration Services is preferred We encourage you to apply even if your experience or skillset doesn’t align perfectly with every requirement. We value a wide range of backgrounds and transferable skills, and we are excited to support learning and growth. We've got‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ your back... We offer a range of total rewards that may include paid time off, retirement savings (e.g., 401k, pension schemes), bonus/incentive eligibility, equity grants, participation in our employee stock purchase plan, competitive health benefits, and other family-friendly benefits including parental leave. GoDaddy’s benefits vary based on individual role and location and can be reviewed in more detail during the interview process. About us... GoDaddy is empowering everyday entrepreneurs around the world by providing the help and tools to succeed online, making opportunity more inclusive for all. GoDaddy is the place people‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ come to name their idea, build a professional website, attract customers, sell their products and services, and manage their work. Our mission is to give our customers the tools, insights, and people to transform their ideas and personal initiative into success. Network eG Völklinger Str. 1, 40219 Düsseldorf, Nemačka Više o poslodavcu Više o poslo"
-  },
-  {
-   "source": "infostud",
-   "id": "769706",
-   "title": "WordPress Advanced Support Guide",
-   "company": "GoDaddy",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "MySQL",
-    "Linux",
-    "Windows",
-    "Drupal",
-    "WordPress",
-    "Joomla",
-    "Podrška",
-    "CRM"
-   ],
-   "posted": "2026-12-02",
-   "expires": "01.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/wordpress-advanced-support-guide/godaddy/769706",
-   "summary": "This remote technical support role provides first contact consultation and problem resolution for WordPress hosting customers across chat and other channels. The primary impact is resolving moderate complexity WordPress and hosting issues while advising customers on product solutions and contract options.",
-   "matched": [
-    "linux",
-    "help desk",
-    "it support",
-    "windows"
-   ],
-   "first_seen": "2026-12-03T09:15:02+00:00",
-   "details": "At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely. This is a remote position, so you’ll be working remotely from your home. You may occasionally visit a GoDaddy office to meet with your team for events or meetings. WordPress Advanced Support Guides support GoDaddy’s hosting and WordPress customers on multiple‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ channels, primarily via chat. You will be the first point of contact and provide professional consultation to customers. Your interactions will range from questions about current GoDaddy products/services to consultations regarding new purchases. You will effectively respond and provide information to customers regarding new product and service offerings and contract extension options, and will cross-sell additional products/services. Shifts: Department covers 24/7 operations, therefore shift work is involved. Employees will be given shift schedule in advance; this will work on a rotating basis. What you’ll get to do... Take ownership of customer service questions, researching and providing first-contact resolution for issues of moderate complexity Provide technical feedback on processes and procedures to reduce customer concerns Interact with, and communicate effectively across, departments within various levels of the organization to properly handle customer issues Work in multiple systems, including but not limited to Chat, CRM, JSD, and Live Engage Consult with customers about their business needs by matching GoDaddy products and/or solutions to their online goals, all‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ while providing first-call resolution Build trust, interact, and communicate effectively with various levels of the organization, while meeting department quality and production standards Address your customer’s technical concern by walking them through control panels for Content Management Systems, as well as cPanel, Plesk, and GoDaddy custom interfaces Troubleshoot and correct issues by utilizing FTP, cPanel, Plesk, and MySQL Reference: VIR_uPgOJc3kQw Your experience should include... Advanced knowledge of WordPress, including the use of plugins, themes, and how to effectively troubleshoot common WordPress errors Ability to utilize SSH to navigate and access hosting environments Ability to access and manipulate MySQL databases An understanding of Content Management Services such as WordPress, Joomla, and Drupal, and the ability to navigate and edit Ability to research and investigate issues using multiple systems and to provide support to customers in both the Linux and Windows hosting environments A high school diploma, or equivalent work experience You might also have... Sales experience Experience owning and/or operating a small and/or midsize business (SMB) Ability to work in‌‌‌​‍​‌​‌⁠⁠⁠‍⁠‍​⁠⁠‍​​​⁠‍​‍‌‌⁠​⁠‌⁠‍‌​‌​​⁠ a dynamic, changing environment, while quickly learning and adapting to new processes and systems We encourage you to apply even if your experience or skillset doesn’t align perfectly with every requirement. We value a wide range of backgrounds and transferable skills, and we are excited to support learning and growth. We offer We offer a range of total rewards that may include paid time off, retirement savings (e.g., 401k, pension schemes), bonus/incentive eligibility, equity grants, participat"
   }
  ]
 }
