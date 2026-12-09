@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T19:38:44+00:00",
+ "generated_at": "2026-12-09T13:01:17+00:00",
  "window_days": 3,
- "cutoff": "2026-12-05",
- "count": 68,
- "new_count": 27,
+ "cutoff": "2026-12-06",
+ "count": 69,
+ "new_count": 16,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -17,13 +17,13 @@
    "stop": "kraj"
   },
   "data inzenjer": {
-   "vraceno": 2,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 25,
-   "strane": 1,
+   "vraceno": 32,
+   "strane": 2,
    "stop": "kraj"
   },
   "etl": {
@@ -32,12 +32,12 @@
    "stop": "kraj"
   },
   "databricks": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "spark": {
-   "vraceno": 3,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -62,7 +62,7 @@
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 3,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,12 +87,12 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 7,
+   "vraceno": 8,
    "strane": 1,
    "stop": "kraj"
   },
   "cloud": {
-   "vraceno": 3,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,23 +102,23 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 24,
-   "strane": 1,
+   "vraceno": 31,
+   "strane": 2,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 14,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 42,
+   "vraceno": 50,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 81,
-   "strane": 3,
+   "vraceno": 100,
+   "strane": 4,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,17 +127,17 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 15,
+   "vraceno": 18,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 32,
+   "vraceno": 42,
    "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 5,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,35 +152,371 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 53,
-   "strane": 2,
+   "vraceno": 62,
+   "strane": 3,
    "stop": "kraj"
   }
  },
  "jobs": [
   {
    "source": "infostud",
-   "id": "770446",
-   "title": "Data Center Technician",
-   "company": "CCBill SRB d.o.o. - phoenixNAP",
+   "id": "770626",
+   "title": "Databricks Data Engineer",
+   "company": "TIAC d.o.o.",
+   "location": "Novi Sad | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "Programiranje"
+   ],
+   "posted": "2026-12-09",
+   "expires": "24.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/databricks-data-engineer/tiac-doo/770626",
+   "summary": "The role delivers governed lakehouse data products on Databricks for ETRM and CTRM environments, turning trading and market feeds into trusted datasets for trading risk and finance teams. The engineer will design performant ETL pipelines, implement data quality and governance, and collaborate with client teams to hand over production solutions.",
+   "matched": [
+    "data engineer",
+    "databricks",
+    "spark",
+    "data platform",
+    "junior",
+    "it support"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00",
+   "details": "O poslodavcu TIAC is a software company that, in a dynamic and vibrant environment, nurtures exceptional and passionate people working their hardest for their clients’ benefit. With nearly 250 successful projects all over the globe behind us, we have gathered experience in a wide range of technologies, domains and sectors, with a focus on FinTech products. About the Role We build lakehouse solutions around ETRM/CTRM platforms that help energy and commodities companies get more out of their trading‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ and risk technology, for clients across North America and Europe. To grow our North America delivery team, we are looking for Databricks Data Engineers. In this role, you will partner directly with clients' trading, risk, finance and IT teams, turning deal, position, market and settlement data into trusted, governed data products on Databricks. What You'll Do Data pipelines & integration Design and build batch and streaming pipelines on Databricks (Jobs, Declarative Pipelines, Auto Loader) to ingest ETRM/CTRM data — deals, positions, prices, curves, nominations, schedules and invoices. Bring ETRM platforms and market data feeds (databases, files, APIs, message queues) into Delta Lake, applying CDC and incremental loads where appropriate. Reference: lV-CZ3_a-YpRyg Data modeling, quality & performance Structure data across medallion layers and deliver curated trade, position, P&L and exposure datasets that trading, risk and finance teams can rely on. Implement data quality checks and reconciliations so that every figure traces back to its source system. Optimize‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ Spark jobs and compute for both performance and cost. Governance & engineering practices Meet client security and compliance requirements through Unity Catalog permissions, data masking and audit controls. Set up CI/CD using Git, Databricks Asset Bundles and automated testing. Collaboration & delivery Work alongside the Lakehouse Architect and client teams to refine requirements, estimate effort and demo each delivered increment. Document solutions and ensure a smooth handover to client teams through runbooks and training. Review code, mentor junior engineers and take ownership of a workstream's delivery. What You Bring Mandatory: Experience: 3+ years in data engineering Strong command of PySpark and SQL. Hands-on production experience with Databricks, including Delta Lake, Jobs/Workflows and Unity Catalog. Experience with at least one major cloud platform: Azure, AWS or GCP. Solid grounding in data modeling and ELT, including incremental loads and change data capture. Practical use of Git, CI/CD and automated testing in data pipelines. Confidence in client-facing consulting — you can explain trade-offs clearly to both‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ non-technical stakeholders and engineers. Fluent written and spoken English. Nice to Have Experience in energy or commodities is the strongest differentiator. Strong engineers will be trained on the domain, but prior exposure shortens the ramp-up. Domain & industry Experience in power, gas, oil, LNG, metals or agriculture — at a trading house, utility, producer or consultancy. Hands-on work with an ETRM/CTRM system such as Endur, Allegro, Aspect or Triple Point. Understanding of the trade lifecycle, positions, mark-to-market, P&L attribution, forward curves, scheduling and settlement. Experience with exchange and market data feeds, or with regulatory repo"
+  },
+  {
+   "source": "infostud",
+   "id": "770709",
+   "title": "International Affiliate Marketing Manager (iGaming)",
+   "company": "Public Online d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Prodaja / konsultanti"
+   ],
+   "posted": "2026-12-09",
+   "expires": "24.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/international-affiliate-marketing-manager-igaming/public-online-doo/770709",
+   "summary": "This role expands and manages an international affiliate partner network to drive user acquisition and revenue growth. The manager will recruit and onboard partners, negotiate commercial models, and optimize affiliate performance while protecting traffic quality and compliance.",
+   "matched": [
+    "it support"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00",
+   "details": "O poslodavcu About us We are a Belgrade-based company working with fast-growing online entertainment and sports betting brands across international markets. We are expanding our affiliate‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ team and looking for a driven Affiliate Marketing Manager to grow our partner network worldwide. What you'll do Find, recruit and onboard new affiliates (websites, tipsters, influencers, media buyers, Telegram and social communities) across international markets; Negotiate commercial terms with affiliate partners (CPA, RevShare and Hybrid models) and manage‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ the full partner lifecycle; Track and analyze affiliate performance (clicks, registrations, FTDs, revenue) and optimize results; Monitor traffic quality and work with internal teams on fraud and compliance checks; Prepare regular performance reports and propose new growth opportunities; Represent the company at industry events and conferences (SiGMA, iGB, ICE‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ and others). Reference: lV-CZ3_a-YpRyg What we're looking for Experience in affiliate marketing, ideally in iGaming/sports betting; Fluent English, written and spoken (mandatory); Willingness to travel frequently and openness to relocating to other countries when needed; Strong negotiation and communication skills; Analytical mindset, comfortable with numbers and tracking platforms; Self-driven, result-oriented and well organized. Nice to have Turkish language‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ skills are a strong advantage; An existing affiliate network or contacts in the iGaming industry; Additional languages. What we offer Salary based on experience and qualifications, discussed during the interview, plus performance-based bonuses; International work environment with real ownership and room to grow; Travel to international markets and industry events; Relocation support for‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ assignments abroad. How to apply Send your CV in English, with a short note about your affiliate-marketing experience and the markets you have worked with. Public Online d.o.o. Srbija, Beograd, Gospodar Jovanova 16 PIB: 115500363 Matični broj: 22166875 Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd Marketing, promocija Marketing menadžer International Affiliate Marketing Manager (iGaming) Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Employer branding studio Poslovi Infostud vodeća platforma za zapošljavanje u Srbiji, deo centra za zapošljavanje i razvoj karijere - Infostud. © Infostud rešenja d.o.o. Subotica , 2000 - 2026 . Sadržaj sajta Poslovi.infostud.com je vlasništvo Infostuda . Zabranjeno je njegovo preuzimanje bez dozvole Infostuda , zarad komercijalne u"
+  },
+  {
+   "source": "infostud",
+   "id": "770706",
+   "title": "Marketing Specialist (German required)",
+   "company": "netcare d.o.o.",
    "location": "Beograd | Hibrid",
    "remote": false,
    "hybrid": true,
    "tags": [
-    "Podrška",
-    "Hardware"
+    "WordPress",
+    "Prodaja / konsultanti",
+    "Cloud",
+    "Agile",
+    "SEO",
+    "Adobe",
+    "Canva"
    ],
-   "posted": "2026-12-08",
-   "expires": "07.01.2027",
+   "posted": "2026-12-09",
+   "expires": "08.01.2027",
    "salary": null,
-   "url": "https://poslovi.infostud.com/posao/data-center-technician/ccbill-srb-doo-phoenixnap/770446",
-   "summary": "This role ensures reliable operation of mission critical data center infrastructure through hands on hardware deployment cabling and basic technical troubleshooting. The technician provides smart hands support to customers and internal teams while maintaining accurate documentation and following operational standards.",
+   "url": "https://poslovi.infostud.com/posao/marketing-specialist-german-required/netcare-doo/770706",
+   "summary": "The Marketing Specialist will execute operational marketing activities to enhance visibility and support sales for international IT services. The role focuses on hands-on content creation, campaign implementation, and website optimization to deliver measurable marketing outcomes.",
    "matched": [
-    "data engineer",
+    "cloud",
     "it support"
    ],
-   "first_seen": "2026-12-08T19:38:44+00:00",
-   "details": "O poslodavcu phoenixNAP is a global technology services provider offering secure, scalable infrastructure solutions with a strong focus on cybersecurity and compliance. Through its worldwide network of edge locations, the company delivers Infrastructure-as-a-Service, dedicated servers, hardware leasing, and customized IT solutions tailored to business⁠⁠‌‍⁠‌​​‍‌‍⁠⁠⁠​‍‌⁠‍​⁠‍‍⁠‌‍⁠‌⁠​‌‍‍‍​​​⁠‍​ needs. Its services include disaster recovery, DDoS protection, secure hybrid IT deployments, and business continuity support. With expert technical assistance and flexible operational expenditure models, phoenixNAP helps organizations drive growth, strengthen security, and advance their digital transformation initiatives. The company is PCI DSS compliant and successfully completes accreditation audits twice each year. The Data Center Technician plays a key role in supporting the day-to-day operation of mission-critical data center infrastructure. This entry-level position is responsible for hardware installation/deployment, cabling activities, basic technical troubleshooting, and smart-hands support⁠⁠‌‍⁠‌​​‍‌‍⁠⁠⁠​‍‌⁠‍​⁠‍‍⁠‌‍⁠‌⁠​‌‍‍‍​​​⁠‍​ for customers and internal teams. Working alongside NOC and engineering specialists, the technician helps maintain a reliable, secure, and high-performing data center environment while ensuring documentation remains up to date and operational activities follow established best practices and standards. Travel Requirements : Must be willing to travel internationally, hold a valid passport, and be eligible to travel to both EU and Non EU countries. Working hours: 40 hours/week, flexible schedule that may include weekends/public holidays. Key Job Responsibilities: Hardware Deployment Install server rails and mount servers in racks; Rack switches, PDUs, and other infrastructure equipment; Install and dress fibre⁠⁠‌‍⁠‌​​‍‌‍⁠⁠⁠​‍‌⁠‍​⁠‍‍⁠‌‍⁠‌⁠​‌‍‍‍​​​⁠‍​ and copper cabling; Perform equipment labelling and asset tagging; Follow rack elevation diagrams and deployment documentation; Perform cable management and rack organisation. Reference: 9tCb8njrbcagOA Data Center Operations Performs Moves, Adds, and Changes (MACs); Install networking gear and supporting infrastructure; Perform initial hardware provisioning and firmware updates; Conduct basic power-on checks and hardware verification; Maintain accurate inventory and asset records. Troubleshooting & Support Perform break/fix troubleshooting on server and networking hardware; Provide smart-hand support for customers and internal teams; Assist with hardware diagnostics and basic troubleshooting; Escalate complex issues to NOC technicians or engineers; Document work completed through ticketing systems. Customer & Vendor Support Assist customers and vendors working⁠⁠‌‍⁠‌​​‍‌‍⁠⁠⁠​‍‌⁠‍​⁠‍‍⁠‌‍⁠‌⁠​‌‍‍‍​​​⁠‍​ within the data centre; Maintain professional communication with internal teams and customers; Ensure compliance with data centre operational and safety procedures. Key Skills and Qualifications: Basic knowledge of computer hardware or server components; Familiarity with structured cabling (fibre and copper); Ability to follow diagrams, rack elevations, and written procedures; Strong attention to detail and organisational skills; Ability to lift and move equipment and work in rack environments; Work from ladders or within rack environments / work at heights; Stand, bend, kneel, and work on raised floors for extended periods. Preferred Qualifications Experience working in a data"
+   "first_seen": "2026-12-09T13:01:17+00:00",
+   "details": "O poslodavcu At netcare we are taking care of international IT projects for some of the biggest companies in the world. We develop and test IT solutions, organize rollouts, conduct trainings and carry out support. We have four venues in Germany (Neustetten and Leinfelden-Echterdingen near Stuttgart, Frankfurt am Main and Berlin), and one in Belgrade/Serbia. Come join us and be part of our fast-growing and thriving‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ Belgrade team! Marketing Specialist (m/f/d) – German required We are looking for a Marketing Specialist to join us full-time as soon as possible. Are you passionate about marketing, have already gained practical experience, and enjoy getting hands-on? Then apply to join us! We are looking for a marketing enthusiast to strengthen our team in Belgrade and take care of the diverse operational marketing tasks at netcare in collaboration with the German marketing team. The position is initially limited to 2 years. You can look forward to a varied role at an IT service provider focused on digital solutions for enterprise customers. We are pragmatic, agile, and have been successful in the market for over 20 years. With nearly 100 employees in Germany and Serbia, we deliver projects for clients in e-commerce, the automotive industry, and the‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ public sector. Our marketing has great potential, and you can make a significant contribution to developing it further in a structured, creative, and results-oriented way. Your Tasks: Hands-on execution of a wide range of operational marketing tasks Creating and editing graphics as well as image and video materials Designing posts for our social media channels, presentations, and other communication materials Maintaining website content and optimizing it for search queries Planning and publishing posts across various channels Supporting the conceptualization, organization, and implementation of marketing campaigns Reference: lV-CZ3_a-YpRyg We offer you: Private premium healthcare insurance for all our team members 24 days of vacation per calendar year Working hours that also leave You time for private activities, hobbies, raising kids, or whatever You like doing in Your free time Working in multinational teams in highly exciting international projects‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ for our renowned customers such as Mercedes-Benz Hybrid work model with a mix of Office and remote work days Detailed trainings with a lot of patience and collegiality, since we want You to shine on Your new role An open, relaxed, at the same time constructive and goal-oriented, corporate culture with people helping and \"can do\" attitude Team events thought up with a lot of love, for example, city trips in Europe, team buildings in Serbia and Belgrade, Christmas Party events in Germany or Serbia and much more to come Skills you should have: At least 1 year of professional experience in operational marketing Very good German and English skills Creativity in content creation, e.g. designing graphics to illustrate our services Proficiency in common digital tools such as Adobe Creative Cloud, PowerPoint, or Canva, as‍‌‌‌‌‌⁠⁠‍​​‍‌‍‌⁠‌⁠⁠⁠⁠‌‍‍⁠⁠‍‌‍​‍‍‌‌​‌⁠​‍‍ well as video editing and image processing tools Enjoyment of operational work, a hands-on mentality, and an independent working style Experience with social media platforms, web analytics tools, and SEO/SEA/GEO We absolutely don’t have anything against: Familiarity with the IT enviro"
+  },
+  {
+   "source": "helloworld",
+   "id": "770659",
+   "title": "AI-Native Game Dev or Artist",
+   "company": "fal",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "c",
+    "python",
+    "prototype",
+    "foundation",
+    "3d",
+    "unity",
+    "maya",
+    "blender"
+   ],
+   "posted": "2026-12-09",
+   "expires": "24.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/AI-Native-Game-Dev-or-Artist/fal/770659",
+   "summary": "fal Inostranstvo, Inostranstvo | Rad od kuće 24.12.2026. C# Python Prototype Foundation 3D Unity Maya Blender Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "AI-Native Game Dev or Artist Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. AI-Native Game Dev or Artist fal Inostranstvo | Rad od kuće 24.12.2026. C# Python Prototype Foundation 3D Unity Maya Blender senior fal is the generative media ecosystem powering the next generation of AI products. We build the infrastructure, tools, and model access that teams need to move from idea to production, and do it at scale without compromise. For developers and enterprises, fal is the foundation that makes generative media not just possible, but practical: a unified platform where high-performance inference, orchestration, and observability come together to unlock new categories of AI-native products. As generative media reshapes industries across a market projected to grow by hundreds of billions over the next decade, fal is becoming the ecosystem that ambitious teams build on. About this role You are a game developer or 3D artist who has shipped work through real production pipelines, and you have gone all-in on generative AI. You come from games, environment art, CGI, VFX or a neighbouring craft, and you know what makes an asset production-ready: topology, UVs, materials, LODs, rigs, lighting, performance budgets. You also treat image, video, 3D and audio models as everyday tools, and have strong opinions about where they fit in a pipeline and where they still fall short. At fal you will show what AI-native game development actually looks like. You will build games, worlds and assets end to end on our models, push those models into real engine workflows, and turn what you learn into demos, tooling and feedback that shape our product for the game studios and creators building on fal. What you’ll do Build playable games, environments and showcase pieces end to end using fal's image, video, 3D, audio and world models, alongside the tools studios already use, from Unreal, Unity and Godot to Maya, 3ds Max, Blender, Substance Painter, Nuke and Premiere Pro. Design AI-native production pipelines: concept to 3D asset, image to texture and material, video to animation and motion reference, generated audio and VFX, and get the results running in-engine. Stress-test new models on real game work as they land on fal, and give the model and product teams direct, specific feedback on quality, controllability and pipeline fit. Prototype tools, workflows and agent setups that game studios and creators can pick up and use, from scripts and Blender or engine plugins to ComfyUI-style graphs. Make the work visible: devlogs, breakdowns, videos and talks that show what is now possible, and help studios and partners adopt these workflows. Work closely with a small, fast team across product, research, go-to-market and our creative community Qualifications/Nice-to-haves 5+ years in game development, environment or character art, technical art, CGI, VFX, film or post-production, or a closely related field, with shipped or production work you can show. Strong, comfortable and excited using AI coding tools and agents to write the scripts that glue tools, models and APIs together, in Python, Blueprints, C# or whatever the job needs. Strong working knowledge of professional 3D, game and content-creation tools, for example game engines (Unreal, Unity, Godot), 3D packages (Maya, 3ds Max, Blender, Houdini, ZBrush), texturing (Substance Painter and Designer), compositing and VFX (Nuke, After Effects), and editing (Premiere Pro, DaVinci Resolve)",
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "title": "Associate Backend Engineer",
+   "company": "GitLab",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-09",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "summary": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software ",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Cloud DevOps Engineer",
+   "company": "AppGate Cybersecurity, Inc.",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-08",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: United States About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com. About the Rol",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138756",
+   "title": "DevOps Engineer (Deployment)",
+   "company": "Intermedia",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-08",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
+   "summary": "About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE ? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER ? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows c",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138759",
+   "title": "DevOps Engineer - Voice",
+   "company": "Intermedia",
+   "location": "UK Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-08",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
+   "summary": "About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you wonât be bored. You will find Intermedia is ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138748",
+   "title": "Engineering Manager â Backend",
+   "company": "Jitterbit",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-08",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+   "summary": "Company Description Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver the experiences and insights needed by enterprises of all sizes to accelerate their digital journey and future proof their business. Simply put, we power people to perform their best. Jitterbit",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "770660",
+   "title": "Integration Engineer (EMEA)",
+   "company": "Constructor",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "javascript",
+    "json",
+    "rest",
+    "http",
+    "less"
+   ],
+   "posted": "2026-12-09",
+   "expires": "24.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Integration-Engineer-EMEA/Constructor/770660",
+   "summary": "Constructor Inostranstvo, Inostranstvo | Rad od kuće 24.12.2026. JavaScript JSON REST HTTP LESS Intermediate Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Integration Engineer (EMEA) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Integration Engineer (EMEA) Constructor Inostranstvo | Rad od kuće 24.12.2026. JavaScript JSON REST HTTP LESS intermediate Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains. As an Integration Engineer, you will improve the e-commerce experience for hundreds of millions of users across the world by serving as the technical advisor to e-commerce companies (our customers) on integrating their websites and mobile applications with Constructor's platform. You are the technical expert customers rely on for guidance on how to integrate, advising their engineering teams on the APIs, libraries, and configuration that make the integration successful.This includes: Integration guidance. Working with customers to understand their architecture and goals and advising them on how to approach their technical integration in accordance with best practices. API and library expertise. Advising customers on how to integrate with Constructor's APIs and open source libraries. Technical advisory. Recommending proven technical approaches and informing integration decisions alongside the Technical Project Manager, Customer Success Manager, and other Engineering teams. Index architecture. Guiding customers in structuring their product catalogs, including catalog data, facets, sort orders, and results. Communication. Acting as the technical point of contact for customers and translating complex concepts into clear guidance. Continuous improvement. Capturing what you learn across integrations to strengthen Constructor's documentation, onboarding, and best practices. Requirements Experience in a customer-facing technical role such as solutions engineering, technical consulting, integration, or developer advisory work Knowledge of REST-based web services, APIs, and integration best practices Excellent communication and interpersonal skills, with the ability to explain complex technical concepts clearly to customer engineering teams and technical stakeholders Detail-oriented with a commitment to guiding customers to high-quality outcomes Strong problem-solving skills and a consultative approach to technical decision-making Preferred Qualifications Familiarity with structured data formats (JSON, CSV) and core search/index concepts Familiarity with debugging tools such as browser dev tools, API clients (e.g., Postman), or logs Understanding of server side and client side contexts, and network request routing / HTTP Familiarity working with open source libraries, JavaScript web application development, and integration patterns Proficiency using AI tools to accelerate technical work, such as AI coding assistants and LLM-based debugging or documentation workflows Benefits Unlimited vacation time - we strongly encourage all of our employees take at least 3 weeks per year Fully remote team - choose where you live Work from home stipend! We want you to have the resources you need to set up your home office Apple laptops provided for new employees Training and development budget for every employee, refreshed each year Maternity & Paternity leave for qualified employees Work with smart people who will help you grow and make a meaningful impact This position has a base salary ran",
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "770662",
+   "title": "Langfuse - Product Manager",
+   "company": "ClickHouse",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-09",
+   "expires": "24.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Langfuse-Product-Manager/ClickHouse/770662",
+   "summary": "ClickHouse Inostranstvo, Inostranstvo | Rad od kuće 24.12.2026. Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Langfuse - Product Manager Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Langfuse - Product Manager ClickHouse Inostranstvo | Rad od kuće 24.12.2026. senior Langfuse is hiring its first Product Manager. You will work with the founders to define the product vision and set the strategic direction. You will also work with Solution Architects, sales, and marketing. Your input will help shape product decisions. Engineers at Langfuse own delivery from start to finish. They help find solutions and turn them into technical requirements. They implement and launch the work. They support each launch with documentation and changelogs. They also speak directly with customers to receive feedback on features and educate the roadmap. The whole company helps shape the quarterly roadmap. The engineering team then delivers it. As Product Manager, you will look beyond the current quarter. You will build a deep understanding of our market and emerging trends. You will also study how engineers use AI to build agentic applications. You will use these insights to create clear product artifacts. They will define the user problems we want to solve and how we want to solve them. What you will do at Langfuse Shape the product direction and translate long-term opportunities into clear priorities. Turn customer, community, and market insights into decisions about what to build and what not to build. Lead new product areas from research and scoping through launch. Work closely with founders, engineers, designers on APIs, SDKs, infrastructure, UX, and documentation. Align founders, engineering, sales, marketing, and key customers without introducing unnecessary processes. Make the product-engineering team more effective through clear context, strong judgment, and concise written briefs. You will own the quarterly roadmapping process and propose in which direction we should develop Langfuse. What you will not do Project Management for engineers. Everyone here can organize themselves, you do not need to do this. Slice large projects into Linear tickets. Single engineers execute on large projects in Langfuse. Communicate between customers and engineers. Engineers talk to customers daily. What we are looking for An experienced PM from developer tools, observability, infrastructure, data, or a similarly technical product. Technical enough to reason credibly about APIs, SDKs, architecture, and UX tradeoffs. You are hands-on: you test products, you talk to users, you maybe build a small prototype. Strong strategic thinking, prioritization, and product taste. Comfortable with ambiguity, autonomy, and a fast-moving environment. Pragmatic, calm, organized, and focused on shipping. Excellent written and spoken communication. Deeply interested in AI and already using AI tools extensively. Experience with open source, enterprise software, or major platform shifts is a plus. Perks Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries. Healthcare - Employer contributions towards your healthcare. Equity in the company - Every new eligible team member who joins our company receives equity. Time off - Flexible time off in the US, generous entitlement in other countries. A USD$500 Home office setup if you’re a remote employee. Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites",
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "770661",
+   "title": "SDK Engineer - Python",
+   "company": "Supabase",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "python",
+    "rest",
+    "oauth"
+   ],
+   "posted": "2026-12-09",
+   "expires": "24.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/SDK-Engineer-Python/Supabase/770661",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 24.12.2026. Python REST Oauth Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "SDK Engineer - Python Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. SDK Engineer - Python Supabase Inostranstvo | Rad od kuće 24.12.2026. Python REST Oauth senior About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We're looking for a SDK Engineer - Python to join our SDK team and own how developers talk to Supabase from Python. You'll work closely with the rest of the SDK team, our Auth, Realtime, Storage, PostgREST, Functions, CLI and Docs teams, and the open-source community, helping us make the Python SDK a library Python developers genuinely enjoy using. Python developers reach Supabase from backend services, data pipelines, notebooks, and a growing number of AI agents and agent frameworks. The Python SDK is how all of them talk to the platform: database queries, auth, storage, realtime and edge functions, in both sync and async flavors. This is a library-authoring role, and the work happens in the open: public repos, public issue trackers, and API decisions whose consequences last for years. If you get satisfaction from a type checker that catches the bug before your users do, from an async client that cleans up after itself, and from an issue tracker that isn't a graveyard, you'll like it here. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that scale to millions. What You'll Be Responsible For Build and evolve our Python SDK across database, auth, storage, realtime and functions, with both sync and async APIs that feel natural in Python. Start new things. Alongside the maintenance work, find what's missing, make the case for it, and build it. Nobody will hand you the list. Work in the open. Triage inbound issues, review and shepherd outside contributions, keep CI and release automation healthy, and hold a clear, kind line on scope. Own the typing experience. Make the SDK fully typed and checker-friendly, so autocomplete and static analysis stay correct in real codebases. Keep us honest across environments. Multiple Python versions, sync and async frameworks, workers, serverless and notebooks — with dependency ranges that don't fight our users' projects. Test it, don't assume it. Work on realtime. Long-lived websocket connections, reconnection, and subscription and presence semantics. Track the platform. When auth, realtime, storage, postgrest or edge functions ship a change, make sure the SDK reflects it, and that we say so in the changelog. Design in public. Write the RFCs, migration guides, release notes and docs. Treat a breaking change as a deprecation path plus a migration story, not a version bump. Make our SDK legible to AI coding agents , which are now a major consumer of it. You Might Be a Good Fit If You Know modern Python typing deeply. You use generics, protocols, overloads and TypedDict as design tools, run strict type checking, and fix type errors without reaching for Any. Have authored or maintained a published library with a public API and users outside your own company. You know what it costs to change something people depend on. Know the maintainer side of open source. Issue triage at volume, reviewing outside PRs, release automation, changelogs and semver, secu",
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "title": "Senior Backend Engineer - Databases - Analytics | US | Remote",
+   "company": "Grafana Labs",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-09",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "summary": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observabili",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138754",
+   "title": "Senior FIPS Security Evaluator",
+   "company": "SGS",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-08",
+   "expires": null,
+   "salary": "110000-150000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
+   "summary": "Company Description SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138736",
+   "title": "System Engineering Manager, Commercial",
+   "company": "Everpure",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-08",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736",
+   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1138758",
+   "title": "Team Lead, DevOps Engineer (Unite Services)",
+   "company": "Intermedia",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-08",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
+   "summary": "*ALL CANDIDATES MUST BE LOCATED IN PORTUGAL* About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you w",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-09T13:01:17+00:00"
   },
   {
    "source": "infostud",
@@ -540,7 +876,7 @@
    "expires": "23.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Sales-Business-Development-Manager-Srbija-EU-SAD/HALO-Creative-Agency-d.o.o/770580",
-   "summary": "HALO Creative Agency d.o.o. Rad od kuće online intervju 23.12.2026. CRM Intermediate @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "HALO Creative Agency d.o.o. Rad od kuće online intervju 23.12.2026. CRM Intermediate",
    "matched": [
     "helloworld"
    ],
@@ -778,7 +1114,7 @@
    "expires": "23.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Technical-Integration-Specialist-EMEA/Constructor/770502",
-   "summary": "Constructor Inostranstvo, Inostranstvo | Rad od kuće 23.12.2026. JavaScript JSON REST HTTP LESS Intermediate Novo",
+   "summary": "Constructor Inostranstvo, Inostranstvo | Rad od kuće 23.12.2026. JavaScript JSON REST HTTP LESS Intermediate global.searchSelectItemEvents = {\"770706\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_770706\",\"item_name\":\"Marketing Specialist (German required)\",\"item_index\":0,\"item_brand\":\"netcare d.o.o.\",\"item_category\":\"marketing referent\",\"item_category2\":\"Prodaja \\/ konsultanti\",\"it",
    "matched": [
     "helloworld"
    ],
@@ -917,7 +1253,7 @@
    "expires": "22.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Full-Stack-Mobile-Developer-Java-React-Native/Proximus-d.o.o/770341",
-   "summary": "Proximus d.o.o. 4 Rad od kuće online intervju 22.12.2026. MySQL SQL JavaScript CSS iOS Android Java Oracle NoSQL Git Objective-C ARM Azure Couchbase DevOps C SASS Swift TypeScript Cloud Agile RESTful Microservices Kotlin React Native Senior Istaknuti poslodavci konkuriši među prvima",
+   "summary": "Proximus d.o.o. 4 Rad od kuće online intervju 22.12.2026. MySQL SQL JavaScript CSS iOS Android Java Oracle NoSQL Git Objective-C ARM Azure Couchbase DevOps C SASS Swift TypeScript Cloud Agile RESTful Microservices Kotlin React Native Senior",
    "matched": [
     "helloworld"
    ],
@@ -1165,7 +1501,7 @@
    "expires": "22.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Data-API-Engineer/Supabase/770283",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. SQL Linux PostgreSQL C Intermediate Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. SQL Linux PostgreSQL C Intermediate",
    "matched": [
     "helloworld"
    ],
@@ -1207,7 +1543,7 @@
    "expires": "22.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Manager-Data-Science/Fundamental/770287",
-   "summary": "Fundamental Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. Nexus Foundation Intermediate global.searchSelectItemEvents = {\"770446\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_770446\",\"item_name\":\"Data Center Technician\",\"item_index\":0,\"item_brand\":\"CCBill SRB d.o.o. - phoenixNAP\",\"item_category\":\"IT Technician\",\"item_category2\":\"Podr\\u0161ka\",\"item_category3\":\"junior\",\"item_",
+   "summary": "Fundamental Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. Nexus Foundation Intermediate global.searchSelectItemEvents = {\"770706\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_770706\",\"item_name\":\"Marketing Specialist (German required)\",\"item_index\":0,\"item_brand\":\"netcare d.o.o.\",\"item_category\":\"marketing referent\",\"item_category2\":\"Prodaja \\/ konsultanti\",\"item_category3\":",
    "matched": [
     "helloworld"
    ],
@@ -1332,7 +1668,7 @@
    "expires": "22.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Software-Engineer-Turso/Supabase/770284",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. AWS SQLite Cloud Embedded Kubernetes Senior Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. AWS SQLite Cloud Embedded Kubernetes Senior",
    "matched": [
     "helloworld"
    ],
@@ -1361,54 +1697,12 @@
    "expires": "22.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Sr.-Engineer-Infrastructure-Security/Zapier/770285",
-   "summary": "Zapier Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. JavaScript Python AWS Docker Foundation SaaS Cloud Kubernetes Senior Novo",
+   "summary": "Zapier Inostranstvo, Inostranstvo | Rad od kuće 22.12.2026. JavaScript Python AWS Docker Foundation SaaS Cloud Kubernetes Senior",
    "matched": [
     "helloworld"
    ],
    "details": "Sr. Engineer, Infrastructure Security Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Sr. Engineer, Infrastructure Security Zapier Inostranstvo | Rad od kuće 22.12.2026. JavaScript Python AWS Docker Foundation SaaS Cloud Kubernetes senior AI at Zapier At Zapier , we build and use automation every day to make work more efficient, creative, and human. So if you’re using AI tools while applying here - that’s great! We just ask that you use them responsibly and transparently . Check out our guidance on How to Collaborate with AI During Zapier’s Hiring Process , including how to use AI tools like ChatGPT, Claude, Gemini, or others during our hiring process - and when not to. Location: NAMER/EMEA Role Overview Zapier is on a mission to democratize automation while protecting the security and privacy of millions of users worldwide. We safeguard sensitive data and build trust through robust security measures that enable our teams to move fast, safely. We’re looking for a Senior Infrastructure Security Engineer to help maintain and raise the security bar across our production environments. In this role, you’ll contribute to designing and operating secure infrastructure, collaborating closely with senior engineers while taking ownership of well-defined initiatives. This role is ideal for someone with a strong infrastructure security foundation who’s ready to grow in a high-impact, remote-first environment. About You You know how to secure the cloud: You have hands-on experience securing SaaS products and maintaining compliance with frameworks like SOC2,HIPAA/HITRUST, AWS FTR, or ISO 27001 You have an understanding of modern cloud technology components and deployment patterns: Proficient with Infrastructure-as-Code (Terraform, CloudFormation), AWS, Kubernetes, and Python, Go or JavaScript. Experience with security tools like a CSPM (Wiz), vulnerability scanners, and lifecycle management solutions. You take data governance infrastructure seriously: Whether it’s via database column tagging, leveraging inline data sanitization, or some combination, you’re familiar with securing data as it moves betweens systems. Security Mindset: You understand modern deployment patterns (isolated VMs, k8s, serverless) and can identify and mitigate common cloud security risks. Collaborative Approach: You work well with senior engineers, platform teams, and other security specialists, and you’re comfortable asking questions, reviewing code & design, sharing ideas, and learning from others. Remote-Ready: You excel in asynchronous communication and self-manage effectively in a fully remote, distributed team. Adaptable: You’ve experienced the fast pace of a growing company and can adjust processes and tools to fit evolving needs. What You’ll Do Identify & Mitigate Risks: Spot and address security gaps in infrastructure to improve resilience and reduce risk. Harden Infrastructure: Apply secure-by-default designs across data, endpoints, tools, and processes. Build Scalable Processes: Collaborate on paved-path tooling and processes that enforce least-privilege access while enabling engineering velocity. Develop & Audit IaC: Improve Terraform configurations for security, scalability, and reliability. Triage Fleet Security Posture: Operate and maintain tools that detect and track misconfigurations and vulnerabilities; ensure timely patching and mitigation. Collaborate Across Teams: Partner with Platform, Engineering, and other Security te",
    "first_seen": "2026-12-07T10:02:04+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138629",
-   "title": "QA Lead, AI Quality Engineering",
-   "company": "Urrly",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": "125000-155000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
-   "summary": "QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses, separate deterministic assertions from scored AI evaluation, and make failures reproducible, actionable, and fast for engineers to diagnose. Youâll join a confidential AI-native healthcare",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T21:23:52+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138619",
-   "title": "Senior Back-End Java Engineer (CX domain)",
-   "company": "Miratech",
-   "location": "Canada Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
-   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T21:23:52+00:00"
   },
   {
    "source": "weworkremotely",
@@ -1428,132 +1722,6 @@
     "weworkremotely"
    ],
    "first_seen": "2026-12-06T21:23:52+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138618",
-   "title": "Site Reliability Engineer (AWS & GCP)",
-   "company": "Miratech",
-   "location": "Canada Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
-   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T21:23:52+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138627",
-   "title": "Technology Operations Specialist",
-   "company": "How to Manage a Small Law Firm",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
-   "summary": "How To Manage A Small Law Firm (HTM) | Full-Time | Remote + In-Person Executive Support Are you the person everyone calls when technology breaks, access needs to be granted, or something just doesnât add up? At How To Manage A Small Law Firm (HTM) , we move fast. New platforms get adopted quickly, developers need access yesterday, and our leaders rely on technology to keep the business moving. W",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T21:23:52+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138593",
-   "title": "Account Executive, China",
-   "company": "Everpure",
-   "location": "Asia",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
-   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T09:01:26+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138597",
-   "title": "Account Executive, Expansion Brazil",
-   "company": "Snowflake",
-   "location": "Latin America",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
-   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T09:01:26+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138584",
-   "title": "Head of Global Campaigns",
-   "company": "Asana",
-   "location": "Worldwide",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
-   "summary": "We're hiring a Head of Global Campaigns to own Asana's global pipeline engine. You'll set the strategy for and run full-funnel demand programs across enterprise and commercial segments, turning Asana's agentic platform positioning into campaigns that generate real pipeline and accelerate revenue. You'll lead a team of demand generation strategists and work closely with field marketing, partner mar",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T09:01:26+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138607",
-   "title": "Manager, Solution Engineering (Acquisition)",
-   "company": "Snowflake",
-   "location": "Europe",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
-   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individ",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-06T09:01:26+00:00"
   },
   {
    "source": "weworkremotely",
@@ -1592,120 +1760,6 @@
     "weworkremotely"
    ],
    "first_seen": "2026-12-06T09:01:26+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-solvative-data-engineer-immediate-joining-needed?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Data Engineer [Immediate Joining Needed]",
-   "company": "Solvative",
-   "location": "Asia Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/solvative-data-engineer-immediate-joining-needed?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Ahmedabad, IN Job Title: Data Engineer Location: Remote (India) Development Center: Ahmedabad, Gujarat, India Headquarters: Dallas, USA Experience: 2-4 years Role Summary We are looking for a Data Engineer with strong SQL and programming skills who can design,build, and optimize scalable data pipelines and platforms — and who genuinely understands thedata they move. Beyond writing co",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-05T21:21:55+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Demo Platform Engineer",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Demo Platform Engineer to build and scale the platform that powers customer demonstrations, evaluations, and internal enablement. This is a 100% remote position, with the opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecurity software is trusted ",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-05T21:21:55+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Site Reliability Engineer (DevOps)",
-   "company": "Jibble Group",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Worldwide Our Mission To help businesses save time and money, and unleash their human potential. Our vision is to power and empower millions of businesses with our software. About Jibble Group We’re a scale-up in the Workforce Management space that has fully embraced remote work since 2017. Headquartered in London, UK. We launched PayrollPanda.my and Jibble.io in 2016 and 2017 respec",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-05T21:21:55+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-sezzle-junior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Junior Software Engineer (Mexico)",
-   "company": "Sezzle",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Mexico, Remote The salary range for this role is $1,500 - $2,700 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming paymen",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-05T09:20:14+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-sezzle-junior-software-engineer-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Junior Software Engineer (Turkey)",
-   "company": "Sezzle",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Türkiye, Remote The salary range for this role is $1,500 - $3,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payme",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-05T09:20:14+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Backend Engineer, IAM",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-05",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-05T09:20:14+00:00"
   }
  ]
 }
