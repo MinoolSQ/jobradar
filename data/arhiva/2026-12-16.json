@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T08:57:14+00:00",
+ "generated_at": "2026-12-16T21:51:24+00:00",
  "window_days": 3,
  "cutoff": "2026-12-13",
- "count": 27,
- "new_count": 4,
+ "count": 37,
+ "new_count": 10,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 8,
+   "vraceno": 9,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 18,
+   "vraceno": 23,
    "strane": 1,
    "stop": "kraj"
   },
@@ -62,7 +62,7 @@
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 6,
+   "vraceno": 9,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 4,
+   "vraceno": 8,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,23 +102,23 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 21,
-   "strane": 1,
+   "vraceno": 31,
+   "strane": 2,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 11,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 39,
+   "vraceno": 53,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 79,
-   "strane": 3,
+   "vraceno": 96,
+   "strane": 4,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,37 +127,286 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 13,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 43,
-   "strane": 2,
+   "vraceno": 63,
+   "strane": 3,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 2,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "mrezni": {
-   "vraceno": 1,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "windows": {
    "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
+  "mrezni": {
+   "vraceno": 2,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "windows": {
+   "vraceno": 4,
+   "strane": 1,
+   "stop": "kraj"
+  },
   "racunari": {
-   "vraceno": 56,
-   "strane": 2,
+   "vraceno": 69,
+   "strane": 3,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "771645",
+   "title": "IT Specialist",
+   "company": "PhiAcademy d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "CISCO",
+    "Sistemska administracija",
+    "SaaS"
+   ],
+   "posted": "2026-12-16",
+   "expires": "31.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-specialist/phiacademy-doo/771645",
+   "summary": "The Information Technology Specialist supports internal users and administers SaaS tools while helping automate business processes through software integrations. The full-time hybrid role is based in Belgrade, with flexibility for some remote work.",
+   "matched": [
+    "administrator",
+    "it support"
+   ],
+   "first_seen": "2026-12-16T21:51:24+00:00",
+   "details": "O poslodavcu About the job PhiAcademy, founded in 2011, is renowned for revolutionizing the beauty industry with its innovative techniques, particularly in eyebrow shaping, under the brand name PhiBrows. Embracing the concept​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ of beauty through golden proportions, the company offers comprehensive training programs designed to optimize learning efficiency and accommodate modern lifestyles. Role Description This is a full-time role for an Information Technology Specialist at PhiAcademy d.o.o. in Belgrade, Serbia. The IT Specialist will be responsible for the day-to-day tasks related to network administration, troubleshooting, network security, and providing support​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ to internal users. A focus of the role is managing our SaaS ecosystem and automating business processes by integrating software tools. This is a hybrid role, located in Belgrade with flexibility for some remote work. Key Responsibilities Help administer and configure the company's SaaS tools; Build and maintain simple automations and integrations between software systems with​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ guidance from senior colleagues; Help identify repetitive processes that can be automated and document them; Manage user accounts, roles, licenses and access permissions; Provide first-line IT support to internal users and resolve common issues; Assist with network administration, troubleshooting and security tasks; Coordinate with external IT partners and service providers when needed; Document workflows, integrations and procedures. Reference: Bd4gpSIAXFzPXw Qualifications Network Administration and​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ Troubleshooting skills; Basic Information Technology and Network Security skills; Internal customers/users service skills; Good understanding of networking basics and troubleshooting; Basic understanding of APIs and integrations is a plus; Interest in or first experience with process automation and no-code/low-code tools; Strong analytical and problem-solving skills; Good communication and interpersonal skills; 1-3 years of experience in IT support or a related field (internships, student work and personal​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ projects count); Associate or Bachelor's degree in Information Technology or a related field is a plus; Relevant certifications (e.g. Cisco, CompTIA) are a plus; Good English; German language proficiency is a plus. PhiAcademy DOO Bulevar oslobođenja 137, Beograd, Srbija PIB: 108591629 Matični broj: 21030309 Više o poslodavcu Više o poslodavcu na HelloWorld Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Specialist IT Specialist Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Emp"
+  },
+  {
+   "source": "infostud",
+   "id": "771589",
+   "title": "IT administrator",
+   "company": "Pelcer d.o.o.",
+   "location": "Subotica",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Windows",
+    "VPN",
+    "Sistemska administracija",
+    "Pantheon",
+    "SolidWorks"
+   ],
+   "posted": "2026-12-16",
+   "expires": "31.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-administrator/pelcer-doo/771589",
+   "summary": "IT administrator obezbeđuje pouzdan rad računara, mreže i internih sistema u kompaniji koja se bavi industrijskom automatizacijom. Pruža tehničku podršku kolegama u kancelariji i na daljinu, uz upravljanje nalozima, licencama i rezervnim kopijama.",
+   "matched": [
+    "sistem administrator",
+    "administrator",
+    "it podrska",
+    "tehnicka podrska",
+    "mrezni",
+    "windows",
+    "racunari"
+   ],
+   "first_seen": "2026-12-16T21:51:24+00:00",
+   "details": "O poslodavcu Naša kompanija ima višegodišnje iskustvo u oblasti industrijske automatizacije i bavi se projektovanjem, izvođenjem i realizacijom projekata, mašina i sistema automatskog upravljanja u industriji. Grane industrije u kojima smo najviše prisutni su automobilska industrija, industrija proizvodnje i skladištenja stočne hrane i žitarica, industrija​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ pića, a nisu nam strani ni ostali izazovni projekti automatizacije iz drugih grana industrije. Naš tim se širi, a sa njim i složenost naših internih sistema i opreme. Kako bismo obezbedili pouzdanu tehničku podršku svim kolegama, potreban nam je: IT administrator Vaša zaduženja: Instalacija, podešavanje i održavanje Windows računara (laptopovi i desktopovi) i priključivanje korisnika na mrežu i interne sisteme; Instalacija i ažuriranje softvera (npr. programi za PLC programiranje, SolidWorks, 3DEXPERIENCE, Pantheon, MS Office...), AI alata i vođenje računa o licencama, uključujući licence na​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ USB ključu i mrežne licence; Otvaranje, održavanje i gašenje korisničkih naloga i prava pristupa u internim sistemima: Google nalozi, Nextcloud, QNAP, Pantheon i mejl nalozi u cPanel‑u, kada kolega dolazi, menja poziciju ili odlazi; Bekap podataka i radnih stanica, uz redovnu proveru da li se bekap zaista može vratiti; Održavanje periferne i komunikacione opreme: štampači, IP telefoni, oprema za video sastanke, video nadzor, projektori; Planiranje nabavke i dodela računarske opreme, uz vođenje evidencije o opremi, licencama i​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ pretplatama; Podrška kolegama kod hardverskih i softverskih problema, u kancelariji i na daljinu, uključujući kolege na terenu; Održavanje računarske mreže, Ubiquiti (UniFi) Wi‑Fi sistema, rutera, firewall‑a i VPN pristupa; Upravljanje antivirus konzolom i bezbednosnim podešavanjima na svim uređajima; Pisanje kratkih internih uputstava i dokumentacije (mreža, lozinke, procedure); Rad na unapređenju bezbednosti i funkcionisanja internih sistema; Analiza dostupnosti i funkcionalnosti novih softverskih rešenja uključujući i AI alate za unapređenje procesa. Reference: Bd4gpSIAXFzPXw Uslovi: Prethodno radno iskustvo na poziciji IT administratora ili sličnim poslovima tehničke podrške i održavanja sistema. Dobro snalaženje​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ u Windows operativnom sistemu, osnovama mrežnih protokola (VPN, firewall, Wi-Fi), administraciji korisničkih naloga i bekap procedurama. Sposobnost da svoj pristup i način objašnjavanja prilagodite različitim sagovornicima. Otvorenost za učenje specifičnih softvera. Pedantnost u vođenju evidencije licenci i opreme. Sposobnost da samostalno odredite prioritete kada stigne više zahteva istovremeno. Šta nudimo? Kod nas ne postoje dva ista projekta, pa ni izazovi u IT-u nikada nisu monotoni. Podršku i prostor za stalno stručno usavršavanje i učenje novih tehnologija i alata u praksi. Rad u ambicioznom​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ i prijateljski nastrojenom timu gde se otvoreno razmenjuju ideje i podstiče saradnja. Stimulativna primanja u skladu sa iskustvom i doprinosom. Ukoliko se pronalazite u ovom opisu i imate potrebno znanje i iskustvo, prijavite se i pridružite našem timu. PeLCer d.o.o. PeLCer d.o.o. Subotica je preduzeće osnovano 2007. godine, nastalo prema potrebama tržišta za pružanje usluga u oblasti automatizacije, regulacije i upravljanja u industriji. Korisnici naših usluga su kako proi"
+  },
+  {
+   "source": "infostud",
+   "id": "771665",
+   "title": "Integration Manager",
+   "company": "Digitec Galaxus d.o.o.",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "Jira",
+    "Confluence",
+    "Podrška",
+    "ERP"
+   ],
+   "posted": "2026-12-16",
+   "expires": "31.12.2026",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/integration-manager/digitec-galaxus-doo/771665",
+   "summary": "The Integration Manager connects partners’ product, offer and order data to an e-commerce platform, guiding integrations from technical analysis through go-live. The role also monitors data flows and resolves technical issues to maintain reliable processing.",
+   "matched": [
+    "data platform",
+    "it support"
+   ],
+   "first_seen": "2026-12-16T21:51:24+00:00",
+   "details": "O poslodavcu As the top Swiss e-commerce platform, with a crew of over 4’000 across Switzerland, Germany, and Serbia, Galaxus is poised to move into new markets. Our driving force is our determination to keep challenging the status quo. That’s why we’re on the lookout for characters who’re passionate about making genuine improvements. We’ll give you the freedom and trust to make an impact, to grow with us and to be yourself. Act g alactic . Be you . As an Integration Manager, you are responsible for the technical and process-related integration of our partners’ product, offer, and order data. You support new partners from the initial​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ technical analysis and solution design through configuration and testing to a successful go-live, ensuring that their data can be transferred in a technically correct and complete manner and processed reliably within our system landscape. You monitor and optimise existing integrations, analyse technical errors and irregularities, and develop sustainable solutions together with internal and external stakeholders. You work with different integration methods, such as direct interfaces, standardised EDI processes, plugins, and middleware, and ensure stable and efficient data flows. Your responsibilities Technical Partner Integration: You plan, coordinate, and implement technical partner integrations for product, offer, and order data. You analyse the technical requirements, configure data sources and interfaces, and support partners from the design and testing phase through to a successful go-live. You ensure that the selected integration methods comply with our technical standards. Technical Data Quality and Operational Stability: You ensure that data and feeds are technically correct, can be transferred completely, and can be processed reliably. You monitor existing integrations, analyse technical errors and irregularities, and coordinate sustainable solutions with the relevant stakeholders. For order data, this​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ includes in particular the technical processing of orders, delivery notifications, invoices, SSCC information, tracking data, and response files. Consulting and Coordination: You act as the technical point of contact for partners as well as internal and external stakeholders during the integration process and ongoing operations. You advise on suitable integration methods, coordinate requirements and dependencies, and ensure clear communication. You independently plan and prioritise your integrations in coordination with the relevant departments. Support, Documentation, and Knowledge Transfer: You provide second-level support for complex technical questions related to partner integrations. You create and maintain relevant technical and process documentation and proactively share your knowledge within the team. In doing so, you support consistent ways of working and the development of common standards. Continuous Improvement: You challenge existing processes and integration methods and identify technical or process-related optimisation opportunities within your area of responsibility. You actively contribute improvement proposals and support their implementation in daily operations. Your focus is on making integration processes more stable, efficient, and understandable. Other Tasks: Taking on additional tasks as required or as assigned by your line​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ manager. Reference: Bd4gpSIAXFzPXw Y"
+  },
+  {
+   "source": "infostud",
+   "id": "771641",
+   "title": "SQA Engineer",
+   "company": "IGT D&B d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "QA",
+    "Hardware"
+   ],
+   "posted": "2026-12-16",
+   "expires": "15.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/sqa-engineer/igt-d-b-doo/771641",
+   "summary": "The SQA Engineer independently tests slot games to verify mechanics, payouts, and regulatory compliance before release. The role uses a hybrid setup in Belgrade, with manual testing mainly performed in the office on physical slot machines.",
+   "matched": [
+    "it support"
+   ],
+   "first_seen": "2026-12-16T21:51:24+00:00",
+   "details": "O poslodavcu Your growth matters. At IGT, we're building a culture where people Innovate with Purpose, Compete Intensely & Win, Lead with Heart, Make It Matter, and Create Value. Grow your career while helping shape what's next. Build what's next at IGT. Hiring location: Serbia, Belgrade Employment type: Full-time position through employment contract. Requirement: Candidates must be fully eligible to work full-time under a local employment contract in​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ Serbia Work setup: Hybrid, connected to the local office in Belgrade Ideal candidate profile The ideal candidate has at least 3 years of hands-on experience in software testing, including experience within the gaming industry, with a strong understanding of game mechanics, QA methodologies, and testing processes. They are highly independent, analytical, and capable of managing complex testing assignments from initial planning through completion. They demonstrate sound judgment, take initiative, and consistently deliver high-quality results with minimal supervision. Key attributes include: Advanced knowledge of QA methodologies, testing procedures, and defect management; Strong understanding of game mechanics and testing requirements; Ability to independently analyze complex technical documentation; Excellent analytical, investigative, and problem-solving skills; Ability to plan, prioritize, and manage complex testing activities independently; Strong ownership mindset with the ability to drive​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ assignments through to completion; Excellent communication skills in English (written and spoken); Willingness to work in the office with physical slot machines. Reference: Bd4gpSIAXFzPXw Bonus points if you have Experience testing software on dedicated hardware platforms; Experience improving QA processes or developing testing strategies; Experience mentoring or providing technical guidance to other QA engineers; Experience testing gambling software or casino slot games; Knowledge of slot game mathematics, RTP, progressive jackpots, and payout validation; Experience with regulatory compliance and game certification requirements. Key responsibilities include: Taking end-to-end ownership of complex slot game testing assignments; Developing and executing comprehensive test scenarios based on game requirements and technical documentation; Validating game mechanics, bonus features, payouts, and mathematical behavior; Identifying testing gaps, assessing risks, and ensuring appropriate test coverage; Investigating complex defects, coordinating with relevant teams, and driving​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ issues through resolution; Managing testing priorities, addressing blockers, and ensuring timely completion of assigned activities; Ensuring testing activities comply with established QA procedures and regulatory requirements; Evaluating test results and providing clear recommendations regarding release readiness; Contributing to continuous improvements in testing processes and overall QA efficiency; Sharing technical knowledge and supporting less-experienced QA team members. Role overview As a SQA Engineer, you will play a key role in ensuring our slot games meet the highest quality standards, including functional accuracy, payout accuracy, visual polish, jurisdictional compliance, and a smooth player experience. You will be trusted to manage demanding testing assignments independently, applying your industry experie"
+  },
+  {
+   "source": "infostud",
+   "id": "771521",
+   "title": "Senior D365 F&O SCM Functional Consultant",
+   "company": "goodID team d.o.o.",
+   "location": "Brčko (BiH), rad od kuće ili iz kancelarije",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Prodaja / konsultanti",
+    "Agile"
+   ],
+   "posted": "2026-12-16",
+   "expires": "15.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/senior-d365-f-o-scm-functional-consultant/goodid-team-doo/771521",
+   "summary": "The D365 F&O SCM Functional Consultant supports supply chain processes from requirements through go-live, configuring logistics modules and guiding testing and training. The customer project combines on-site work in Bosnia and Herzegovina with remote work.",
+   "matched": [
+    "it support"
+   ],
+   "first_seen": "2026-12-16T21:51:24+00:00",
+   "details": "O poslodavcu Overview: We are looking for a senior consultant for Microsoft Dynamics 365 F&O SCM for a customer project in Bosnia and Herzegovina. The role is functional, not technical: no X++ development is expected. Position: D365 F&O SCM Functional Consultant Role type: Functional consultant (process,​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ configuration, testing, training) Location: Bosnia and Herzegovina, on site at the customer and remote (The successful candidates can mostly work from home or from our Brcko office, whatever they prefer. On some days they have to work on-site at our customers premises.) Start: April 2027 Duration: 70–90 days Languages: English and Serbocroatian, both fluent Experience: 3–5 years of professional experience D365 F&O SCM Functional Consultant: The SCM consultant owns the logistics and supply chain processes in D365 Supply Chain Management, from requirements to​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ go-live support. Responsibilities: Run workshops with purchasing, sales, warehouse and production key users and document to-be processes; Configure Procurement & Sourcing, Sales & Marketing and Product Information Management; Set up Inventory Management and Warehouse Management (sites, warehouses, locations, item model groups); Configure master planning and, if in scope, Production Control; Set up costing (standard / moving average) together with the Finance consultant; Prepare and validate data migration (products, BOMs, open orders, stock on hand); Write functional specifications for​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ reports, documents, integrations and extensions; Prepare and run test scenarios (SIT, UAT) and support key users during testing; Train key users and write user documentation; Support cutover, go-live and hypercare. Reference: Bd4gpSIAXFzPXw Required skills: Hands-on configuration experience in D365 F&O Supply Chain Management (or AX 2012 plus D365); At least one full implementation lifecycle, ideally as module lead; Good understanding of procure-to-pay, order-to-cash and inventory processes; Understanding of the financial integration of logistics (inventory valuation, posting profiles); Warehouse Management (WHS) and​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ mobile device setup is a plus; Certification (preferred): MB-330 Microsoft Dynamics 365 Supply Chain Management Functional Consultant. Common requirements: Experience: 3–5 years of professional experience as a D365 F&O functional consultant; Role focus: functional, not technical – configuration, process design, testing and training, no development; Languages: fluent English and Serbocroatian, spoken and written; workshops and documentation in both languages; Location: based in Bosnia and Herzegovina or remote; On-site availability: available to work on site at the customer in Bosnia and Herzegovina and remotely; Availability: start in April 2027 for 70–90 days; Way of​​‌‌⁠‌⁠‍​‍​​‍‍‌‌​‍​‍​​​​‌‌⁠​‌‌⁠​⁠​⁠⁠‌‌⁠⁠ working: independent, structured, confident with customer key users and management; Team: experience in international project teams and with agile or Microsoft Success by Design approaches. Nice to have: German language skills; Experience in manufacturing or distribution companies. Applications: Apply electronically. goodID team d.o.o. The goodID Group is a German IT services group specialising in output management, document management and ERP integration, with a strong focus on Microsoft Dynamics 365. It is headquartered in Neck"
+  },
+  {
+   "source": "helloworld",
+   "id": "771580",
+   "title": "Lead AI Engineer",
+   "company": "Clera",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "saas",
+    "hardware",
+    "erp",
+    "typescript",
+    "cloud"
+   ],
+   "posted": "2026-12-16",
+   "expires": "31.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Lead-AI-Engineer/Clera/771580",
+   "summary": "Clera Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. SaaS Hardware ERP TypeScript Cloud Intermediate Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Lead AI Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Lead AI Engineer Clera Inostranstvo | Rad od kuće 31.12.2026. SaaS Hardware ERP TypeScript Cloud intermediate About the Role Join a B2B SaaS team serving the real estate sector as its founding engineering lead. You will take end-to-end ownership of a live platform and introduce an AI-first approach to building, then grow and mentor the engineering team. What You'll Do Own the architecture, code, infrastructure, security, and releases of a live multi-tenant platform. Modernize web and mobile codebases using agentic development tools, tests, CI/CD, feature flags, and preview environments. Build production AI features, including agents for resident requests and an AI layer that helps operators turn data into actions. Develop evaluations and guardrails for AI features, with GDPR and data protection built in. Automate internal workflows with agents and MCP integrations for sales, customer success, and operations. Maintain APIs and data flows connecting to ERP systems and hardware partners. Set engineering practices for AI-assisted development, then hire and mentor engineers. What We're Looking For At least 3 years shipping production software, ideally with end-to-end ownership in a startup or small team. Strong full-stack TypeScript skills and solid cloud, database, and API fundamentals. Production experience building LLM features or agents, including tool use, retrieval, evaluations, and attention to cost and latency. Regular use of agentic coding tools and experience reviewing and verifying AI-generated code at scale. Experience modernizing live systems while maintaining customer reliability, and building security and GDPR protections into multi-tenant products. Experience with web and mobile applications, component-based frontend frameworks, tests, CI/CD, feature flags, and preview environments. Cloud, platform, or developer experience from high-scale or hyperscaler environments is useful, as is founding engineer or early-stage leadership experience. Fluent English; German is not required. Public examples of technical work are welcome. Compensation & Benefits €100,000 to €115,000 annual base salary, depending on experience, plus virtual share options. A generous AI tooling budget and hardware of choice are provided. Visa sponsorship policy was not specified. Location Fully remote across Europe, with occasional visits to the office in Düsseldorf, Germany. Travel is paid. Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. [email protected] :~# Helloworld.rs koristi kolačiće kako bi ti pružao najbolje korisničko iskustvo. Nastavkom korišćenja sajta smatraćemo da imamo saglasnost sa korišćenjem kolačića. Više o kolačićima možeš pročitati ovde . U redu Kontaktiraj nas Text... Ime E-mail Tema * Izaberi sa liste Problem pri slanju prijave za posao Problem sa registracijom ili loginom Odjava sa mejling liste Aktivacija ili deaktivacija korisničk",
+   "first_seen": "2026-12-16T21:51:24+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "771582",
+   "title": "Product Lead - Analytics & OLAP",
+   "company": "Supabase",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sql"
+   ],
+   "posted": "2026-12-16",
+   "expires": "31.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Product-Lead-Analytics-OLAP/Supabase/771582",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. SQL Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Product Lead - Analytics & OLAP Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Product Lead - Analytics & OLAP Supabase Inostranstvo | Rad od kuće 31.12.2026. SQL senior About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We're looking for a Product Lead to join our Product Management team to lead Analytics and OLAP initiatives at Supabase. Developers build applications using Supabase Postgres, and want to analyze their application data without ever leaving Supabase. We're imagining new products and features to help with that, and you'll own these problems and solutions, from understanding the early customer needs through to ongoing scaling operations. You'll work closely with customers, with a dedicated engineering team, and with partners across Product Management, Design and GTM. This is a hands-on role today, and it can grow into leading a team as the product area grows. This role is ideal for someone who's excited about building tools for millions of developers and who has built a new product from ‘zero to one’. What You'll Be Responsible For Own the product strategy and roadmap for analytics and OLAP at Supabase. Identify and onboard early customers and design partners, collaborate with them frequently, and bring what you learn back to the roadmap. Own the problem statements and solution rationale behind the roadmap, and decide with Engineering and Design what gets built and in what order. Own packaging and pricing, working with Pricing, Finance and Billing. Define what success looks like, instrument it end to end, and use the data to decide what gets built next. Shape how AI agents work with analytical data on Supabase, as well as how people do. Keep Engineering, Design and GTM aligned. You'll own the plan of record for what's coming, why, and in what order. You Might Be a Good Fit If You Must have Have 8+ years of Product Management experience on developer tools, or are an ex-founder with equivalent depth. Have taken a product or a major feature from zero to one. You found the first customers, shaped the first release and launched it. Have set direction for a product area and owned its pricing or a revenue number. Have led a high-visibility initiative with founder or executive attention. Build with what you own. You follow a design discussion, write SQL and form opinions through first-hand use. Work async by default. Supabase is fully remote. You make decisions in writing and move work forward without meetings. Strong signal Owned an analytics, OLAP or data warehouse product. Worked with the open data ecosystem, such as DuckDB or Parquet. Founded a data or analytics startup. Shipped something using Supabase. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insur",
+   "first_seen": "2026-12-16T21:51:24+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139005",
+   "title": "Sales & Solutions Specialist",
+   "company": "Adobe",
+   "location": "Asia",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-15",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-sales-solutions-specialist-adobe-1139005",
+   "summary": "TheÂ Sales Specialist Â is the primary resource for the sales teams for Document Cloud/CC and will work in conjunction with the sales team as the key advisor. Sales Specialist will help sales teams build, maintain and advance sales stages/pipeline and meeting the required opportunity closure ratio. The specialist articulates return on investment, solution positioning and associated value propositi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-16T21:51:24+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "771581",
+   "title": "Senior Growth Engineer, Acquisitions",
+   "company": "Sanity",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "node",
+    "c",
+    "saas",
+    "typescript",
+    "figma",
+    "seo"
+   ],
+   "posted": "2026-12-16",
+   "expires": "31.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-Growth-Engineer-Acquisitions/Sanity/771581",
+   "summary": "Sanity Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. Node Node.js C SaaS TypeScript Figma SEO Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior Growth Engineer, Acquisitions Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Growth Engineer, Acquisitions Sanity Inostranstvo | Rad od kuće 31.12.2026. Node Node.js C SaaS TypeScript Figma SEO senior At Sanity , we’re building the future of AI content operations. Our AI Content Operating System gives teams the freedom to model, create, and automate content the way their business works, accelerating digital development and supercharging content operations efficiency. Companies like SKIMS , Figma , Riot Games , Anthropic , COMPLEX , Nordstrom , and Morning Brew use Sanity to power and automate their content operations. This is a unique opportunity to take agentic advertising into production on real budget, alongside a small, AI-native team that already builds its own agents on Sanity, including an ads-as-code renderer, a brief-to-campaign app and a campaign orchestration layer that agents use through MCP. You’ll sit in Systems Engineering with a dotted line to Growth Marketing, and your job is to take our agentic ads workflow into production across ten channels, where we run 300+ campaigns and to 100+ million impressions a month. You’ll model briefs, creative, and brand guidance in Content Lake and use Sanity Studio and the App SDK to give marketers control over what agents launch. Some of these agents spend real budget, which is what makes this hard and interesting: you’ll decide what they can do on their own and what needs a marketer’s approval. We’re working toward a 2x return on ad spend through the agentic workflow and 500+ structured experiments a quarter across paid and web. You’ll also grow Sanity’s visibility in AI answers and measure how often buyer visits turn into marketing-qualified leads and developer visits turn into signups. The best way to stand out: show us an agent you’ve built. What you would do Build agents that tailor ads by persona, recommend bid and budget changes, and launch approved campaigns, using Content Lake as their shared context. Evaluate their outputs, log what they change, and have them review their runs each week and propose fixes. Build tailored ads and landing pages for target accounts. For accounts outside the account-based program, use paid signals and account scores to trigger timely, AI-assisted outreach by sales development reps. Extend our answer engine optimization (AEO) and SEO tooling to find content gaps, support creator and referral programs, and track where Sanity appears and is cited in AI answers. Build a shared experimentation framework for ads, landing pages, and signup flows, with an owner, primary metric, and stopping rule for each test. Work with Web, Data Engineering, and the Marketing Systems engineer to send sales meetings and later-stage conversion events back to ad platforms. Ship and operate full-stack Sanity apps and backend integrations. Set up monitoring so marketers and engineers can see when a campaign workflow fails. About you Based in: Norway, UK, Ireland, US, or Canada You’ve shipped and run production software in TypeScript, React, Node.js, or a comparable stack, as an engineer or as a founder building your own product. You’ve shipped multiple agentic workflows in production and can explain how you evaluated them and handled failures. You’ve built software for paid acquisition or web growth and understand how SEO and AEO contribute to acquisition. You’ve built experiments and can use A/B tests, holdouts, or other m",
+   "first_seen": "2026-12-16T21:51:24+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "771579",
+   "title": "VP, Engineering",
+   "company": "Mozilla",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "cad",
+    "rest",
+    "foundation"
+   ],
+   "posted": "2026-12-16",
+   "expires": "31.12.2026.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/VP-Engineering/Mozilla/771579",
+   "summary": "Mozilla Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. CAD REST Foundation Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "VP, Engineering Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. VP, Engineering Mozilla Inostranstvo | Rad od kuće 31.12.2026. CAD REST Foundation senior Why Thunderbird? Thunderbird is one of the world’s most trusted open-source email applications, empowering more than 20 million people globally. At Thunderbird, we build privacy-respecting communication and productivity tools that help people manage their digital lives while staying in control of their data. We are open source by design. Our products are developed transparently and in collaboration with a global community of contributors, and that same spirit shapes how we work: collaboratively, inclusively, and with a shared commitment to putting users first. Our small but growing distributed team includes more than 65 people across seven countries. As Thunderbird evolves beyond a single desktop application, we are expanding across desktop, mobile, paid services, AI offerings, and enterprise-facing work to build independent, privacy-respecting alternatives to big tech ecosystems. Our revenue model combines user donations, which help keep Thunderbird’s applications freely available, with paid services that cover the costs of hosted offerings while supporting long-term sustainability and continued innovation. A note about Thunderbird and Mozilla: Thunderbird Technologies Corporation is the nonprofit-owned company behind Thunderbird email and a growing portfolio of products. While part of the Mozilla family, Thunderbird is a separate entity from Mozilla Corporation and Mozilla Foundation with its own compensation programs, benefits, and employment policies. To learn more, visit www.thunderbird.net and www.thunderbolt.io The opportunity Thunderbird is expanding across desktop and mobile applications, hosted services, AI offerings, and enterprise partnerships. We’re looking for a VP, Engineering to lead our engineering organization and the technology capabilities supporting our internal operations. Working closely with the CEO, COO, and cross-functional leaders, you will shape technology strategy and investment priorities, align resources with organizational needs, and ensure product, service, and partner commitments are achievable and appropriately supported. Your scope spans the engineering and technology capabilities that power our products, support internal operations, and enable data-informed decisions. This is a practical leadership role in a small, distributed organization. The right person will be comfortable moving between strategy and execution: developing managers and senior technical leaders, engaging directly in consequential decisions, and establishing clear ownership and effective working practices as we grow. You will help us sustain products people already depend on while building the capabilities needed for new offerings. This role requires regular working-hour overlap with colleagues in both US and European time zones, along with occasional travel (domestic and international) for planning sessions, team workweeks and other business needs. What you’ll do Lead engineering and develop leaders. Own engineering effectiveness, technical quality, and delivery. Develop managers and technical leaders, strengthen accountability, and clarify decision-making authority. Shape technical direction. Guide architecture, technology choices, and engineering practices. Balance new capabilities with technical health, accessibility, performance, and maint",
+   "first_seen": "2026-12-16T21:51:24+00:00"
+  },
   {
    "source": "infostud",
    "id": "771366",
