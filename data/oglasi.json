@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T21:51:24+00:00",
+ "generated_at": "2026-12-17T07:27:31+00:00",
  "window_days": 3,
- "cutoff": "2026-12-13",
- "count": 37,
- "new_count": 10,
+ "cutoff": "2026-12-14",
+ "count": 35,
+ "new_count": 3,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -102,22 +102,22 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 31,
+   "vraceno": 33,
    "strane": 2,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 17,
+   "vraceno": 19,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 53,
+   "vraceno": 55,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 96,
+   "vraceno": 100,
    "strane": 4,
    "stop": "kraj"
   },
@@ -152,12 +152,75 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 69,
+   "vraceno": 72,
    "strane": 3,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139022",
+   "title": "Account Executive, Executive (San Diego)",
+   "company": "Everpure",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-16",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-17T07:27:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139036",
+   "title": "Commercial Account Executive (Korea)",
+   "company": "ClickHouse",
+   "location": "Asia",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-16",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036",
+   "summary": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company. We're looking for a seasoned Commercial Account Executive to help expand our customer base and shape the future of ClickHouse adoption in Korea. Our ideal candidate brings both business acumen and technical depth, capable of guiding customers with specialized expertise to help th",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-17T07:27:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139034",
+   "title": "HealthShare Engineer (Remote Opportunity)",
+   "company": "VetsEZ",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-16",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+   "summary": "We are currently looking for a HealthShare Engineer for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare integration environments using InterSystems HealthShare, IRIS, and related middleware technologies, with a focus on production support, automation, CI/CD, and infrastructure reliability. The ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-17T07:27:31+00:00"
+  },
   {
    "source": "infostud",
    "id": "771645",
@@ -328,7 +391,7 @@
    "expires": "31.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Lead-Analytics-OLAP/Supabase/771582",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. SQL Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. SQL Senior global.searchSelectItemEvents = {\"771641\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_771641\",\"item_name\":\"SQA Engineer\",\"item_index\":0,\"item_brand\":\"IGT D&B d.o.o.\",\"item_category\":\"Quality Assurance\",\"item_category2\":\"\",\"item_category3\":\"intermediate\",\"item_category4\":\"Standard\",\"item_category5\":\"office\",\"i",
    "matched": [
     "helloworld"
    ],
@@ -400,7 +463,7 @@
    "expires": "31.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/VP-Engineering/Mozilla/771579",
-   "summary": "Mozilla Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. CAD REST Foundation Senior Novo",
+   "summary": "Mozilla Inostranstvo, Inostranstvo | Rad od kuće 31.12.2026. CAD REST Foundation Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
    "matched": [
     "helloworld"
    ],
@@ -658,7 +721,7 @@
    "expires": "30.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Applied-AI-Engineer/Block-Labs/771405",
-   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 30.12.2026. SQL Python TypeScript Batch CRM Kafka Intermediate Novo",
+   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 30.12.2026. SQL Python TypeScript Batch CRM Kafka Intermediate",
    "matched": [
     "helloworld"
    ],
@@ -689,32 +752,11 @@
    "expires": "30.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Backend-Engineer-Golang/Sensor-Tower/771407",
-   "summary": "Sensor Tower Inostranstvo, Inostranstvo | Rad od kuće 30.12.2026. SQL ElasticSearch Docker PostgreSQL RabbitMQ Golang SaaS MongoDB Kubernetes Tower Intermediate Novo",
+   "summary": "Sensor Tower Inostranstvo, Inostranstvo | Rad od kuće 30.12.2026. SQL ElasticSearch Docker PostgreSQL RabbitMQ Golang SaaS MongoDB Kubernetes Tower Intermediate",
    "matched": [
     "helloworld"
    ],
    "details": "Backend Engineer - Golang Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Backend Engineer - Golang Sensor Tower Inostranstvo | Rad od kuće 30.12.2026. SQL ElasticSearch Docker PostgreSQL RabbitMQ Golang SaaS MongoDB Kubernetes Tower intermediate Sensor Tower’s digital intelligence platform provides unparalleled insight into market trends, advertising, competitor’s strategies, and consumer/user audience across mobile, web, and gaming. Sensor Tower’s insights are trusted by more than 2,500 enterprises worldwide across tech, retail/commerce, entertainment/media, gaming, consumer packaged goods and finance. About this role At Sensor Tower, we process tens of terabytes of data to power insights used by thousands of customers. We’re looking for curious, motivated engineers who want to grow their skills while helping us build fast, reliable systems that make data easy to access and understand. You’ll work closely with experienced engineers, contribute to meaningful features from day one, and learn how large-scale systems are designed, built, and optimized in production. If you enjoy learning, solving problems, and shipping real software that users rely on, we would love to meet you. Our Engineering Culture We believe that \"Simplicity is a prerequisite for reliability.\" We are looking for engineers who align with our core values: Simplicity: We avoid over-engineering. We prefer the tools we already have and the most straightforward solutions over \"shiny new toys.\" - Quality: We write code that is a pleasure to read because we know code is written once but read many times. We don't cut corners, and we polish to a high level before shipping. Extreme Ownership: We don't just do the minimum. We expect you to understand the \"why\" behind your work and own the ultimate goal of fixing problems at their root cause, avoiding temporary band-aids. - Prioritization: We focus relentlessly on what is important, not just what is urgent. What you’ll do Improving and building new features for an app market intelligence SaaS platform focused on the SMBs (AppMagic by Sensor Tower). Participate in the full development life cycle, including design, implementation, quality polish, and release. Work on a variety of tasks, such as parsing, data aggregation, API design, refactoring, and performance optimization. Create and optimize complex database queries for data analysis and modification. Perform code reviews, and suggest improvements to tools and processes. Backend stack: Golang, PostgreSQL, ClickHouse, MongoDB, Elasticsearch, RabbitMQ, GitLab, Docker, Kubernetes. What we are looking for +3 years of experience with Go (if you have lesser years of experience but have meaningful github contributions and other coding samples, this will be taken into consideration). Strong SQL skills (Postgres/ClickHouse). You know when to rely on an ORM and when to write raw SQL, and you're comfortable writing and debugging complex queries. Focusing on quality by writing testable code that simplifies debugging and ensures long-term reliability. Ability to see the product through the user’s eyes and a passion for product excellence. Curiosity & drive: a proactive approach to digging into sources yourself rather than relying on second-hand information, and an eagerness to understand why a project is valuable before you start coding. Experience with CI/CD, docker, k8s as a plus. Ability to pass technical interview both in Russian & English. Hands-on,",
-   "first_seen": "2026-12-15T14:43:45+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138908",
-   "title": "Regional Sales Director - Commercial, New York",
-   "company": "ClickHouse",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-13",
-   "expires": null,
-   "salary": "290000-330000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
-   "summary": "Regional Sales Director - Commercial, New York Location: New York, NY Â The Role Our commercial segment is one of the more technically demanding sales environments in the industry. Our buyers are data engineers, platform architects, and technical founders â and the AEs who succeed here do so because they can meet those buyers as peers, not vendors. Building and leading that team requires someone",
-   "matched": [
-    "remoteok"
-   ],
    "first_seen": "2026-12-15T14:43:45+00:00"
   },
   {
@@ -770,7 +812,7 @@
    "expires": "30.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Software-Engineer/The-Flex/771406",
-   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 30.12.2026. Python AWS Docker PostgreSQL SaaS TypeScript Cloud Flex LESS Senior Novo",
+   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 30.12.2026. Python AWS Docker PostgreSQL SaaS TypeScript Cloud Flex LESS Senior",
    "matched": [
     "helloworld"
    ],
@@ -992,32 +1034,11 @@
    "expires": "29.12.2026.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Engineer/The-Flex/771199",
-   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.12.2026. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex <a href=\"/oglasi-za-posao/less\" class=\"btn btn-xs btn-primary w-auto jobtag __jobtag __ga4_job_tech_tag \" data-tag",
+   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.12.2026. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS Senior",
    "matched": [
     "helloworld"
    ],
    "details": "Product Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Product Engineer The Flex Inostranstvo | Rad od kuće 29.12.2026. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS senior Meet the founder: watch this 60-second video About Us Base360.ai is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot. Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide. We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios. We're looking for an ambitious Product Engineer who wants to turn real customer problems into intuitive, reliable software. You'll work closely with founders, designers, and operators to identify what matters, build solutions, and improve them based on how people use them. If you enjoy owning the full journey from customer problem to shipped product—and you're excited by AI, automation, and short-term rentals—we want to meet you. What You'll Build As a Product Engineer, you'll help shape and scale Base360.ai across the entire short-term rental lifecycle. You'll build customer-facing features, operational dashboards, automation engines, AI-powered workflows, and integrations that help property managers grow without increasing their workload at the same rate. Your work will connect what users see with the systems behind it—from a guest’s check-in experience to the workflows coordinating reservations, cleaning, payments, and owner reporting. Your Mission Understand Customer Problems Work directly with property managers and internal teams to understand their workflows, identify friction, and decide which problems are worth solving. Build Products End-to-End Take features from idea and prototype through frontend, backend, integrations, testing, and deployment. Own the complete experience and how it performs in production. Create Intuitive User Experiences Work with designers to make complex short-term rental operations easy to manage. Build interfaces that help users complete tasks quickly and confidently. Create Powerful Automations Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements. Develop AI-Powered Features Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently. Connect the Ecosystem Build reliable APIs and integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other partners across the short-term rental ecosystem. Solve Real Operational Problems Build solutions for Real-time reservation and availability synchronization Dynamic pricing intelligence Smart lock access and key management Automated guest communication across channels Guest check-in and upsell journeys Operational forecasting Cleaning and maintenance automation Owner reporting and financial workflows AI-powered monitoring and alerts Measure and Improve Use customer feedback, product usage, and operational results to evaluate what you ship. Improve features based on ",
-   "first_seen": "2026-12-14T15:55:21+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138905",
-   "title": "Senior Backend Engineer, GitLab Orbit",
-   "company": "GitLab",
-   "location": "UK Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-13",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
-   "matched": [
-    "remoteok"
-   ],
    "first_seen": "2026-12-14T15:55:21+00:00"
   },
   {
@@ -1081,65 +1102,6 @@
    ],
    "details": "Senior Site Reliability Engineer - Public Cloud Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Site Reliability Engineer - Public Cloud Canonical Inostranstvo | Rad od kuće 29.12.2026. Linux Oracle Python AWS PostgreSQL Redis Azure DevOps Cloud Kubernetes senior We are looking for an experienced Site Reliability Engineer (SRE) to join Canonical’s public cloud team and drive the reliability and resilience of Canonical’s public cloud image delivery system and public cloud archive mirrors. Ubuntu is the most widely used operating system in the public cloud. Every hour, tens of thousands of virtual machines are launched across AWS, Azure, Google Cloud, Oracle Cloud, and more, from Ubuntu images that Canonical’s public cloud team built, tested and published. When a developer types “ubuntu” into a public cloud console, they get our work. With that reach comes tremendous responsibility: a regression in one of our images is a regression for a very large share of the world's compute, and a new capability we enable is a capability the whole industry inherits. In this role, you will own the public cloud team’s operational practice, working hand-in-hand with both internal and external stakeholders to establish approaches to deployment, testing, monitoring and alert response that maximize the availability, efficiency, and quality of the image delivery system and archive mirrors. You will also be responsible for the lifecycle of the infrastructure hosting the delivery system and mirrors, as well as defining and maintaining the interfaces between said infrastructure and the resident software applications. Note that this role will eventually involve participation in an on-call rotation. Come build a rewarding, meaningful career working with the best and brightest people in technology at Canonical, a growing international software company. Location: Remote (AMER and EMEA) The role entails Deployment and Testing: Design, scale, and harden automated deployment and testing systems spanning multi-region, multi-cloud environments. Infrastructure: Champion declarative infrastructure (IaC) and GitOps workflows using Terraform, GitHub Actions, Juju, and other modern orchestration frameworks. Observability: Lead the establishment of service level indicators (SLIs) and service level objectives (SLOs); design and scale end-to-end telemetry systems using Prometheus, Grafana, OpenTelemetry, and provider-native logging. Alerting and Response: Oversee the establishment of alerts and the development of associated runbooks; act as an escalation point during high-severity production incidents; lead post-mortems; drive systematic engineering remediations to eliminate recurring failure modes. Software Engineering: Write production-grade services, automation frameworks, and testing harnesses in Python or Go; conduct thorough design and code reviews. Collaboration: Liaise with partners, customers, and users, as well as the many partner-facing and infrastructure-oriented teams within Canonical, to ensure that the image delivery system and archive mirrors are a consistent source of stakeholder satisfaction. Technical Mentorship: Mentor junior and mid-level SREs in all relevant technical matters, including system design and operational excellence. What we are looking for in you SRE/DevOps Track Record: Extensive experience in SRE, DevOps, or server administration roles deploying and maintaining high-availability, business-critical s",
    "first_seen": "2026-12-14T15:55:21+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1138907",
-   "title": "Staff Backend Engineer, Unified Search and Query API",
-   "company": "GitLab",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-13",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-14T15:55:21+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "title": "Intermediate Backend Engineer, Abuse Engineering",
-   "company": "GitLab",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-13",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "summary": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. ",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-13T22:58:33+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "title": "Intermediate Backend Engineer, Pipeline Authoring",
-   "company": "GitLab",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-13",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "summary": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. ",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-13T22:58:33+00:00"
   }
  ]
 }
