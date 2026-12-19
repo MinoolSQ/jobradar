@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T06:34:40+00:00",
+ "generated_at": "2026-12-19T13:25:52+00:00",
  "window_days": 3,
  "cutoff": "2026-12-16",
- "count": 32,
+ "count": 33,
  "new_count": 1,
  "errors": [],
  "infostud_queries": {
@@ -47,8 +47,8 @@
    "stop": "kraj"
   },
   "backend": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "sql": {
@@ -158,6 +158,27 @@
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139215",
+   "title": "Director of AI Operations",
+   "company": "AppGate Cybersecurity, Inc.",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-18",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+   "summary": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operat",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-19T13:25:52+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1139129",
