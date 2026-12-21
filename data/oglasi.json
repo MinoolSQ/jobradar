@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T22:36:41+00:00",
+ "generated_at": "2026-12-21T07:28:30+00:00",
  "window_days": 3,
- "cutoff": "2026-12-17",
- "count": 26,
- "new_count": 0,
+ "cutoff": "2026-12-18",
+ "count": 20,
+ "new_count": 3,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,17 +12,17 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 3,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "data inzenjer": {
    "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
+  "data inzenjer": {
+   "vraceno": 1,
+   "strane": 1,
+   "stop": "kraj"
+  },
   "podaci": {
-   "vraceno": 8,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 3,
+   "vraceno": 1,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,23 +102,23 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 17,
+   "vraceno": 7,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 9,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 29,
+   "vraceno": 15,
    "strane": 1,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 77,
-   "strane": 3,
+   "vraceno": 40,
+   "strane": 2,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,18 +127,18 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 20,
+   "vraceno": 11,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 28,
+   "vraceno": 22,
    "strane": 1,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 1,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "mrezni": {
@@ -152,12 +152,75 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 37,
-   "strane": 2,
+   "vraceno": 17,
+   "strane": 1,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139308",
+   "title": "Assistant General Counsel",
+   "company": "Thomson Reuters",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-20",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
+   "summary": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal & Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral to advancing Thomson Reuters' global privacy strategy, leading a geographically distributed team of privacy lawyers, and ensuring robust dat",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-21T07:28:30+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139298",
+   "title": "Backend Engineer III, User Safety",
+   "company": "Reddit",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-20",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+   "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of in",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-21T07:28:30+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139294",
+   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+   "company": "GitLab",
+   "location": "North America",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-20",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-21T07:28:30+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1139280",
@@ -512,27 +575,6 @@
    "first_seen": "2026-12-18T14:10:08+00:00"
   },
   {
-   "source": "remoteok",
-   "id": "remoteok-1139103",
-   "title": "OpenShift Sales Specialist",
-   "company": "Red Hat",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-17",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
-   "summary": "Red Hat is seeking a dynamic OpenShift Platform Sales Specialist to accelerate the adoption of Red Hatâs OpenShift Container Platform. In this role, you will collaborate with the assigned segment Sales team to guide customers in shaping, implementing, and executing their digital transformation strategies. Your primary focus will be on driving Go-To-Market (GTM) initiatives, engaging with critica",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-18T14:10:08+00:00"
-  },
-  {
    "source": "helloworld",
    "id": "771875",
    "title": "Product Manager",
@@ -580,193 +622,6 @@
    ],
    "details": "Senior IT Analyst Senior IT Analyst Erste Bank a.d. 3.2 Beograd/Novi Sad | Hibrid 02.01.2027. XML JSON REST Kafka senior Konkuriši Upoznaj kompaniju O Kompaniji Iskustva Plate Beneficije Mi smo ERSTE, gde Mogućnosti počinju sa MOGU Zamisli sebe u svetu mogućnosti uz ljude koji te podržavaju, inspirišu i gde možeš da da iskažeš svoju jedinstvenost kreirajući posebnu vrednost za sve naše klijente. To je ERSTE. Mi verujemo u radno okruženje u kojem se neguje zajedništvo, sloboda da stvaramo i gde se slave uspesi. Otvoreni smo prema novim idejama, jer izazove vidimo kao priliku za učenje i razvoj. Kada si deo našeg tima onda uvek imaš nekoga koga možeš da pitaš kako i zašto. Mi smo Banka za sve one svakodnevne, male i velike stvari. Pomažemo ljudima da sanjaju velike snove, postižu više, ispunjavaju svoja nadanja i razvijaju svoje biznise. Ponosni smo što dugi niz godina kroz volontiranje, finansijsku edukaciju, podršku kulturi i umetnosti, startapima i socijalnim preduzećima, pojedincima i zajednici u celini pokrećemo promene koje menjaju svet na bolje. Upravo u tome što smo drugačiji, leži naša snaga. Budi i Ti deo tima koji te podržava, inspiriše i daje slobodu da budeš ono što jesi. #verujusebe 3.2 80% Menadžment kompanije 2.6 Beneficije 3.4 Balans karijere i privatnog života 3 Timska atmosfera 4.2 Zadovoljstvo projektima 3.6 Mogućnost napredovanja 3.4 Iskustvo o radu Iskustvo 20.11.2025 1 Ne preporučuje Business Analyst Prethodno zaposlen/a na neodređeno Manje od jedne godine Pozitivno Privatno zdrastveno osiguranje. Zamerke Los menadžment, ljudi na višim pozicijama bez znanja, velik nivo bezobrazluka. Traže puno znanja a malo razumevanja, previše odgovornosti na ljudima nižeg senioriteta, prevelik pritisak, toksična atmosfera, napreduju ljudi samo koji imaju vezu sa nadređenima. Moj savet nikad u ovu banku kročiti ako ne želite da se razbolite, pošten hleb je bolje zarađujem i u pekari nego na ovom groblju. Nema rada od kuće iako kažu da ima. Godišnji bonus 2% znaci 2000 din na juniorsku platu što znači ništa. Korisno? 14 Pročitaj sva iskustva o kompaniji Data Science Engineer 2 plate 675 € Prosečna neto plata min 600 Prosek i medijana 675 max 750 IT Specialist 2 plate 1.650 € Prosečna neto plata min 1.300 Prosek i medijana 1.650 max 2.000 IT Project Manager 4 plate 2.131 € Prosečna neto plata min 1.547 medijana 2.189 prosek 2.131 max 2.600 IT Help Desk / Support 2 plate 1.515 € Prosečna neto plata min 630 Prosek i medijana 1.515 max 2.400 Business Analyst 1 plata 8 € /satnica Prosečna satnica min 8 Prosek i medijana 8 max 8 QA Specialist 2 plate 1.035 € Prosečna neto plata min 370 Prosek i medijana 1.035 max 1.700 Full stack developer 1 plata 2.000 € Prosečna neto plata min 2.000 Prosek i medijana 2.000 max 2.000 Business Analyst 2 plate 900 € Prosečna neto plata min 900 Prosek i medijana 900 max 900 Dobrovoljno zdravstveno osiguranje Edukacija, profesionalni razvoj Porodica i roditeljstvo Fleksibilno radno vreme Rad od kuće Nagrade, bonusi, pokloni Pogledaj profil kompanije Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site i",
    "first_seen": "2026-12-18T14:10:08+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139098",
-   "title": "Senior Teamcenter Application Support Engineer",
-   "company": "Unisys",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-17",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
-   "summary": "What success looks like in this role: Job Description Summary We are looking for a Senior Teamcenter Application Support Engineer to administer, maintain and troubleshoot the Siemens Teamcenter PLM platform in a production application-operations environment. This role provides Tier 2 support, performs Teamcenter installations, upgrades and data refreshes, resolves complex production issues, and su",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-18T14:10:08+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139102",
-   "title": "Strategic Accounts Manager 3",
-   "company": "Red Hat",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-17",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
-   "summary": "About the role: The Sales Account Manager 3 is responsible for planning and executing sales strategies within assigned strategic accounts. You will lead a multi-disciplinary core account team (including Solution Architects and Customer Success Executives) to uncover new business, drive adoption of Red Hat technologies, and ensure successful renewals. This role requires high-level executive engagem",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-18T14:10:08+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139086",
-   "title": "SDE II Frontend (Contract)",
-   "company": "Netomi",
-   "location": "Canada Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-17",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-   "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for an",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-18T06:51:39+00:00"
-  },
-  {
-   "source": "infostud",
-   "id": "771786",
-   "title": "Junior Web Publisher",
-   "company": "Cheil Adriatic d.o.o.",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "Junior",
-    "CMS",
-    "Adobe Photoshop",
-    "Podrška",
-    "SEO"
-   ],
-   "posted": "2026-12-17",
-   "expires": "01.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/junior-web-publisher/cheil-adriatic-doo/771786",
-   "summary": "The web publisher manages website content and product registration in line with brand guidelines, supporting local and global campaigns. The role is based in a Belgrade advertising agency, with multiple shifts and remote work available.",
-   "matched": [
-    "junior",
-    "it support"
-   ],
-   "first_seen": "2026-12-17T18:31:31+00:00",
-   "details": "O poslodavcu Cheil Adriatic is an integrated advertising agency with a keen focus on digital marketing. We solve challenges via insightful ideas, backed up by data and communicated in a straightforward manner. With over 20 years of experience, Cheil has a‍⁠​⁠‍‍‌​‌​‍⁠‌‍⁠⁠​​‌‍​⁠‌‍​​‌‌‍‍​‌‍​​‍‍​⁠‌ proven track record as a long-standing partner for both international and local companies. As a member of Cheil, we are part of a global marketing network that is on the forward of innovation and business development in the digital world. Cheil Adriatic is situated in Belgrade and acts as a regional hub for the Adriatic region, servicing clients in Serbia, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro, Macedonia, and Albania. We don’t stop there though. We‍⁠​⁠‍‍‌​‌​‍⁠‌‍⁠⁠​​‌‍​⁠‌‍​​‌‌‍‍​‌‍​​‍‍​⁠‌ serve our clients globally. We offer meaningful solutions for enterprise clients as well as small and medium businesses. We plan to establish a stable foothold on the digital landscape and enable seamless communication with clients, customers, and consumers. To our employees we offer: An attractive professional environment, A dynamic working space, Working from home/hybrid work model Competitive terms and conditions, Fully covered health, pension, and disability insurance fund, Private health care, Being part of a global advertising network. Reference: s6RLbwY2BaGCjQ Please note that candidates will‍⁠​⁠‍‍‌​‌​‍⁠‌‍⁠⁠​​‌‍​⁠‌‍​​‌‌‍‍​‌‍​​‍‍​⁠‌ be engaged through a youth employment agency. Roles and responsibilities of a web publisher: Creating, updating, and day-to-day management of web content across various web properties, in line with brand guidelines. Website product registration. Supporting the team leader with these content updates and delegated requests. Rollout of local and global campaigns. Working closely with the content team on Global HQ requests. Scaling copy and images, along with website optimization. Assisting in the delivery of weekly/monthly publishing reports. Required specialties and skills: Experience with content management‍⁠​⁠‍‍‌​‌​‍⁠‌‍⁠⁠​​‌‍​⁠‌‍​​‌‌‍‍​‌‍​​‍‍​⁠‌ systems (experience in AEM is a plus). Basic Photoshop skills. IT skills. Working in an adaptive, fast-paced environment. Ability to manage multiple workstreams. Knowledge of HTML, CSS, and JS is a plus. Basic knowledge of SEO. Experience working with Project management tools (JIRA and Confluence especially) is a plus. Who are you? Proactive with strong attention to detail . A fast learner - the tools we use are proprietary so training will be provided. Autonomous and organized – a team player with the ability to work well on your own with little supervision. A good communicator who strives‍⁠​⁠‍‍‌​‌​‍⁠‌‍⁠⁠​​‌‍​⁠‌‍​​‌‌‍‍​‌‍​​‍‍​⁠‌ for continual improvement. We have multiple open positions within various shifts. The positions are also available for remote candidates. Candidate selection and interviews will start the moment the ad goes live. Only shortlisted candidates will be invited for an interview. Centrade Cheil Adriatic Centrade Cheil Adriatic is an integrated advertising agency with a keen focus on digital marketing. We solve challenges via insightful ideas, backed up by data and communicated in a straightforward manner. With over 20 years of experience, Centrade Cheil has a proven track record as a long-standing partner for both international and local companies. As a member of Cheil, we are part of a global marketing network that is on the forward of innovation and "
-  },
-  {
-   "source": "helloworld",
-   "id": "771752",
-   "title": "Full-Stack Engineer - Ads Engine",
-   "company": "ElevenLabs",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-17",
-   "expires": "01.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Full-Stack-Engineer-Ads-Engine/ElevenLabs/771752",
-   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 01.01.2027. Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Full-Stack Engineer - Ads Engine Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Full-Stack Engineer - Ads Engine ElevenLabs Inostranstvo | Rad od kuće 01.01.2027. senior About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role We build an ads engine that learns as it goes: brand book, taste, and what actually performs in every market. It plans, generates, localizes, launches and learns from ads across the major ad platforms, using ElevenLabs’ full audio and video stack. You’ll be a founding engineer for a product area of your own. There’s no PM and no handed-down spec. You’ll talk to users, decide what to build, and ship it across the stack, from data pipelines and agent tools to the UI. Early work could include feeding competitive intelligence into the engine’s weekly briefs or launching a new ad format. We’re looking for founders and founding engineers. You’d rather ship a rough v0 on Friday",
-   "first_seen": "2026-12-17T18:31:31+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "771756",
-   "title": "Game Tech Lead (UE5 / Multiplayer Systems)",
-   "company": "Xsolla",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "c",
-    "cloud"
-   ],
-   "posted": "2026-12-17",
-   "expires": "01.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Game-Tech-Lead-UE5-Multiplayer-Systems/Xsolla/771756",
-   "summary": "Xsolla Inostranstvo, Inostranstvo | Rad od kuće 01.01.2027. C++ Cloud Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Game Tech Lead (UE5 / Multiplayer Systems) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Game Tech Lead (UE5 / Multiplayer Systems) Xsolla Inostranstvo | Rad od kuće 01.01.2027. C++ Cloud senior About you We are looking for an experienced Game Tech Lead to drive the engineering direction of a next-generation immersive multiplayer platform built with Unreal Engine 5. This is a senior leadership role focused on gameplay systems, multiplayer architecture, scalability, and technical performance. You will work closely with cross-functional creative and technical teams to deliver high-quality interactive experiences across large-scale virtual environments. The role combines hands-on engineering, technical strategy, and team leadership in a fast-moving product environment. About US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com . Responsibilities Lead the technical implementation of gameplay systems in Unreal Engine 5 Architect and maintain multiplayer systems, networking, and server-side gameplay infrastructure Drive engineering best practices, code quality, and long-term technical scalability Optimize runtime performance across gameplay and multiplayer systems Collaborate with technical art and creative teams on integrated production workflows Support cloud-delivered interactive experiences and scalable online environments Mentor engineers and contribute to technical leadership across the project Work closely with production and stakeholders to align technical execution with project goals Required skills & experience Strong expertise in Unreal Engine 5 Advanced knowledge of C++ and Blueprints Proven experience building and shipping multiplayer gameplay systems Deep understanding of networking, dedicated servers, and online infrastructure Experience with gameplay architecture and performance optimization Experience integrating game clients with backend platform services (identity, inventory, commerce, matchmaking, social, or similar) Strong technical leadership and mentoring experience Ability to work across engineering, art, and production disciplines Excellent communication and problem-solving skills Nice to have Experience with cloud-streamed or online interactive experiences Familiarity with persistent online worlds or immersive virtual platforms Experience scaling multiplayer environments and live systems Background in technical prototyping or platform-level systems Equal Employment Opportunity Statement Xsolla is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We do not discriminate based on race, color, religion, sex, national origin, age, disability, sexual orientation, gender identity, or an",
-   "first_seen": "2026-12-17T18:31:31+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "771753",
-   "title": "Staff Software Engineer, Golang",
-   "company": "Block Labs",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "rest",
-    "qa",
-    "golang",
-    "cloud",
-    "less"
-   ],
-   "posted": "2026-12-17",
-   "expires": "01.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Staff-Software-Engineer-Golang/Block-Labs/771753",
-   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 01.01.2027. REST QA Golang Cloud LESS Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Staff Software Engineer, Golang Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Staff Software Engineer, Golang Block Labs Inostranstvo | Rad od kuće 01.01.2027. REST QA Golang Cloud LESS senior About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web3, Artificial Intelligence, and iGaming . We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency iGaming platforms, our standard is excellence. We move fast, but we build for the long term. If you are looking to work alongside a team that values deep technical expertise, thoughtful system design, and product ownership, Block Labs is where you belong. The role We build distributed, transactional backend platforms across crypto, fintech, and real money gaming. High volume, multi tenant, real time. Balances, payments, and player facing decisions depend on them, so correctness is not negotiable and mistakes are visible immediately. The work spans several products and follows business priorities, so what you own will change over time. You will build and own distributed, transactional backend services in Go, as an individual contributor. Ownership has a specific meaning here. You receive an outcome and its constraints, not a decomposed backlog. You identify the decisions nobody has made and gather the context to make them. You define scope and sequencing. You make the architectural and implementation decisions. You implement the system rather than delegating it. Others will contribute to it, and you own the conditions that let them do so without degrading it. You ship it, and you remain responsible for how it behaves in production. Agents are the normal means of production here, not an optional aid. That does not reduce the need for engineering judgement, testing, or operational ownership. It increases how much of each one engineer carries. You will collaborate with product, engineering, infrastructure, and QA throughout, and you will need to be good at it, because nobody will be coordinating it on your behalf. What you will do Convert business outcomes and constraints into scoped, sequenced, shippable work. Design and implement distributed Go services handling high volume transactional workloads, integrating with payments, providers, and internal platforms. Make the correctness guarantees explicit and hold them. Balances and transactional behaviour have no margin for approximation. Run the agentic system that produces the work: context, decomposition, execution, verification. Set the harness and guardrails others work inside: context, tests, and automated checks that let people contribute to your system without it degrading into debt you inherit. Operate what you ship. Know its failure modes, watch it, and fix it. What we are looking for Deep proficiency in Go on high volume, transactional systems. Years matter less than what you have personally taken to production. Strong judgement on multi tenancy, event driven architecture, queues, and the failure modes each brings. Cloud native, and serious about reliability, observability, and security. A repeatable agentic engineering system you built ",
-   "first_seen": "2026-12-17T18:31:31+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "771754",
-   "title": "Web3 Fullstack Engineer",
-   "company": "Xsolla",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "node",
-    "git",
-    "map",
-    "typescript",
-    "embedded",
-    "kafka",
-    "kubernetes"
-   ],
-   "posted": "2026-12-17",
-   "expires": "01.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Web3-Fullstack-Engineer/Xsolla/771754",
-   "summary": "Xsolla Inostranstvo, Inostranstvo | Rad od kuće 01.01.2027. Node Node.js Git MAP TypeScript Embedded Kafka Kubernetes Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Web3 Fullstack Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Web3 Fullstack Engineer Xsolla Inostranstvo | Rad od kuće 01.01.2027. Node Node.js Git MAP TypeScript Embedded Kafka Kubernetes senior About You We’re looking for a Web3 Fullstack Engineer to build the layer where web2 and web3 meet. Our mission is seamless web2 web3 integration — letting players and developers interact with digital items and move them through their full lifecycle (mint, own, trade, transfer, redeem, retire) without ever having to think about which side of the chain they’re on. You’ll work across the whole stack: wallet-connected frontends, high-throughput backend services, and the smart contract and indexing layers that make on-chain items feel as fast and familiar as anything in web2. This is a hands-on engineering role with broad ownership. A player buying an item with a credit card, a game granting an in-game asset, and a marketplace settling a peer-to-peer trade should all resolve to the same coherent item model — regardless of whether the item lives in a database, a custodial wallet, or on-chain. Making that experience invisible to the end user, and reliable for the developer, is the core of the job. You care about product quality and developer experience as much as protocol correctness. You’re comfortable owning a feature end to end, reasoning about trust and custody boundaries, and making pragmatic calls about what belongs on-chain versus off-chain. About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com Responsibilities Build Seamless Web2 Web3 Integration — Design and ship the flows that let users move between traditional accounts/payments and on-chain wallets without friction: custodial and non-custodial wallets, account abstraction, gasless transactions, and fiat on-ramps. Own the Digital Item Lifecycle — Build the systems behind item mint, ownership, transfer, trading, and redemption — keeping on-chain state and off-chain records consistent, auditable, and fast. Develop Fullstack Features — Deliver end to end across wallet-connected frontends, backend services, and the smart contract / indexing layer that powers item ownership and turnover. Model Items & Ownership — Design data models and APIs that represent items uniformly whether they live off-chain, in a custodial wallet, or on-chain, and keep them in sync. Ensure Reliability of Value Flows — Anything that moves items or money must be correct under failure: idempotency, reconciliation, replay safety, and clear recovery paths. Integrate Blockchains & Marketplaces — Interact with EVM chains, token standards, indexers, and marketplace/settlement flows; abstract their differences behind clean internal interfaces. Collaborate ",
-   "first_seen": "2026-12-17T18:31:31+00:00"
   }
  ]
 }

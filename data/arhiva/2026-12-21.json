@@ -1,0 +1,627 @@
+{
+ "generated_at": "2026-12-21T07:28:30+00:00",
+ "window_days": 3,
+ "cutoff": "2026-12-18",
+ "count": 20,
+ "new_count": 3,
+ "errors": [],
+ "infostud_queries": {
+  "python": {
+   "vraceno": 2,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "data engineer": {
+   "vraceno": 2,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "data inzenjer": {
+   "vraceno": 1,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "podaci": {
+   "vraceno": 3,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "etl": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "databricks": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "spark": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "airflow": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "backend": {
+   "vraceno": 1,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "sql": {
+   "vraceno": 1,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "aws": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "data platform": {
+   "vraceno": 3,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "kubernetes": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "fastapi": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "data analyst": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "devops": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "junior": {
+   "vraceno": 1,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "cloud": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "linux": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "it tehnicar": {
+   "vraceno": 7,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "sistem administrator": {
+   "vraceno": 2,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "administrator": {
+   "vraceno": 15,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "it podrska": {
+   "vraceno": 40,
+   "strane": 2,
+   "stop": "kraj"
+  },
+  "help desk": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "tehnicka podrska": {
+   "vraceno": 11,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "it support": {
+   "vraceno": 22,
+   "strane": 1,
+   "stop": "kraj"
+  },
+  "serviser": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "mrezni": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "windows": {
+   "vraceno": 0,
+   "strane": 0,
+   "stop": "kraj"
+  },
+  "racunari": {
+   "vraceno": 17,
+   "strane": 1,
+   "stop": "kraj"
+  }
+ },
+ "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139308",
+   "title": "Assistant General Counsel",
+   "company": "Thomson Reuters",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-20",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
+   "summary": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal & Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral to advancing Thomson Reuters' global privacy strategy, leading a geographically distributed team of privacy lawyers, and ensuring robust dat",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-21T07:28:30+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139298",
+   "title": "Backend Engineer III, User Safety",
+   "company": "Reddit",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-20",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+   "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of in",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-21T07:28:30+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139294",
+   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+   "company": "GitLab",
+   "location": "North America",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-20",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-21T07:28:30+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139280",
+   "title": "Azure Cloud Engineer I",
+   "company": "Rackspace",
+   "location": "Asia",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-19",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+   "summary": "Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day infrastructure management, incident resolution, patching, backups, and monitoring Azure cloud environment under Rackspace Managed Services. Â Core Responsibilities: 1.Â Â Â Â Windows Server: Ex",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-20T13:36:10+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139277",
+   "title": "Onboarding Engineer - MEXICO",
+   "company": "CDW",
+   "location": "North America",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-19",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+   "summary": "At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. Itâs why weâre coworkers, not just employees. Coworkers who genuinely believe in supporting our customers and one another. We collectively forge our path forward with a level of commitment that speaks to who we are and where weâre headed. Weâre proud",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-20T13:36:10+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139278",
+   "title": "Principal Security Engineer â Threat Detection & Response",
+   "company": "CDW",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-19",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+   "summary": "Job Summary The Principal Security Engineer â Threat Detection & Response is a senior, hands-on technical leadership role within CDWâs Threat Detection & Response (TDR) team. The role has two primary areas: leading how CDW triages, responds to, and learns from cybersecurity events and incidents, and setting the direction for CDWâs threat hunting program through proactive, intelligence-led hu",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-20T13:36:10+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139270",
+   "title": "Senior Recruiter",
+   "company": "Directive",
+   "location": "Toronto",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sys admin",
+    "consulting",
+    "recruiter",
+    "customer support",
+    "dev",
+    "testing",
+    "exec",
+    "finance",
+    "seo",
+    "content writing",
+    "senior",
+    "marketing"
+   ],
+   "posted": "2026-12-19",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270",
+   "summary": "Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes. We run through 3 divisions: Performance, Communications, and Commerce, all wired to share intelligence and answer to revenue. That system spans everything from Paid ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-20T13:36:10+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139276",
+   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-19",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-20T13:36:10+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139254",
+   "title": "Lifecycle Value Manager, Metca",
+   "company": "Everpure",
+   "location": "EMEA",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-19",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
+   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-20T06:43:19+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139241",
+   "title": "Enterprise Account Executive",
+   "company": "Zoom",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-18",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
+   "summary": "Job Profile Purpose This job drives revenue growth through consultative selling and strategic engagement with sophisticated upmarket technology customers. It develops comprehensive account strategies while mentoring junior sales staff in complex solution-selling methodologies. Overall, the job orchestrates multi-stakeholder sales cycles while leveraging market intelligence to optimize territory an",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-19T22:24:05+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139215",
+   "title": "Director of AI Operations",
+   "company": "AppGate Cybersecurity, Inc.",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-18",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+   "summary": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operat",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-19T13:25:52+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139129",
+   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "company": "GitLab",
+   "location": "EMEA",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-18",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-19T06:34:40+00:00"
+  },
+  {
+   "source": "infostud",
+   "id": "771943",
+   "title": "Embedded Systems Engineer",
+   "company": "Mechatronics Unmanned Systems & Technology Solutions d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "C++",
+    "Git",
+    "Python",
+    "ARM",
+    "C",
+    "Programiranje",
+    "Embedded"
+   ],
+   "posted": "2026-12-18",
+   "expires": "02.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/embedded-systems-engineer/mechatronics-unmanned-systems-/771943",
+   "summary": "Inženjer ugrađenih sistema razvija softver i firmver za vazduhoplovne tehnologije, programira mikrokontrolere i testira elektronske sisteme. U istraživačko-razvojnom okruženju u Beogradu sarađuje sa inženjerima elektronike, automatike i mašinstva.",
+   "matched": [
+    "python"
+   ],
+   "first_seen": "2026-12-18T14:10:08+00:00",
+   "details": "O poslodavcu Inženjer ugrađenih sistema | Beograd Budućnost vazduhoplovstva stvaramo zajedno. Ko smo mi MUST SOLUTION d.o.o. je srpska istraživačko-razvojna tehnološka kompanija koja posluje u oblasti vazduhoplovnog inženjerstva i naprednih tehnologija. Naša priča započela je idejom da se vrhunsko​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ inženjersko znanje, inovativnost i kreativnost mogu pretvoriti u sopstvene tehnologije razvijene u Srbiji. Danas, kroz partnerstvo sa kompanijom AviaNera Technologies u okviru CSG grupe, širimo istraživačke kapacitete i povezujemo domaće inženjersko znanje sa međunarodnim iskustvom. Verujemo da najveća vrednost kompanije nije samo u tehnologiji, već u ljudima koji je stvaraju. Gradimo okruženje u kojem​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ se znanje deli, pitanja podstiču, a uspesi ostvaruju zajedničkim radom. Tvoje odgovornosti Razvoj i održavanje embedded softvera i firmware-a. Programiranje mikrokontrolera i integracija hardverskih i softverskih komponenti. Razvoj komunikacionih interfejsa i protokola. Testiranje, verifikacija i dijagnostika elektronskih i softverskih sistema. Identifikovanje i otklanjanje softverskih i hardverskih grešaka. Analiza funkcionalnosti, stabilnosti i pouzdanosti softverskih rešenja. Saradnja sa inženjerima elektronike, automatike i mašinstva. Izrada​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ tehničke dokumentacije i unapređenje razvojnih procesa. Reference: DSz6wIgURJXhxg Šta očekujemo od tebe? Visoko obrazovanje iz oblasti elektrotehnike, računarstva, elektronike, automatike, mehatronike ili srodnih disciplina. Poznavanje C i/ili C++, arhitekture mikrokontrolera i embedded sistema. Razumevanje digitalne i analogne elektronike i komunikacionih interfejsa. Sposobnost čitanja tehničke dokumentacije i poznavanje engleskog jezika. Analitičnost, odgovornost, inicijativa i spremnost za timski rad. Dodatnu prednost predstavlja Iskustvo sa STM32 ili ARM Cortex-M​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ mikrokontrolerima i STM32CubeIDE. Poznavanje CAN, UART, SPI, I²C, RS485 i RTOS sistema. Iskustvo sa alatima za debagovanje, Git sistemom i programskim jezikom Python. Iskustvo na multidisciplinarnim istraživačko-razvojnim projektima. Šta ti nudimo? Rad u inovativnom istraživačko-razvojnom okruženju. Saradnju sa multidisciplinarnim timom i međunarodnim partnerima. Praktičan inženjerski rad, razmenu znanja i stručno usavršavanje. Prostor za inicijativu, kreativnost i profesionalni razvoj. Priliku da budeš deo tima koji razvija sopstvene tehnologije​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ u Srbiji. Pridruži se našem timu! Ako te motivišu tehnički izazovi, inovacije i mogućnost da svoje znanje pretvoriš u konkretna tehnološka rešenja, želimo da te upoznamo. Verujemo u snagu znanja, dobrih ideja i zajedništva. Prijavi se i stvaraj sa nama! Mechatronics Unmanned Systems & Technology Solutions d.o.o We are a young team of scientists and professionals who are strongly committed to research, development and finding solutions in natural and technical-technological sciences with a special focus on: Electrical Engineering We bring projects from zero to final device. We are specialized for embedded solution in all area of aplication from white paper to prototype and life time testing to bring to final device. Also we are specialized for power electronics such as electro… Više o poslodavcu Konkurišite Pozovite poslodavca Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud."
+  },
+  {
+   "source": "infostud",
+   "id": "771940",
+   "title": "Senior ArcFM Developer & Configuration Expert",
+   "company": "GridMod d.o.o.",
+   "location": "Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "SQL",
+    "Python",
+    "REST",
+    "MAP",
+    "Programiranje",
+    "ArcGIS"
+   ],
+   "posted": "2026-12-18",
+   "expires": "17.01.2027",
+   "salary": "neto 500.000 - 800.000 RSD (mesečno) ",
+   "url": "https://poslovi.infostud.com/posao/senior-arcfm-developer-configuration-expert/gridmod-doo/771940",
+   "summary": "The ArcFM Developer supports an electric utility's migration from Geometric Network and ArcFM Classic to Utility Network and ArcFM XI. The role configures distribution workflows, develops custom tools and validates network behavior, with overlapping US Central Time business hours.",
+   "matched": [
+    "python",
+    "data engineer",
+    "sql",
+    "it support"
+   ],
+   "first_seen": "2026-12-18T14:10:08+00:00",
+   "details": "O poslodavcu Position overview We are seeking an ArcFM developer and configuration expert to help an electric utility migrate from Esri’s Geometric Network (GN) and ArcFM Classic to ArcGIS Utility Network (UN) and Schneider Electric’s ArcFM Solution XI. You will work with utility engineers and GIS teams to translate​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ electric distribution workflows into configurations, develop custom tools, and verify network behavior before deployment. Key responsibilities ArcFM configuration and development Configure ArcFM Solution XI and ArcFM Editor XI tools, editing workflows, and validation rules. Review ArcFM Classic customizations, business rules, and AutoUpdaters. Determine which functions can be implemented with native Esri or Schneider tools and which require custom code. Implement and test replacement functionality. Troubleshoot configuration and performance issues. Reference: DSz6wIgURJXhxg Electric distribution and Utility Network Configure asset groups, asset types, network attributes, connectivity rules, associations, terminals, subnetworks, and subnetwork controllers. Implement​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ and validate phase propagation, feeder identification, and feeder assignment. Test upstream, downstream, and isolation traces against expected equipment behavior. Investigate and resolve topology errors and circuit connectivity issues. Software development and automation Build Python and ArcPy scripts for data processing, network integrity checks, and validation. Develop ArcGIS Pro add-ins with C# and the ArcGIS Pro SDK for .NET. Write Arcade expressions for calculation, constraint, and validation attribute rules. Create reusable configuration tools, SQL queries, and database routines. Data migration and integration Map GN data to the UN model, identify functional gaps, and automate data​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ reconciliation. Support mock migrations, investigate discrepancies, and correct data issues. Develop and test GIS interfaces for DMS/ADMS and other enterprise systems using REST APIs, feature services, databases, and FME Flow. Testing and documentation Design and run unit, functional, integration, and regression tests. Automate repeatable checks, investigate defects, and verify fixes. Document technical specifications, configurations, and deployment steps. Train project team members to maintain the solution. Qualifications and technical skills Required qualifications Experience with enterprise GIS development and configuration, including hands-on work with Schneider Electric ArcFM products. Demonstrated ArcFM configuration and customization skills, including​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ experience with ArcFM XI and ArcGIS Utility Network. Strong knowledge of electric distribution operations, utility GIS workflows, phasing, connectivity, feeder management, and network tracing. Experience with the following: Python, ArcPy, Arcade, and SQL, ArcGIS Pro, ArcGIS Enterprise, and enterprise geodatabases. Ability to independently translate business requirements into technical solutions and communicate clearly in written and spoken English. Preferred qualifications Experience migrating ArcFM Classic to ArcFM XI and Geometric Network to Utility Network. Experience with ArcFM Feeder Services, Feeder Manager, legacy AutoUpdaters, and custom business logic. Experience developing C# add-ins with the​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ ArcGIS Pro SDK for .NET and "
+  },
+  {
+   "source": "infostud",
+   "id": "771911",
+   "title": "Senior Data Engineer",
+   "company": "O.U.R. HR Fabrika d.o.o.",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "Programiranje"
+   ],
+   "posted": "2026-12-18",
+   "expires": "02.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/senior-data-engineer/our-hr-fabrika-doo/771911",
+   "summary": "The Senior Data Engineer builds and operates ingestion pipelines that deliver reliable source data to analysts and data scientists. The role covers data contracts, quality checks and sensitive data protection, with daily communication with a US-based client.",
+   "matched": [
+    "data engineer",
+    "data platform"
+   ],
+   "first_seen": "2026-12-18T14:10:08+00:00",
+   "details": "O poslodavcu HR Fabrika is an HR consulting company offering recruitment and selection, HR consulting, payroll, organizational design and other HR services. For our client, we are looking for a: Senior Data Engineer What you'll do Build and​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ operate batch, API, CDC and Kafka-based ingestion pipelines into Snowflake. Handle ordering, duplicates, retries, replay, late data and backfills, with clear data freshness expectations. Work closely with data analysts and data scientists to deliver reliable source data for their models and transformations. Develop versioned data contracts with producer teams and test schema compatibility to keep changes safe. Implement data quality, freshness and reconciliation checks, along with reusable schema-validation​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ tools. Protect sensitive data in pipelines through tokenization, secure key management and audited access. Monitor and improve pipelines for reliability, performance and cost. Take part in design reviews and help application teams build their own data integrations. Use AI coding assistants responsibly and mentor peers through reusable patterns. Reference: DSz6wIgURJXhxg What we expect 5+ years of experience in Data Engineering, including running production data solutions. Proven ability to independently lead a project or workstream​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ and collaborate across teams. Advanced SQL and hands-on experience with Snowflake or a similar cloud data warehouse. Strong Python skills, plus experience with Git, code review, automated testing and CI/CD. Production experience with Apache Kafka : partitioning, ordering and reliable recovery. Understanding of CDC, domain events, polling and batch patterns, and when to use each. Experience with data contracts, schema registries and schema evolution (Avro, Protobuf, JSON Schema). Experience with monitoring, data​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ quality checks and incident recovery in production. Experience handling sensitive data, including tokenization and key management. Comfortable using AI coding agents while staying accountable for the code. Fluent English, as the role involves daily communication with a US-based client. A degree in Computer Science or a related field, or equivalent practical experience. Nice to have Experience with Google Cloud Platform (GCP). Java or Groovy skills alongside Python. Experience with Kafka Connect, CDC​​⁠‌​‍⁠​⁠⁠‍‍⁠​​​‍​‍​​‌‌​‌​‌​‍‌‌‌⁠‍​‌⁠​‌‍ tooling or outbox patterns. Familiarity with contract testing in CI, data lineage or data catalog tools. Experience with data governance tooling, such as data loss prevention (DLP). Experience building reusable AI agent workflows or instructions. O.U.R. HR Fabrika d.o.o. Bulevar Mihajla Pupina 115, Beograd, Srbija PIB: 112888697 Matični broj: 21761427 Više o poslodavcu Više o poslodavcu na HelloWorld Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT Big Data Specialist Senior Data Engineer Blog O nama Čes"
+  },
+  {
+   "source": "helloworld",
+   "id": "771876",
+   "title": "Billing Data Analyst",
+   "company": "Ruby Labs",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sql",
+    "python",
+    "ruby",
+    "cloud",
+    "r"
+   ],
+   "posted": "2026-12-18",
+   "expires": "02.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Billing-Data-Analyst/Ruby-Labs/771876",
+   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 02.01.2027. SQL Python Ruby Cloud R Intermediate",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Billing Data Analyst Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Billing Data Analyst Ruby Labs Inostranstvo | Rad od kuće 02.01.2027. SQL Python Ruby Cloud R intermediate About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story at: https://rubylabs.com/about-us/ About the role We are seeking a Billing Data Analyst to join our Billing and Data team. You will play a key role in analyzing financial performance, billing behavior, risk trends, and support operations. Your work will help drive better decision-making, reduce financial risks, and improve billing efficiency across all products. This role combines analytical rigor, statistical thinking, and cross-functional collaboration. Key Responsibilities Monitor, analyze, and report on key billing and support performance indicators and emerging trends. Build and maintain data pipelines to ensure accurate, timely, and reliable data delivery. Apply statistical methods to project scenarios, assess “what-if” outcomes, and anticipate financial risks. Run A/B tests and experiments to evaluate billing and support strategies. Collaborate with cross-functional teams (Billing, Support, Finance, Product, Marketing) to align processes with risk-mitigation goals. Analyze the impact of marketing and product changes on billing outcomes, risk behavior, and customer support metrics. Provide actionable recommendations to improve billing performance and reduce disputes, churn, and operational inefficiencies. Document analyses, workflows, and data logic to ensure clarity and consistency. Qualifications Bachelor’s degree in Data Science, Statistics, Computer Science, Economics, or a related field. Experience as a Data Analyst, ideally within fintech, subscription products, billing, or customer support. Strong SQL skills. Experience with popular BI tools such as Tableau, Looker, or similar Experience with Python or R Solid understanding of statistical analysis, forecasting, and scenario modeling. Experience running A/B tests and interpreting experiment results. Excellent problem-solving skills, attention to detail, and ability to work in a fast-paced environment. Strong communication skills, with the ability to explain findings to both technical and non-technical stakeholders. Curiosity, ownership mindset, and the discipline to maintain high-quality data work. Nice to have Experience with BigQuery, ClickHouse, or any cloud data warehouse. Basic Python knowledge for data cleaning or simple analysis. Exposure to subscription businesses or payment systems. Understanding of disputes, chargebacks, declines, or fraud signals. Familiarity with DBT or data quality frameworks. Location Ruby Labs operates within the CET (Central European Time) zone. Applicants from any country are welcome to apply for the position as long as they are located within approximately ± 4 hours of CET. This ensures optimal collaboration and communication during working hours. Benefits Discover the perks of being part of our vibrant team! We offer: Remote Work Environment: Embrace the freedom to work from anywhere, anytime, promoting a healthy work-life balance. Unlimited PTO: Enjoy unlimited paid time ",
+   "first_seen": "2026-12-18T14:10:08+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "771874",
+   "title": "Founding Harness Engineer",
+   "company": "Clera",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-18",
+   "expires": "02.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Founding-Harness-Engineer/Clera/771874",
+   "summary": "Clera Inostranstvo, Inostranstvo | Rad od kuće 02.01.2027. Senior",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Founding Harness Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Founding Harness Engineer Clera Inostranstvo | Rad od kuće 02.01.2027. senior About the Role Join an early-stage AI company building an AI coworker for teams. As Founding Harness Engineer, you will create the runtime and safeguards that help tool-using agents take useful initiative and reliably complete real work. What You'll Do Design and build the agent runtime, including how it uses context, chooses tools, requests approval, and completes tasks. Write and improve system prompts so the agent is proactive without being noisy or reckless. Build evaluation and regression tests for real tasks, tool use, and failure cases, and use them to catch prompt-related regressions. Improve reliability across long-running work, interruptions, and retries. Implement safety boundaries, including approval gates and multi-tenant data separation. Work directly with company leadership and early users. What We're Looking For Typically 4 to 10 or more years of relevant experience. Experience shipping tool-using LLM agents to production, beyond demos or thin prompt wrappers. Hands-on system prompt design and iteration through testing. Experience building evaluation and regression test harnesses for LLM or agent behavior. Understanding of safe tool execution, approval gates, and multi-user data separation. Ability to own broad problems from prototype through production and explain technical tradeoffs. Compensation & Benefits Compensation is up to $60,000 USD annually. Founding equity is offered; percentage and vesting are to be confirmed. Local employment or contractor arrangements are to be confirmed. Location Fully remote, based in Latin America or Eastern Europe. Latin America is preferred for time-zone overlap. Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. [email protected] :~# Helloworld.rs koristi kolačiće kako bi ti pružao najbolje korisničko iskustvo. Nastavkom korišćenja sajta smatraćemo da imamo saglasnost sa korišćenjem kolačića. Više o kolačićima možeš pročitati ovde . U redu Kontaktiraj nas Text... Ime E-mail Tema * Izaberi sa liste Problem pri slanju prijave za posao Problem sa registracijom ili loginom Odjava sa mejling liste Aktivacija ili deaktivacija korisničkog naloga Ostalo Poruka Pošalji Odustani Greška ... Ok Budi obavešten! Prati kompaniju i ne propusti nove važne informacije. Dobićeš email obaveštenje kada poslodavac objavi novi oglas za posao, kada neko podeli platu, iskustvo o radu ili sa intervjua. Prati Odustani Tvoj Infostud profil je spreman Jedan korak te deli do kreiranog profila. Završi popunjavanje",
+   "first_seen": "2026-12-18T14:10:08+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "771877",
+   "title": "Internship - Search Backend Infra Engineer",
+   "company": "Perplexity AI, Inc.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "linux",
+    "c",
+    "aws",
+    "c",
+    "cloud"
+   ],
+   "posted": "2026-12-18",
+   "expires": "02.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Internship-Search-Backend-Infra-Engineer/Perplexity-AI-Inc/771877",
+   "summary": "Perplexity AI, Inc. Beograd 02.01.2027. Linux C++ AWS C Cloud Junior",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Internship - Search Backend Infra Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Internship - Search Backend Infra Engineer Perplexity AI, Inc. Beograd 02.01.2027. Linux C++ AWS C Cloud junior Perplexity is looking for a Backend/Infrastructure Engineer Intern to support our small, high-impact team building the systems that power our search experience. You will work closely with experienced engineers to help design, build, and operate robust infrastructure and backend services that keep Perplexity fast, reliable, and scalable. Internship program: 12 - 24 weeks, full-time, part-time, in-person in the Belgrade office. Responsibilities Build and maintain infrastructure that supports high-performance search systems, with mentorship from senior engineers. Design internal tools and automation to improve developer workflows and operational efficiency. Support the design, deployment, and monitoring of cloud-native systems on AWS. Contribute to improving CI/CD pipelines, testing infrastructure, and release processes. Debug and optimize Linux-based services, containers, and backend systems. Contribute to product codebases, primarily using Rust, Go or C++. Qualifications Working towards a degree in Computer Science, Engineering, or a related field, or equivalent practical experience. Familiarity with at least one programming language such as Go, Rust, or C/C++, through coursework or projects. Basic understanding or exposure to cloud infrastructure (e.g. AWS) and Linux systems is a plus, not a requirement. Interest in infrastructure, distributed systems, or backend engineering, with willingness to learn about CI/CD, monitoring, and performance. A proactive and curious learner who enjoys collaborating in a fast-paced, innovative environment What we're looking for You’ve built something you’re proud of: Not just a class assignment - we want to see a project you genuinely cared about and took the initiative to build and finish. You’re currently enrolled at a Serbian university: Bachelor’s, Master’s, or PhD program or you’re self-taught with a strong passion for software engineering and technology. You’re curious, persistent, and self-driven: you take ownership, work through challenges, and follow through on what you start. You’re eager to learn and improve: you’re willing to put in the work, develop your skills, and get better every week. You’re comfortable working in English: in a collaborative, professional environment. You thrive in a high-performance environment: you’re comfortable with high standards, direct feedback, and a fast pace. You’re willing to challenge and be challenged: You’re comfortable asking questions, sharing your perspective, and pushing back constructively when it matters. Apply Here Upoznaj kompaniju O Kompaniji Poslovi The most powerful answer engine. Powering curiosity with answers backed by up-to-date sources. This is where knowledge begins. 18.12.2026 Internship - Search Backend Infra Engineer Beograd 02.01.2027. Linux C++ AWS C Cloud Junior 30.11.2026 Member of Technical Staff (Enterprise Security Engineer) Inostranstvo 30.12.2026. Linux Python Windows SaaS Oauth macOS Intermediate 13.11.2026 Engineering Manager, Security Inostranstvo 12.01.2027. AWS REST SoC Cloud Kubernetes Senior Pogledaj profil kompanije Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodav",
+   "first_seen": "2026-12-18T14:10:08+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "771875",
+   "title": "Product Manager",
+   "company": "iSpeedToLead",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sql",
+    "saas",
+    "embedded"
+   ],
+   "posted": "2026-12-18",
+   "expires": "02.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Product-Manager/iSpeedToLead/771875",
+   "summary": "iSpeedToLead Inostranstvo, Inostranstvo | Rad od kuće 02.01.2027. SQL SaaS Embedded Intermediate",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Product Manager Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Product Manager iSpeedToLead Inostranstvo | Rad od kuće 02.01.2027. SQL SaaS Embedded intermediate About the company Turning marketing into a market-domination weapon, iSpeedToLead created a new category — the marketplace for future customers. Businesses shop for leads as they shop for products in e-commerce: they can see key details before buying, with more transparency, control, and predictable outcomes. iSpeedToLead helps real estate wholesalers, investors, flippers, and increasingly agents buy motivated home-seller leads — homeowners who want to sell their property — through a live lead marketplace. Role overview We are looking for a Product Manager to ensure we always build the most valuable things for our marketplace — measured in money, not opinion. You will own the outward half of the product: users, market, and the \"what and why.\" Working closely with a Product Owner who owns delivery (\"how and when\"), your job is to make sure not a single sprint is spent on something that does not move LTV, margin, or retention. What You'll Be Doing Talk to users constantly: buyers, power accounts, and churned users — and turn conversations into decisions, not decks. Own platform improvement broadly across onboarding, buying experience, lead quality, retention, and monetization. Find the weakest link, fix it, then move to the next. Own the unit economics of every bet by tying each brief to LTV, CAC payback, margin per lead, or revenue per active user. If you cannot put a number on the upside, it is not a brief yet. Model value before anything is built, using rough sizing of expected impact so engineering time goes to things that move money, not things that only feel nice. Write one-page briefs built around problem, evidence, and expected impact, then hand them off and trust the execution. Ship experiments weekly, kill failures fast, and scale winners. Pull your own data directly; there should be no analyst between you and the truth. Track competitor changes closely and know what they shipped before users tell you. Requirements 3+ years in B2B SaaS or marketplaces, with clear examples of metrics you moved and can prove. Strong understanding of unit economics, including LTV, CAC, payback, and contribution margin. Hands-on user research experience with real synthesis work behind it. Ability to tie product ideas to measurable upside before development starts. Experience pulling and working with your own data using SQL, Amplitude, BigQuery, or similar tools. English C1+; your users are American real estate investors, and communication needs to be sharp and clear. AI-first by default — if you are not using AI to 3x your output already, you will be behind our engineers. High ownership and strong decision-making in ambiguous, fast-moving environments. This is not for you if You measure success in features shipped. You cannot tie a feature to a number. You want to manage the sprint and own the delivery. That is a different role. What we expect from you (first 3 months) We do not do long onboarding. Access on day one, context in days, a real problem in week one. We hire people who create value with incomplete information, because that is the job every day after probation too. End of month 1: you know the platform as a real user does because you have used it like one; you have mapped the weakest points in the funnel, ranked with evidence and value; and y",
+   "first_seen": "2026-12-18T14:10:08+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "771983",
+   "title": "Senior IT Analyst",
+   "company": "Erste Bank a.d.",
+   "location": "Beograd/Novi Sad | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "xml",
+    "json",
+    "rest",
+    "kafka"
+   ],
+   "posted": "2026-12-18",
+   "expires": "02.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-IT-Analyst/Erste-Bank-a.d/771983",
+   "summary": "Erste Bank a.d. 3.2 Beograd/Novi Sad | Hibrid 02.01.2027. XML JSON REST Kafka Senior",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior IT Analyst Senior IT Analyst Erste Bank a.d. 3.2 Beograd/Novi Sad | Hibrid 02.01.2027. XML JSON REST Kafka senior Konkuriši Upoznaj kompaniju O Kompaniji Iskustva Plate Beneficije Mi smo ERSTE, gde Mogućnosti počinju sa MOGU Zamisli sebe u svetu mogućnosti uz ljude koji te podržavaju, inspirišu i gde možeš da da iskažeš svoju jedinstvenost kreirajući posebnu vrednost za sve naše klijente. To je ERSTE. Mi verujemo u radno okruženje u kojem se neguje zajedništvo, sloboda da stvaramo i gde se slave uspesi. Otvoreni smo prema novim idejama, jer izazove vidimo kao priliku za učenje i razvoj. Kada si deo našeg tima onda uvek imaš nekoga koga možeš da pitaš kako i zašto. Mi smo Banka za sve one svakodnevne, male i velike stvari. Pomažemo ljudima da sanjaju velike snove, postižu više, ispunjavaju svoja nadanja i razvijaju svoje biznise. Ponosni smo što dugi niz godina kroz volontiranje, finansijsku edukaciju, podršku kulturi i umetnosti, startapima i socijalnim preduzećima, pojedincima i zajednici u celini pokrećemo promene koje menjaju svet na bolje. Upravo u tome što smo drugačiji, leži naša snaga. Budi i Ti deo tima koji te podržava, inspiriše i daje slobodu da budeš ono što jesi. #verujusebe 3.2 80% Menadžment kompanije 2.6 Beneficije 3.4 Balans karijere i privatnog života 3 Timska atmosfera 4.2 Zadovoljstvo projektima 3.6 Mogućnost napredovanja 3.4 Iskustvo o radu Iskustvo 20.11.2025 1 Ne preporučuje Business Analyst Prethodno zaposlen/a na neodređeno Manje od jedne godine Pozitivno Privatno zdrastveno osiguranje. Zamerke Los menadžment, ljudi na višim pozicijama bez znanja, velik nivo bezobrazluka. Traže puno znanja a malo razumevanja, previše odgovornosti na ljudima nižeg senioriteta, prevelik pritisak, toksična atmosfera, napreduju ljudi samo koji imaju vezu sa nadređenima. Moj savet nikad u ovu banku kročiti ako ne želite da se razbolite, pošten hleb je bolje zarađujem i u pekari nego na ovom groblju. Nema rada od kuće iako kažu da ima. Godišnji bonus 2% znaci 2000 din na juniorsku platu što znači ništa. Korisno? 14 Pročitaj sva iskustva o kompaniji Data Science Engineer 2 plate 675 € Prosečna neto plata min 600 Prosek i medijana 675 max 750 IT Specialist 2 plate 1.650 € Prosečna neto plata min 1.300 Prosek i medijana 1.650 max 2.000 IT Project Manager 4 plate 2.131 € Prosečna neto plata min 1.547 medijana 2.189 prosek 2.131 max 2.600 IT Help Desk / Support 2 plate 1.515 € Prosečna neto plata min 630 Prosek i medijana 1.515 max 2.400 Business Analyst 1 plata 8 € /satnica Prosečna satnica min 8 Prosek i medijana 8 max 8 QA Specialist 2 plate 1.035 € Prosečna neto plata min 370 Prosek i medijana 1.035 max 1.700 Full stack developer 1 plata 2.000 € Prosečna neto plata min 2.000 Prosek i medijana 2.000 max 2.000 Business Analyst 2 plate 900 € Prosečna neto plata min 900 Prosek i medijana 900 max 900 Dobrovoljno zdravstveno osiguranje Edukacija, profesionalni razvoj Porodica i roditeljstvo Fleksibilno radno vreme Rad od kuće Nagrade, bonusi, pokloni Pogledaj profil kompanije Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site i",
+   "first_seen": "2026-12-18T14:10:08+00:00"
+  }
+ ]
+}
