@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T07:40:11+00:00",
+ "generated_at": "2026-12-22T19:57:43+00:00",
  "window_days": 3,
  "cutoff": "2026-12-19",
- "count": 21,
- "new_count": 5,
+ "count": 30,
+ "new_count": 9,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 1,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 11,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
@@ -52,8 +52,8 @@
    "stop": "kraj"
   },
   "sql": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 2,
+   "strane": 1,
    "stop": "kraj"
   },
   "aws": {
@@ -62,8 +62,8 @@
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "kubernetes": {
@@ -87,53 +87,53 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 3,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "cloud": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "linux": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 10,
+   "vraceno": 18,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 10,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 27,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "it podrska": {
-   "vraceno": 35,
+   "vraceno": 40,
    "strane": 2,
    "stop": "kraj"
   },
+  "it podrska": {
+   "vraceno": 62,
+   "strane": 3,
+   "stop": "kraj"
+  },
   "help desk": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 6,
+   "vraceno": 13,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 17,
-   "strane": 1,
+   "vraceno": 31,
+   "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
@@ -147,17 +147,253 @@
    "stop": "kraj"
   },
   "windows": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 2,
+   "strane": 1,
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 18,
-   "strane": 1,
+   "vraceno": 31,
+   "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "772332",
+   "title": "IT Administrator",
+   "company": "Yura Corporation d.o.o.",
+   "location": "Leskovac",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Linux",
+    "CISCO",
+    "Windows",
+    "Sistemska administracija",
+    "Hardware"
+   ],
+   "posted": "2026-12-22",
+   "expires": "06.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-administrator/yura-corporation-doo/772332",
+   "summary": "The IT Administrator supports stable daily operations at an automotive wiring harness supplier in Leskovac. The role maintains network and server infrastructure, resolves employee hardware and software issues, and supports MES workstation integration.",
+   "matched": [
+    "linux",
+    "administrator",
+    "it support",
+    "windows"
+   ],
+   "first_seen": "2026-12-22T19:57:43+00:00",
+   "details": "O poslodavcu YURA Corporation is one of the leading wiring harness suppliers for the automotive industry. We started our production in Serbia in 2010. Since then, we have opened four factories and hired more than 6,000 employees in Rača, Niš, and‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ Leskovac. We are proud of our young and ambitious team. To support the continuous growth of our operations, we are looking for a motivated and skilled professional to join our IT department in Leskovac. IT Administrator Key Responsibilities: Maintain, monitor, and troubleshoot network infrastructure, including Cisco switches and other network equipment. Administer and maintain Linux and Windows servers, Windows workstations, storage systems, endpoint security solutions, and other IT infrastructure. Provide technical support‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ to employees and resolve hardware and software-related issues. Install, configure, and maintain MES agents on workstations, including integration with measuring instruments, scanners, and printers. Deploy, configure, and maintain relevant software packages across end-user devices. Monitor IT systems and perform routine maintenance to ensure stable and reliable daily operations. Maintain and troubleshoot video surveillance systems, including CCTV cameras, DVRs, and NVRs. Coordination of procurement, inventory management, and tracking of IT and telecommunications‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ equipment, including computers, mobile devices, printers, and consumables. Providing first-level IT support to internal users across departments. Maintain technical documentation and records related to CCTV systems, servers, active network devices, and access control infrastructure. Respond to customer request, including report preparation, and support internal and external audit processes (IATF, TISAX). Prepare IT equipment purchase requests and coordinate with suppliers. Prepare periodic reports on IT systems, infrastructure, and related activities. Perform additional‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ tasks and responsibilities as assigned by senior management. Reference: meH2_4Taq1hH0A What we expect: A higher vocational diploma or university degree in Electronics, Electrical Engineering, or a related technical field. Knowledge of Cisco networking equipment and Local Area Networks (LAN). Experience in Microsoft Windows and Linux administration, including troubleshooting computer and server hardware. Ability to diagnose technical issues, resolve problems, and provide effective user support. Conversational English language skills. Good organizational and time-management skills, with the‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ ability to prioritize tasks effectively. A proactive, team-oriented, and problem-solving approach. What We Offer: Work in a dynamic and positive team environment; Monthly performance-based bonuses; Opportunities for professional development and continuous learning. Your CV should be submitted in English. Yura Corporation doo Yura Corporation, a global automotive industry supplier of electrical and electronic components, is leading the development of core parts for eco-friendly cars. Yura Corporation specializes in designing, developing, and manufacturing automotive electronics including Wiring harness and ICUs. The company was established in 1993. and today, with a network of 22 corporations and 45 business sites in 16 countries, the company has solidified it’s position a"
+  },
+  {
+   "source": "infostud",
+   "id": "772305",
+   "title": "IT Business Systems Analyst – Finance And Purchasing",
+   "company": "Essex Solutions Balkan d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "SQL",
+    "SAP",
+    "QA",
+    "Programiranje",
+    "ERP"
+   ],
+   "posted": "2026-12-22",
+   "expires": "21.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-business-systems-analyst-finance-and-purchasing/essex-solutions-balkan-doo/772305",
+   "summary": "The IT Business Systems Analyst connects Finance and Purchasing with the European IT team to turn business needs into automated solutions. The role covers requirements, testing and support across finance and procurement processes.",
+   "matched": [
+    "sql",
+    "administrator",
+    "it support"
+   ],
+   "first_seen": "2026-12-22T19:57:43+00:00",
+   "details": "O poslodavcu Essential Functions/Duties: The IT Business Systems Analyst is the link between the Finance and Purchasing organizations and the European IT team. The analyst turns business needs into working, automated solutions, with a‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ focus on finance and procurement processes (procure-to-pay, accounts payable and receivable, general ledger, financial close) and the systems behind them. The analyst owns requirements from the first conversation through go-live and support, and sees the effect of the work on how Finance and Purchasing operate. Responsibilities Understand and improve Works with Finance and Purchasing stakeholders to understand their goals and pain points. Maps current‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ finance and purchasing workflows (e.g., requisition to PO, goods receipt, invoice matching, payment, month-end close), finds inefficiencies and control gaps, and recommends automation or process improvements. Keeps up with trends in finance and procurement technology (e-invoicing, spend analytics, process automation) and brings in ideas that fit. Reference: meH2_4Taq1hH0A Design and deliver Turns business needs into clear functional and technical specifications for development teams. Plans and runs projects or‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ takes part in them, and tracks progress against agreed KPIs. Writes test plans and test cases. Coordinates UAT with QA, Finance and Purchasing, and sees issues through to resolution. Supports production deployments and provides post-go-live support. Ensures solutions respect financial controls, segregation of duties, and audit and compliance requirements. Enable and support Troubleshoots the applications behind the company's finance and purchasing processes, including integrations‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ and interfaces between them. Builds training materials and trains Finance and Purchasing teams during rollouts, so changes are adopted. REQUIRED knowledge/skills/abilities and other minimum qualifications: At least 1 year of experience as an IT Business Systems Analyst or similar, ideally in a finance or procurement environment. Working knowledge of finance and purchasing processes. A Bachelor's degree in IT, Finance, Economics, Business Administration, or a related field, or equivalent experience. Technical‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ grounding: basic programming/scripting and SQL. Strong analytical and problem-solving skills. Clear communication with both business and technical audiences. Fluent English, written and spoken. Additional Qualifications A master’s degree. Project management experience or certification. Experience with ERP/finance/procurement platform SAP S/4HANA. Experience with process-automation tools (e.g., RPA, workflow engines). Essex Solutions Balkan d.o.o. Kompanija Essex Solutions je vodeći, svetski dobavljač magnetnih žica koju koriste većina proizvođača originalne opreme (OEM) i lideri u autoindustriji, energetskom i industrijskom, komercijalnom i stambenom sektoru. Naša korporativna kultura je osnova na kojoj se temelje naše vizije. Mislimo drugačije i pristupamo izozovanim vodećim načinom razmišljanja u industriji, dok je poslovna strategija vođena rastom imajući u vidu naše osnovne vrednosti. Ključ ovih osnovnih… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u in"
+  },
+  {
+   "source": "infostud",
+   "id": "772218",
+   "title": "IT Digitalization & BI Specialist",
+   "company": "Hutchinson d.o.o.",
+   "location": "Ruma",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "SAP",
+    "Sistemska administracija",
+    "Hardware",
+    "VOIP",
+    "ERP",
+    "Cloud",
+    "Active Directory"
+   ],
+   "posted": "2026-12-22",
+   "expires": "21.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-digitalization-bi-specialist/hutchinson-doo/772218",
+   "summary": "The IT Digitalization and BI Specialist drives process automation and develops Power BI dashboards to support operational decisions. Based at a French company's factory in Ruma, the specialist also coordinates IT projects and supports the migration from Macpac to SAP.",
+   "matched": [
+    "cloud",
+    "it support"
+   ],
+   "first_seen": "2026-12-22T19:57:43+00:00",
+   "details": "O poslodavcu About Hutchinson Hutchinson is a French company with more than 170 years of tradition, which operates in 25 countries across Europe, Asia and America. The Hutchinson factory in Ruma started its production in 2016. The buyers of Hutchinson products are foreign manufacturers: Renault, Peugeot,‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ Mercedes, Land Rover, Suzuki, Ferrari, Volvo, Jaguar, Fiat and others. We are looking for a motivated professional to join our team in the position of: IT Digitalization & BI Specialist (m/f) Key responsibilities: Planning and executing the strategy for digitalization and business process automation; Identifying opportunities to improve operational efficiency through digital solutions; Leading and coordinating IT projects (system implementations, migrations, and integrations); Collaborating with internal departments to understand business needs and develop appropriate IT solutions; Monitoring and enforcing IT standards, procedures, and security policies; Tracking‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ emerging technologies and proposing innovations; Acting as a Data Analyst / Power BI Analyst; Understanding and mapping the data landscape across databases and applications; Utilizing and developing data collection processes; Gathering end-user reporting and dashboard requirements; Developing dashboards, creating reports, and providing user support; Communicating data insights to senior management and across the organization; Taking full ownership of all data collected, processed, and published on Power BI dashboards (CODIR, production plant, ISO 50001, etc.); Supporting software development, monitoring backups, managing the Macpac-to-SAP migration, and administering Active‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ Directory; Enhancing applications and troubleshooting technical issues. Reference: meH2_4Taq1hH0A Required qualifications University degree in Information Technology or a related technical field; Fluent in English. Preferred qualifications Minimum 2 years of experience in a similar role; Experience in the automotive industry; Experience in managing IT operations and infrastructure; Experience in leading digital transformation projects. Technical skills and knowledge: MS Client-Server architecture, server and client operating systems; Network architecture, environments, infrastructure, and security; Cloud and virtualization technologies; Databases and VoIP systems; Knowledge and use of ERP systems; Understanding of manufacturing processes, systems, and financial flows; Hardware proficiency‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ and Microsoft Office; Familiarity with current standards: IATF 16949, ISO 9001, ISO 14001, ISO 45001, ISO 50001, ISO 17025, TISAX (and ISO 27001). Personal profile: High sense of responsibility, reliability, and integrity; Ability to work both independently and as part of a team; Strong organizational skills, initiative, and resourcefulness; Diligence, analytical thinking, and precision in work; Strong communication and negotiation skills; Openness to change and flexibility. If you believe your skills and qualifications match this role, we encourage you to apply. Please send your CV in English. Data Privacy Notice: By submitting your application, you consent to the processing‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ of your personal data by our company solely for the purpose of the recruitment and selection process, in accordance with applicable data protection laws ("
+  },
+  {
+   "source": "infostud",
+   "id": "772336",
+   "title": "Level 3 Technical Support Specialist (Maternity Cover)",
+   "company": "M Plus Serbia d.o.o.",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    ".NET",
+    "SQL",
+    "SOAP",
+    "IIS",
+    "Windows Server",
+    "Windows",
+    "XML",
+    "JSON",
+    "PowerShell",
+    "REST",
+    "Podrška",
+    "DNS",
+    "TCP/IP",
+    "CRM"
+   ],
+   "posted": "2026-12-22",
+   "expires": "06.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/level-3-technical-support-specialist-maternity-cover/m-plus-serbia-doo/772336",
+   "summary": "The Technical Support Specialist provides third-level support for software applications, investigating complex issues and coordinating fixes with development teams. The role is based in New Belgrade within a global 24/7 support organization and includes occasional after-hours support.",
+   "matched": [
+    "sql",
+    "help desk",
+    "it support",
+    "windows"
+   ],
+   "first_seen": "2026-12-22T19:57:43+00:00",
+   "details": "O poslodavcu WE'RE HIRING! Level 3 Technical Support Specialist (Maternity Cover) M Plus Serbia is a Business Process Outsourcing company, and Customer Care is our core. Individual dedication, team expertise, and passion involved in each interaction with clients and customers represent our commitment to reliable service delivery. We are‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ looking for a Technical Support Specialist (L3) to join our team. In this role, you will be responsible for troubleshooting complex technical issues, investigating software defects, coordinating with Development and other internal teams, and ensuring timely resolution of customer cases. You will work in a collaborative, international environment as part of a global 24/7 support organization. Main duties: Provide 3rd-level technical support for software applications, ensuring timely and effective resolution of customer issues; Handle customer inquiries via phone, email, and CRM systems, providing accurate technical assistance; Diagnose, investigate, reproduce, and resolve complex technical issues, escalating‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ to Development teams or external vendors when necessary; Provide remote troubleshooting as part of a global 24/7 support organization, including occasional after-hours support; Identify and report software defects to Engineering, track their resolution, test fixes and workarounds, and develop ad-hoc solutions such as scripts when required; Support software installation, deployment, and hotfix implementation in production and non-production environments; Assist L2 Support and Customer IT teams in resolving technical issues; Collaborate with cross-functional teams, including Developers, Testers, System Analysts, and Project Managers, to improve service quality and customer satisfaction; Maintain technical documentation and facilitate knowledge‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ transfer and training for 1st and 2nd-level support teams. Reference: meH2_4Taq1hH0A What we expect from you: Minimum of 2 years of experience in technical support, preferably in a Level 3 support role, handling complex technical issues and customer cases; Strong customer service skills and a customer-oriented mindset, with a commitment to resolving customer issues; Strong ownership and accountability, with the ability to manage customer cases end-to-end and drive them to resolution; Excellent written and verbal communication skills and strong command of English; Strong technical background and understanding of CRM systems and case management processes; Experience in Retail industry support and‍‌‍‌⁠‍​‌⁠⁠‌‍⁠⁠⁠⁠‍​‌​⁠‌‍‍‍‍‍⁠‌‌‍​‌​‌⁠⁠‌​​ POS solutions is highly desirable; Flexibility to provide occasional after-hours and weekend support. Technical Skills: Microsoft Technologies: Microsoft SQL (query writing), Windows Server, Microsoft .NET Framework, IIS, and virtual server environments; Networking: Understanding of networking architecture, TCP/IP protocols, IP addressing, ports, DNS, and network connectivity troubleshooting; APIs & Web Services: Understanding of REST/SOAP APIs, API communication, XML, JSON, and experience with Postman and/or SoapUI; System Analysis & Troubleshooting: Event logs, application logging, and root cause analysis; Scripting: PowerShell and Python; Linux: Basic knowledge considered an advantage. What you will get from us: Hybrid model of work; Opportunity to develop skills through training; Work in a large, international te"
+  },
+  {
+   "source": "helloworld",
+   "id": "772244",
+   "title": "Engineering Director",
+   "company": "Synthesia Ltd",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "arm",
+    "saas"
+   ],
+   "posted": "2026-12-22",
+   "expires": "06.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Engineering-Director/Synthesia-Ltd/772244",
+   "summary": "Synthesia Ltd Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. ARM SaaS Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Engineering Director Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Engineering Director Synthesia Ltd Inostranstvo | Rad od kuće 06.01.2027. ARM SaaS senior Synthesia is the world’s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US. As AI continues to shape the way we live and work, Synthesia develops products to enhance visual communication and enterprise skill development, helping people work better and stay at the center of successful organizations. Following our recent Series E funding round, where we raised $200 million, our valuation stands at $4 billion. Our total funding exceeds $530 million from premier investors including Accel, NVentures (Nvidia's VC arm), Kleiner Perkins, GV, and Evantic Capital, alongside the founders and operators of Stripe, Datadog, Miro, and Webflow. About the role You'll lead engineering for Synthesia Sessions, our AI practice and enablement products, starting with sales enablement, where AI roleplays and expert agents help teams prepare for high-stakes conversations and measurably improve their results. The team is about 20 engineers across two teams led by Engineering Managers, and we expect this to continue to grow. You'll shape product strategy with product leadership and own the engineering plan, org design and technical direction behind it. Our products are built on Syren, our AI video agent, so a large part of the role is deciding what this team builds on top of shared platforms and what it builds itself. Our engineers build whole products in small teams. Agents write large parts of the code, evals define quality before we build, and every team knows and focuses on the product’s activation, conversion and retention numbers each week. You'll keep that culture as the team grows, so that engineers propose and lead new ideas and decisions move fast on incomplete information. What we're looking for Recent experience, within the last three years, leading multiple engineering teams through managers. A track record of taking a product from zero to scale, including committing to measurable targets such as ARR, activation or retention and hitting them. Close partnership with product leadership on strategy: deciding what to build and what not to, then holding the team to it. Hands-on fluency with AI-assisted development (harness engineering) and AI product quality, including evals, model cost and latency, and reviewing agent-written code. Experience with interactive, real-time or AI customer-facing products. Experience scaling an engineering organisation through levelling, hiring, performance management and developing managers. Autonomy, bias for action and comfort with ambiguity: you set direction on incomplete information and change it in public when you're wrong. Scale-up pace and resilience: you adapt quickly to shifting priorities and move on opportunities without waiting for heavyweight process An engineering background building scalable SaaS products. Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu I",
+   "first_seen": "2026-12-22T19:57:43+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139372",
+   "title": "Marketing Data Lead",
+   "company": "ClickHouse",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "finance"
+   ],
+   "posted": "2026-12-21",
+   "expires": null,
+   "salary": "150000-220000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
+   "summary": "ClickHouse is hiring a Marketing Data Lead to be the go-to expert for marketing data and analytics across the company and a trusted partner to Marketing leaders. In this role, you'll own how we measure marketing, from campaign and pipeline attribution to sourced vs. influenced definitions, and partner with growth on the product-led side. In this role you will: Be the go-to person for marketing ana",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-22T19:57:43+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772243",
+   "title": "Senior Product Designer",
+   "company": "Supabase",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "figma"
+   ],
+   "posted": "2026-12-22",
+   "expires": "06.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-Product-Designer/Supabase/772243",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Figma @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior Product Designer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Product Designer Supabase Inostranstvo | Rad od kuće 06.01.2027. Figma About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We are hiring a Senior Product Designer to shape how people build on Supabase. You will work across the dashboard, the CLI, MCP, docs and the other places where developers and AI builders meet the product. This is a senior individual contributor role. Product design at Supabase is the discovery side of the work. You work alongside product managers to decide what is worth building: you talk to users, frame the problem, prototype fast and choose what to take forward. Design engineers work on the delivery side with engineering, and you will work closely with them. We understand as AI tools improve, the line between the two roles is getting blurrier. We want people who are comfortable on both sides of that line, but also have a clear understanding about where their strength is. Our audience is changing too. Experienced developers remain central, but a growing share of people building on Supabase work through AI coding tools and agents and do not come from a traditional software or database background. You will design for both groups, including for agents that use the product on a human’s behalf. What You’ll Be Responsible For Leading discovery on the problems you pick up: defining them with product managers and engineers, researching with users, and deciding what to build. Prototyping ideas quickly in Figma, in code or with AI tools, and using those prototypes to align the team and test with users. Designing end-to-end experiences across the Studio, CLI, MCP, docs and other surfaces so they feel like one product. Designing for experienced developers and for AI builders, including agents that act on a user’s behalf. Working with design engineers from the start of a project: agreeing who explores what, collaborating in whatever form is fastest, and contributing to the design system and shared tooling. Raising the bar for the team by giving and receiving critique, writing down your reasoning, and mentoring other designers. You Might Be a Good Fit If You Have shipped senior-level product design work for developer tools, infrastructure or another technical product. Can take a vague problem to a clear direction without a detailed brief. Prototype to think, are fluent in Figma, and can build working prototypes with code or AI tools. Work across disciplines with product managers, engineers and design engineers without needing a formal handoff. Explain decisions in writing so colleagues in other time zones can follow and respond, asynchronously. Hold a high bar for craft while shipping at pace, and know when something is good enough to ship. Bonus Points If You Have shipped code to production. Build side projects, ideally with AI coding tools or agents. Have designed for agents, agent-facing, or non-UI surface areas such as MCP servers, CLIs or APIs. Know Postgres or have designed for database and developer workflows. Have worked closely with design engineers and/or on a design system. Contribute to open source or build in public. What We Offer Fully Remote We hire globally. We ",
+   "first_seen": "2026-12-22T19:57:43+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772245",
+   "title": "Senior Product Manager, Institutional",
+   "company": "Ava Labs",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-22",
+   "expires": "06.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-Product-Manager-Institutional/Ava-Labs/772245",
+   "summary": "Ava Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Senior Istaknuti poslodavci Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior Product Manager, Institutional Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Product Manager, Institutional Ava Labs Inostranstvo | Rad od kuće 06.01.2027. senior Looking to join a world-class blockchain development team? Ava Labs makes it simple to deploy high-performance solutions for Web3, led by innovations on Avalanche. The company was founded by Cornell computer scientists, who partnered with Wall Street veterans and early Web3 leaders to execute a promising vision for redefining the way people build permissionless networks. Ava Labs is redefining the way people create value with Web3. Join us as we empower people to easily and freely digitize all the world’s assets on one open, programmable blockchain platform. As Senior Product Manager , Institutional Finance at Ava Labs, you will help decide which problems Avalanche is best placed to solve for the financial services sector, including trading, collateral, settlement and the post-trade operations around them, and what we put forward as the answer. We're particularly excited about challenges we can tackle in and adjacent to the protocol level, taking advantage of our competitive advantage as a market leader in customizable blockchain technology. You will work closely with engineering teams at every level of our stack, from user-facing applications through to the protocols underpinning Avalanche. Expect to challenge engineers and be challenged back, and to spend real time with partners: wherever possible, we design new capabilities hand-in-hand with the institutions that will use them. This role can be remote or hybrid, based at our NYC office, with time face-to-face with clients and team members, primarily in New York and London. What you will do Roadmap Ownership: Own the roadmap for onchain finance capabilities. Build a deep understanding of complex, nuanced problems, then work closely with protocol, smart contract and application engineers to design the solutions. Voice of the Financial Sector: Act as the engineering organization's window into the financial sector, sharing your expertise of how markets operate and what institutions need so the teams building our stack can make better informed decisions. Partner Co-Design: Spend real time with institutional partners and design new capabilities hand-in-hand with the institutions that will use them. Pattern Matching: Work with the Forward Deployed Engineering (FDE) team to spot patterns across partner requests, turning recurring needs into standardized, reusable capabilities rather than one-off builds. Prioritization: Prioritize competing partner requests, opportunities and engineering constraints, weighing impact against effort and strategic fit. Build, Extend, Buy or Partner: Make build, extend, buy or partner decisions with engineering, including technical and commercial assessment of third parties. Packaging and Availability: Shape how each capability is packaged and made available, with a focus on building value for the Avalanche ecosystem. What you will bring Product Experience: 5+ years of product management experience, including taking B2B or institutional products from concept through to production and measuring their impact. Institutional Financial Infrastructure: Meaningful experience in institutional financial infrastructure: market infrastructure, post-trade, custody, collateral management or capital markets technology (consumer fintech alone is not relevant here).",
+   "first_seen": "2026-12-22T19:57:43+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772242",
+   "title": "Staff Offensive Security Engineer",
+   "company": "Block Labs",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "aws",
+    "qa",
+    "soc",
+    "typescript",
+    "cloud"
+   ],
+   "posted": "2026-12-22",
+   "expires": "06.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Staff-Offensive-Security-Engineer/Block-Labs/772242",
+   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. AWS QA SoC TypeScript Cloud Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Staff Offensive Security Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Staff Offensive Security Engineer Block Labs Inostranstvo | Rad od kuće 06.01.2027. AWS QA SoC TypeScript Cloud senior About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web3, Artificial Intelligence, and iGaming . We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency iGaming platforms, our standard is excellence. We move fast, but we build for the long term. If you are looking to work alongside a team that values deep technical expertise, thoughtful system design, and product ownership, Block Labs is where you belong. The role We run real-time gaming and entertainment platforms with payments that move real money, including digital assets, and desktop and mobile clients used by players around the world. When security fails here, money is at stake. You will be the first engineer in the company dedicated to security, and the person whose job is to break our systems before someone else does. We don’t hire into squads. We work as a small number of very strong individual contributors, each owning an outcome end to end and working with AI agents at a pace that used to take a team. You get an outcome and constraints, not a backlog: you decide what to attack, prove what you find, propose the fix and stay on it until it is verified closed. Everyone, from developers to QA, takes part in security, and much of our review already runs through agents. You bring the focus and the depth nobody else has. Key Responsibilities Attack everything we run: web apps, APIs, payment and wallet flows, cloud infrastructure, and our desktop and mobile clients. Reverse engineer client applications and their traffic, tamper with them, and find where the server trusts what it shouldn’t. Go after business logic, not only the usual lists: race conditions, balance and bonus abuse, deposit and withdrawal flows, trust between our services and third-party providers. Turn every finding into a short report with a working proof and a proposed fix, and follow it until it is verified closed in production. Review new third-party integrations before they go live. Work with AI agents every day as your main way of working: automated review, attack tooling, and regression checks so a fixed issue never comes back. Own the security backlog and its priorities, propose the initiatives that raise our bar, and be part of any serious security incident. About You 6+ years in offensive security (pentesting, red teaming, bug bounty or product security), with hands-on exploitation, not scanner output. You have found and proven real vulnerabilities in production systems, and you can say exactly what you found, how you proved it and what changed because of it. Strong in web and API security, and at home in cloud environments (AWS, Cloudflare). You have reverse engineered client applications: traffic interception, protocol analysis, app or binary tampering. You read code fluently (Go, TypeScript or similar) and can write the fix, not just the ticket. AI agents are how you work, not a helper. You have your own ",
+   "first_seen": "2026-12-22T19:57:43+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1139356",
@@ -322,7 +558,7 @@
    "expires": "05.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Full-Stack-Engineer-Backend-Leaning-Platform-Engineering/ElevenLabs/772055",
-   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python Cloud Kubernetes Oauth Intermediate Istaknuti poslodavci @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python Cloud Kubernetes Oauth Intermediate Novo",
    "matched": [
     "helloworld"
    ],
