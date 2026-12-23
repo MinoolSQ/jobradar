@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T19:57:43+00:00",
+ "generated_at": "2026-12-23T07:27:59+00:00",
  "window_days": 3,
- "cutoff": "2026-12-19",
- "count": 30,
+ "cutoff": "2026-12-20",
+ "count": 33,
  "new_count": 9,
  "errors": [],
  "infostud_queries": {
@@ -47,8 +47,8 @@
    "stop": "kraj"
   },
   "backend": {
-   "vraceno": 1,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "sql": {
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 5,
+   "vraceno": 7,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,48 +102,48 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 18,
+   "vraceno": 20,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 17,
+   "vraceno": 22,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 40,
+   "vraceno": 44,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 62,
+   "vraceno": 70,
    "strane": 3,
    "stop": "kraj"
   },
   "help desk": {
-   "vraceno": 1,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 13,
+   "vraceno": 16,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 31,
+   "vraceno": 33,
    "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 1,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
   "mrezni": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "windows": {
@@ -152,12 +152,204 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 31,
+   "vraceno": 35,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "772132",
+   "title": "Administrator podrške korisnicima informacionih sistema i tehnologija",
+   "company": "Univerzitetska Dečja Klinika",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Podrška"
+   ],
+   "posted": "2026-12-23",
+   "expires": "03.01.2027",
+   "salary": "neto 81.461 RSD (mesečno) ",
+   "url": "https://poslovi.infostud.com/posao/administrator-podrske-korisnicima-informacionih-sistema-i-tehnologija/univerzitetska-decja-klinika/772132",
+   "summary": "Administrator pruža podršku korisnicima informacionih sistema i tehnologija u univerzitetskoj dečjoj klinici. Pozicija je u Beogradu, u okviru odseka informacionih sistema i tehnologija.",
+   "matched": [
+    "sistem administrator",
+    "administrator",
+    "it podrska",
+    "help desk",
+    "it support"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00",
+   "details": "O poslodavcu На основу Кадровског плана за Универзитетску дечју клинику за 2026. годину бр. 112-01-80/2026-02 од 22.05.2026. године као и одредаба чланова 7, 8 и 9 Посебног колективног уговора за здравствене установе чији је оснивач Република Србија, аутономна покрајина и јединица локалне самоуправе (Службени гласник РС бр. 96/2019, 58/2020 Анекс I), Универзитетска дечја‌​⁠‍‌‍‍⁠​‌‍‌⁠‍‌‌⁠⁠‍‍​⁠‍‌⁠‌‌⁠⁠​‌‍‍‍‌‍‌‌⁠⁠ клиника, Београд, Тиршова 10, расписује: Ј А В Н И О Г Л А С За пријем у радни однос на одређено време до 3 (три) месеца са пуним радним временом Администратор подршке корисницима информационих система и технологија за потребе Одсека информационих система и технологија – 1 (један) извршилац I Расписује се јавни оглас за пријем у радни однос на одређено време до 3 (три) месеца са пуним радним временом на послове Администратор подршке корисницима информационих система и технологија за потребе Одсека информационих система и технологија – 1 (један) извршилац. Описи послова‌​⁠‍‌‍‍⁠​‌‍‌⁠‍‌‌⁠⁠‍‍​⁠‍‌⁠‌‌⁠⁠​‌‍‍‍‌‍‌‌⁠⁠ су утврђени Правилником о унутрашњој организацији и систематизацији послова Универзитетске дечје клинике, Београд, Тиршова 10. II Утврђују се услови за пријем у радни однос на одређено време до 3 (три) месеца са пуним радним временом на послове Администратор подршке корисницима информационих система и технологија за потребе Одсека информационих система и технологија – 1 (један) извршилац, код послодавца - Универзитетске дечје клинике, како следи: високо образовање на основним студијама у обиму од 180 ЕСПБ бодова, по пропису који уређује високо образовање почев од 10. септембра 2005. године на студијама у трајању до‌​⁠‍‌‍‍⁠​‌‍‌⁠‍‌‌⁠⁠‍‍​⁠‍‌⁠‌‌⁠⁠​‌‍‍‍‌‍‌‌⁠⁠ три године, по пропису који је уређивао високо образовање до 10. септембра 2005. године; напредно познавање рада на компјутеру; познавање енглеског језика; најмање три године радног искуства. Reference: TmsZ5fo518amXw III Рок за пријаву кандидата траје осам дана од дана објављивања огласа у листу „Послови“ Националне службе за запошљавање. Пријаве се шаљу у затвореној коверти на адресу: Универзитетска дечја клиника, Тиршова 10, 11000 Београд, са назнаком „ПРИЈАВА НА КОНКУРС ЗА ПРИЈЕМ AДМИНИСТРАТОРА ПОДРШКЕ КОРИСНИЦИМАИНФОРМАЦИОНИХ СИСТЕМА И ТЕХНОЛОГИЈА НА ОДРЕЂЕНО ВРЕМЕ ДО 3 (ТРИ) МЕСЕЦИ - 1 (један) извршилац“. IV Приликом пријаве на конкурс кандидати су дужни да доставе следећа документа: кратку биографију; фотокопију‌​⁠‍‌‍‍⁠​‌‍‌⁠‍‌‌⁠⁠‍‍​⁠‍‌⁠‌‌⁠⁠​‌‍‍‍‌‍‌‌⁠⁠ личне карте; фотокопију дипломе о завршеној школи; фотокопију радне књижице или другог доказа о радном искуству кандидата (уговори о раду, волонтерски уговори, потврда послодавца и сл.). Кандидати који испуњавају услове из огласа могу бити позвани на разговор ради пружања додатних података који могу бити важни за одлуку о пријему (претходно искуство о раду, додатно образовање или оспособљеност, дужина трајања школовања и сл.). Приликом заснивања радног односа, кандидати су дужни да доставе лекарско уверење као доказ о здравственој‌​⁠‍‌‍‍⁠​‌‍‌⁠‍‌‌⁠⁠‍‍​⁠‍‌⁠‌‌⁠⁠​‌‍‍‍‌‍‌‌⁠⁠ способности за послове за које се прима. Оглас објавити на огласној табли Националне службе, Интернет страници Министарства здравља Републике Србије, сајту Инфостуд као и на сајту и огласној табли послодавца. Неблаговремене и непотпуне пријаве неће се узимати у разматрање. Univerzitetska Dečja Klinika Srbija, Beograd, Tiršova 10 PIB: 102004424 Matični broj: 07031246 Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: P"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139381",
+   "title": "AWS Developer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-21",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+   "summary": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon Web Services (AWS). This individual will bring strong expertise in AWS services, application developme",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139382",
+   "title": "DevOps Engineer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-21",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+   "summary": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on infrastructure automation, infrastructure-as-code (IaC), CI/CD pipelines, cloud security, and operatio",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139375",
+   "title": "GTM Data Lead",
+   "company": "ClickHouse",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "finance"
+   ],
+   "posted": "2026-12-21",
+   "expires": null,
+   "salary": "150000-220000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
+   "summary": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this role you will: Lead and grow the GTM data team, setting priorities, technical standards, and a roadmap ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139389",
+   "title": "Incident and Security Operations Lead",
+   "company": "Xsolla",
+   "location": "Canada Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": "110000-130000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+   "summary": "About You: We are looking for an Incident and Security Operations Lead who is operationally driven, collaborative, analytical, and a strong communicator to join our Global Technical Operations (GTO) team. The best candidate will thrive in a fast-paced, highly collaborative and dynamic setting. They will be excited to lead the response to operational and security incidents alongside cross-functiona",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139380",
+   "title": "Pega Developer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-21",
+   "expires": null,
+   "salary": "125000-135000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+   "summary": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to d",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior Manager, Data Engineering",
+   "company": "TTEC Digital",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Austin, TX At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. We are seeking a hands-on, client-facing Senior Manager of Data Engineering to lead architecture and delivery of enterprise data platforms and",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139400",
+   "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139392",
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "company": "GitLab",
+   "location": "Europe",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T07:27:59+00:00"
+  },
   {
    "source": "infostud",
    "id": "772332",
@@ -361,7 +553,7 @@
    "expires": "06.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Product-Manager-Institutional/Ava-Labs/772245",
-   "summary": "Ava Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Senior Istaknuti poslodavci Novo",
+   "summary": "Ava Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Senior global.searchSelectItemEvents = {\"772305\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772305\",\"item_name\":\"IT Business Systems Analyst \\u2013 Finance And Purchasing\",\"item_index\":0,\"item_brand\":\"Essex Solutions Balkan d.o.o.\",\"item_category\":\"IT Analyst\",\"item_category2\":\"Programiranje\",\"item_category3\":\"junior\",",
    "matched": [
     "helloworld"
    ],
@@ -558,7 +750,7 @@
    "expires": "05.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Full-Stack-Engineer-Backend-Leaning-Platform-Engineering/ElevenLabs/772055",
-   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python Cloud Kubernetes Oauth Intermediate Novo",
+   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python Cloud Kubernetes Oauth Intermediate",
    "matched": [
     "helloworld"
    ],
@@ -616,7 +808,7 @@
    "expires": "05.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Software-Engineer/Clera/772052",
-   "summary": "Clera Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python AWS PostgreSQL TypeScript Cloud Kubernetes Senior Novo",
+   "summary": "Clera Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python AWS PostgreSQL TypeScript Cloud Kubernetes Senior",
    "matched": [
     "helloworld"
    ],
@@ -725,143 +917,6 @@
     "remoteok"
    ],
    "first_seen": "2026-12-21T07:28:30+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139280",
-   "title": "Azure Cloud Engineer I",
-   "company": "Rackspace",
-   "location": "Asia",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-19",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
-   "summary": "Job Summary: We are seeking a resource with 2-3 yearsâ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure . The candidate will support day-to-day infrastructure management, incident resolution, patching, backups, and monitoring Azure cloud environment under Rackspace Managed Services. Â Core Responsibilities: 1.Â Â Â Â Windows Server: Ex",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-20T13:36:10+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139277",
-   "title": "Onboarding Engineer - MEXICO",
-   "company": "CDW",
-   "location": "North America",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-19",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-   "summary": "At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. Itâs why weâre coworkers, not just employees. Coworkers who genuinely believe in supporting our customers and one another. We collectively forge our path forward with a level of commitment that speaks to who we are and where weâre headed. Weâre proud",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-20T13:36:10+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139278",
-   "title": "Principal Security Engineer â Threat Detection & Response",
-   "company": "CDW",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-19",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
-   "summary": "Job Summary The Principal Security Engineer â Threat Detection & Response is a senior, hands-on technical leadership role within CDWâs Threat Detection & Response (TDR) team. The role has two primary areas: leading how CDW triages, responds to, and learns from cybersecurity events and incidents, and setting the direction for CDWâs threat hunting program through proactive, intelligence-led hu",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-20T13:36:10+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139270",
-   "title": "Senior Recruiter",
-   "company": "Directive",
-   "location": "Toronto",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sys admin",
-    "consulting",
-    "recruiter",
-    "customer support",
-    "dev",
-    "testing",
-    "exec",
-    "finance",
-    "seo",
-    "content writing",
-    "senior",
-    "marketing"
-   ],
-   "posted": "2026-12-19",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270",
-   "summary": "Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes. We run through 3 divisions: Performance, Communications, and Commerce, all wired to share intelligence and answer to revenue. That system spans everything from Paid ",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-20T13:36:10+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139276",
-   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
-   "company": "CrowdStrike",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-19",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-20T13:36:10+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139254",
-   "title": "Lifecycle Value Manager, Metca",
-   "company": "Everpure",
-   "location": "EMEA",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-19",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
-   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-20T06:43:19+00:00"
   }
  ]
 }
