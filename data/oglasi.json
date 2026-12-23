@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T07:27:59+00:00",
+ "generated_at": "2026-12-23T19:38:50+00:00",
  "window_days": 3,
  "cutoff": "2026-12-20",
- "count": 33,
+ "count": 41,
  "new_count": 9,
  "errors": [],
  "infostud_queries": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 3,
+   "vraceno": 6,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 17,
+   "vraceno": 25,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 7,
+   "vraceno": 9,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,23 +102,23 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 20,
+   "vraceno": 23,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 22,
+   "vraceno": 23,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 44,
+   "vraceno": 51,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 70,
-   "strane": 3,
+   "vraceno": 94,
+   "strane": 4,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,17 +127,17 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 16,
+   "vraceno": 19,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 33,
+   "vraceno": 43,
    "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 2,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,221 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 35,
+   "vraceno": 39,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "772349",
+   "title": "Programer za održavanje softvera",
+   "company": "Komora javnih izvršitelja",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "PHP",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "REST",
+    "Programiranje",
+    "HTTP"
+   ],
+   "posted": "2026-12-23",
+   "expires": "07.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/programer-za-odrzavanje-softvera/komora-javnih-izvrsitelja/772349",
+   "summary": "Programer za održavanje softvera brine o stabilnom radu i unapređenju sistema ISI koji koristi Komora javnih izvršitelja. Posao obuhvata otklanjanje grešaka, razvoj funkcionalnosti i podršku korisnicima, uz postepeno preuzimanje samostalnog održavanja sistema.",
+   "matched": [
+    "it podrska"
+   ],
+   "first_seen": "2026-12-23T19:38:50+00:00",
+   "details": "O poslodavcu Јавни конкурс за радно ангажовање лица за обављање послова Програмер за одржавање софтвера Комора јавних извршитеља расписује конкурс за радно ангажовање два програмера на пословима одржавања и унапређења софтверског система ИСИ, који‍​⁠​‍‍‍‌‌​⁠⁠‌‍​​‍⁠​⁠⁠​‌‌‍‍​⁠⁠⁠⁠‍‌⁠⁠‍‌‌​‍ Комора користи у свом раду. Изабрани кандидати проћи ће обуку за рад на систему ИСИ и постепено преузети његово самостално одржавање. Позиција је добра прилика за програмера који жели да ради на систему који се стварно користи. Опис послова: Одржава софтверски систем Коморе и обезбеђује његов стабилан и непрекидан рад; Отклања грешке пријављене од стране корисника и прати рад система; Развија мање измене и нове‍​⁠​‍‍‍‌‌​⁠⁠‌‍​​‍⁠​⁠⁠​‌‌‍‍​⁠⁠⁠⁠‍‌⁠⁠‍‌‌​‍ функционалности по захтевима Коморе; Учествује у припреми и пуштању нових верзија у продукцију; Пружа техничку подршку лицима у Комори која користе систем; Води и ажурира техничку и корисничку документацију; Води рачуна о безбедности система и заштити података о личности. Reference: jKlPYLPFo_5-Ug Услови за обављање послова: Најмање 1 година радног искуства на развоју или одржавању софтвера. Познавање програмског језика и окружења у којем је систем развијен: PHP. Рад са системом за верзионисање‍​⁠​‍‍‍‌‌​⁠⁠‌‍​​‍⁠​⁠⁠​‌‌‍‍​⁠⁠⁠⁠‍‌⁠⁠‍‌‌​‍ кода (Гит). Разумевање рада веб апликација (HTTP, REST API, HTML/CSS/JavaScript). Знање енглеског језика на нивоу читања техничке документације. За наведено послове кандидат мора испуњавати опште услове прописане Законом о раду. Пријаве се подносе до 8. јануара 2027. године, електронским путем. Пријава садржи: Радну биографију (CV) са описом пројеката на којима је кандидат радио. Линк ка GitHub профилу или примере кода (није обавезно, али је пожељно). Конкурс се објављује на интернет страници‍​⁠​‍‍‍‌‌​⁠⁠‌‍​​‍⁠​⁠⁠​‌‌‍‍​⁠⁠⁠⁠‍‌⁠⁠‍‌‌​‍ Коморе јавних извршитеља и посредством других оглашивача. На разговор и практичну проверу знања биће позвани кандидати који уђу у ужи избор. Неблаговремене и непотпуне пријаве неће бити разматране. Информације поводом конкурса могу се добити сваког радног дана позивом на број у дну огласа у времену од 11-15 часова. Напомене: Сви изрази, појмови, именице, придеви и глаголи у овом огласу који су употребљени у мушком граматичком роду,‍​⁠​‍‍‍‌‌​⁠⁠‌‍​​‍⁠​⁠⁠​‌‌‍‍​⁠⁠⁠⁠‍‌⁠⁠‍‌‌​‍ односе се без дискриминације и на особе женског пола. Кандидат који достави пријаву на конкурс даје сагласност на обраду података о личности, у складу са Законом о заштити података о личности („Службени гласник РС“ број 87/18). Komora Izvršitelja Njegoševa 73, Beograd, Srbija PIB: 107583070 Matični broj: 28083882 Više o poslodavcu Konkurišite Pozovite poslodavca Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT PHP Developer Programer za održavanje softvera Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za"
+  },
+  {
+   "source": "helloworld",
+   "id": "772365",
+   "title": "AI Governance & Security Specialist",
+   "company": "Telesign",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "cloud"
+   ],
+   "posted": "2026-12-23",
+   "expires": "07.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/AI-Governance-Security-Specialist/Telesign/772365",
+   "summary": "Telesign 4.7 Beograd 07.01.2027. Cloud Intermediate Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "AI Governance & Security Specialist AI Governance & Security Specialist Telesign 4.7 Beograd 07.01.2027. Cloud intermediate Summary Are you passionate about AI, cybersecurity and emerging technologies? At Proximus Global, we're looking for an AI Security Specialist to help our businesses explore and adopt AI securely and responsibly. Working within our Global Security team, you'll collaborate closely with developers, architects and business teams to assess AI use cases, identify risks and help design practical security guardrails. You'll take an active role in supporting proof-of-concepts, working alongside technical teams to test and validate whether security controls are properly implemented and effective. We're looking for someone with a hands-on technical mindset and a good understanding of security architecture. Together with our security architects, you'll explore emerging technologies, challenge technical designs and find solutions that enable innovation without introducing unnecessary risks. Beyond securing AI adoption, you'll also explore how AI itself can strengthen our security capabilities, identifying opportunities to improve threat detection, security operations and the efficiency of our security processes. Key Responsibilities Help shape the responsible adoption of AI across Proximus Global. Evaluate AI use cases, technologies, and emerging trends. Support teams in designing secure, trustworthy, and compliant AI solutions. Identify and mitigate AI-related risks, including security, privacy, and regulatory challenges. Assess AI solutions through architecture reviews, risk analysis, and testing activities to ensure they are reliable, secure, and fit for purpose. Participate in AI solution reviews, proof-of-concepts, and pilot projects, in close collaboration with architects, developers, AI specialists, and business stakeholders Promote awareness and knowledge sharing on AI opportunities and risks across the organization. Essential Requirements •3-5+ years[W(1.1][D(1.2] of experience in AI, cybersecurity, technology consulting, or a related field. Strong interest in Artificial Intelligence and emerging technologies. Understanding of AI/ML concepts, modern AI architectures, and Generative AI technologies. Knowledge of AI-related risks, security principles, and trustworthy AI practices. Understanding of cloud environments, data governance, privacy, and security fundamentals. Strong analytical, problem-solving, and stakeholder management skills. Ability to translate governance and regulatory requirements into practical and business-friendly controls. Fluent in English Additional expertise Experience with AI governance frameworks such as NIST AI RMF, ISO 42001, or similar frameworks. Familiarity with GDPR, EU AI Act, and related regulatory requirements. Understanding of AI lifecycle management and risk assessment methodologies. Experience evaluating technology platforms, vendors, or cloud services. Ideal Profile Passionate about AI, innovation, and emerging technologies. Curious mindset with a desire to continuously learn and explore new AI capabilities. Strong analytical and risk assessment capabilities. Comfortable working with technical and non-technical stakeholders. Excellent communication and stakeholder management skills. Ability to bridge AI innovation, security, and business objectives. Structured and pragmatic mindset, able to balance innovation with responsible adoption. Enthusiastic team player who enjoys shaping new",
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772486",
+   "title": "FinOps engineer",
+   "company": "Xsolla",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sql",
+    "aws",
+    "devops",
+    "saas",
+    "cloud",
+    "kubernetes"
+   ],
+   "posted": "2026-12-23",
+   "expires": "07.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/FinOps-engineer/Xsolla/772486",
+   "summary": "Xsolla Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. SQL AWS DevOps SaaS Cloud Kubernetes Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "FinOps engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. FinOps engineer Xsolla Inostranstvo | Rad od kuće 07.01.2027. SQL AWS DevOps SaaS Cloud Kubernetes senior About you We are seeking a highly analytical and hands-on Senior FinOps Engineer to lead and mature our cloud and infrastructure financial management capabilities across GCP, AWS, and on-prem environments. As part of our talented infrastructure team, you will drive cost transparency, optimize cloud spend at scale, and partner with engineering, product, and finance teams to ensure that Xsolla’s global infrastructure is efficient, predictable, and aligned with business priorities. The ideal candidate brings a deep technical understanding of modern cloud platforms (GCP / AWS) and experience working in Kubernetes-centric environments. You excel at turning complex usage patterns into actionable insights, influencing technical teams, and establishing a culture of cost accountability and data-driven decision-making. You balance tactical optimizations with long-term architectural improvements and know how to navigate both engineering conversations and executive discussions. If you’re passionate about building scalable FinOps practices in a fast-growing, product-led company—and want to directly impact how we run and scale our global platform—we’d love to hear from you. About US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com . Responsibilities Lead the cloud cost optimization strategy across GCP, AWS, and on-prem infrastructure, ensuring efficiency, transparency, and financial predictability Analyze compute, storage, networking, and Kubernetes resource usage to identify actionable cost-saving opportunities without compromising performance or reliability Build and maintain forecasting models, dashboards, and automated reporting that provide real-time visibility into cost drivers and trends across teams and services Develop and implement tagging/labeling standards, budgeting processes, and governance policies to enable cross-organizational accountability Collaborate closely with Engineering, Finance, and Product to guide workload placement, architecture decisions, and scaling strategies Drive adoption of FinOps best practices including rightsizing, reservation planning, autoscaling optimizations, multi-cloud efficiency, and cost-effective storage strategies Create and refine internal tooling, automation, and pipelines for cost monitoring, anomaly detection, and usage attribution across Kubernetes clusters, virtual machines and physical servers, located both in datacenters and cloud providers Advocate for a cost-aware culture by training engineering teams, running FinOps reviews, and communicating insights to both techni",
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772487",
+   "title": "GTM Automation Engineer, (Clay, Instantly)",
+   "company": "Wing Assistant",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "javascript",
+    "python",
+    "saas",
+    "dns"
+   ],
+   "posted": "2026-12-23",
+   "expires": "07.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/GTM-Automation-Engineer-Clay-Instantly/Wing-Assistant/772487",
+   "summary": "Wing Assistant Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. JavaScript Python SaaS DNS Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "GTM Automation Engineer, (Clay, Instantly) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. GTM Automation Engineer, (Clay, Instantly) Wing Assistant Inostranstvo | Rad od kuće 07.01.2027. JavaScript Python SaaS DNS senior About Wing Wing is one of the world’s largest virtual talent companies, venture-backed and based in San Francisco. Leveraging our global scale, millions of applicants, and deep operational expertise, we’re now building next-generation AI and automation products. Across both sides of our business, we help companies automate workflows, scale revenue, and unlock world-class global talent. As part of this evolution, we are building a high-scale outbound engine to reach SMBs and mid-market companies at scale. This requires a new kind of role - one that blends engineering, automation, experiment velocity, and GTM execution. About the Role We are hiring a full-time GTM Automation Engineer to architect, automate, and optimize our outbound growth systems. This is a hybrid role combining Clay automation expertise, light engineering, outbound infrastructure, experimentation, and crisp copywriting. You will build and maintain the machine behind our outbound engine: Clay workflows, enrichment pipelines, domain infrastructure, multi-tool integrations, personalization systems, and data dashboards. You will run high-velocity experiments, write conversion-focused outbound copy, troubleshoot deliverability, and scale sending volume across hundreds of thousands of leads. You will work closely with our marketing, product, and sales teams - but you will own your domain with a high degree of autonomy. The systems you build will directly drive pipeline, revenue, and go-to-market strategy. This is a highly technical, high-leverage role that sits at the intersection of engineering and growth. The impact you make here will be massive. Responsibilities You will own the entire outbound automation machine , including: Clay Workflows & Lead Infrastructure Build advanced Clay workflows for scraping, enrichment, verification, scoring, routing, and personalization Use APIs, webhooks, and custom code steps to automate data pipelines Create ICP logic, trigger systems, and multi-step lead flows Multi-Domain Email Infrastructure, Deliverability, Verification Set up hundreds, up to thousands of domains, warming, DNS, DMARC, DKIM, SPF Build scalable campaign systems in Instantly using Apollo data Know the ins and outs of email verification: LeadMagic, BounceBan, and more Maintain deliverability and sending health across all domains Implement verification, cleansing, and bounce prevention Experiments & Optimization Ship several outbound experiments per week, measure results Test variations of copy, subject lines, offers, personas Build dashboards to track open → reply → meeting → revenue Identify bottlenecks and improve system performance continuously Copywriting & Messaging Write clear outbound emails and short-form sequences Use Clay’s AI rewriting + dynamic variables for deep personalization Create persona-based messaging frameworks Data & Engineering Tasks Write small scripts (Python, JavaScript) when needed Integrate tools through API calls and workflows Clean, transform, and normalize data Maintain accurate metrics and reporting Outcomes You Will Be Accountable For Scaling outbound sending volume from 5k → 50k → 250k+ emails/month Improving reply rates and meeting-booked rates through experimentation Reducing cost ",
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772476",
+   "title": "Product Manager, Business Systems",
+   "company": "RobCo",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "hardware",
+    "erp",
+    "crm",
+    "less"
+   ],
+   "posted": "2026-12-23",
+   "expires": "07.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Product-Manager-Business-Systems/RobCo/772476",
+   "summary": "RobCo Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Hardware ERP CRM LESS Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Product Manager, Business Systems Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Product Manager, Business Systems RobCo Inostranstvo | Rad od kuće 07.01.2027. Hardware ERP CRM LESS senior About the Role at RobCo RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI in one stack that just works. As our Product Manager, Business Systems (m/f/d) , you run and evolve the systems the business depends on, day to day. If something is broken, you fix it. If something can be automated, you build it. Every robot we sell moves through a chain of systems on its way from a first sales conversation to a cell running on a customer's factory floor. Each type of information lives in one system that is its source of truth, and the systems work as one: information is entered once and flows to wherever it is needed. Together with the stakeholders who own each process, you make that chain work across all of our business systems, not just one, and you use AI to run them faster and better than a traditional systems team could. Your Responsibilities Understand how our business processes actually run, find where they break, slow down, or depend on manual workarounds, and work with the process owners to define what the systems need to do and how. Turn those needs into clear requirements and solution designs, including which system each process step and each type of data belongs in and how the systems hand over to each other, then build them into our existing systems and any new ones we bring in as we grow. Be the primary point of contact for our business systems: run intake, backlog and roadmap across all systems, weigh requests against each other and against where the business is going, and bring decisions that span teams to the table with a clear recommendation. Keep data consistent where systems meet: a shared data model, company-wide definitions, consistent IDs, validation rules, deduplication and regular hygiene checks. Lead rollouts, migrations and changes like releases: test before go-live, check the impact on connected systems and reports, get sign-off from process owners, drive adoption and enablement, and follow up afterwards. Keep the systems landscape lean and healthy: track licenses, usage and cost, clean up technical debt, and keep documentation current so the systems don't live in one person's head. Use AI every day to build and automate, and work with our integrations and reporting colleagues to design and implement agentic workflows that take repetitive work off people's plates while keeping humans in the loop where their judgment matters. We're looking for someone who has 5-8 years of experience running business systems in functions or teams like RevOps, BizOps or GTM engineering. Or as an ERP or CRM implementation consultant, with the seniority to take on a broad remit on your own while staying hands-on. You have experience with and understand the complexity that comes with interconnected systems that power various business functions. You have led at least one rollout or migration for such systems from start to finish, and built automations and integrations using n8n, Zapier or directly via APIs exposed by such systems. An AI-native way of working: you already use tools like Claude, Ch",
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772366",
+   "title": "Product Readiness & Enablement Manager – Network APIs",
+   "company": "Telesign",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "agile"
+   ],
+   "posted": "2026-12-23",
+   "expires": "07.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Product-Readiness-Enablement-Manager-Network-APIs/Telesign/772366",
+   "summary": "Telesign 4.7 Beograd 07.01.2027. Agile Intermediate",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Product Readiness & Enablement Manager – Network APIs Product Readiness & Enablement Manager – Network APIs Telesign 4.7 Beograd 07.01.2027. Agile intermediate Summary The Product Readiness & Enablement Manager (Konera) is responsible for ensuring that Proximus Global’s Network API products are fully operational, integrated, and ready for commercialization across supply (MNO multi signals) and demand channels (internal and external). This role acts as the critical link between MNO supply, product management, engineering, and go-to-market teams, ensuring that APIs are not only defined but technically available, validated, and consumable via aggregators, connectors, and enterprise channels. Using a structured readiness framework (as illustrated in integration tracking across environments), this role ensures that all signals from MNO partners are production-ready, and that products can be seamlessly exposed via the API marketplace and partner ecosystem. Responsibilities Network API signal maturity Own the product signal readiness lifecycle, ensuring APIs move from deployment to full commercial availability (internally and externally). Define and manage readiness criteria across: North-bound: API availability (deployment, documentation); Southbound: Integration status (SIT, replica, production); Partner onboarding readiness. Ensure no product is exposed to market without validated, production-ready alignment; Dashboard readiness (prepare the list of actions and checkpoints to setup the health report on market entry readiness). MNO Supply Readiness & Integration Tracking Act as the single point of coordination for MNO API readiness (direct connection, indirect connection via partner). Ensure and support execution of tech transition of existing MNO signals hosted on different platform (Truesense, Phone ID, Verify API,...) to a single platform. Track and manage integration status across operators (e.g., Jio, Airtel, Vodafone), including: Deployment status; Integration testing (SIT, replica, production); Dependency management (e.g., credentials, access, configurations). Proactively identify and resolve blockers (e.g., “waiting for credentials”) with the right stakeholder and ensure challenging the status quo and pushing organization for a fast execution; Ensure consistency and standardization of signals across MNO partners. Cross-functional Coordination Act as the bridge between: Product Managers (strategy & roadmap); Engineering & CTO teams (integration & delivery); Partnerships (MNOs and ecosystem players); GTM teams (commercial readiness). Drive alignment and accountability across teams to ensure readiness OKRs milestones are met. Readiness Support Ensure products are fully ready for commercial launch and scaling, including: Technical readiness (APIs, integrations, performance); Operational readiness (support, onboarding flows); Documentation and enablement assets. Support GTM and Sales teams with clear visibility on product readiness status. Process, Standardization & Automation Define and implement standard readiness frameworks and processes across all APIs and operators; Drive automation of readiness tracking and validation where possible; Ensure real-time visibility into integration and readiness status. Requirements 3–6 years of experience in product operations, product management, technical program management, or API delivery roles; Bachelor’s or Master’s degree in Telecommunications, Computer Science, Engineering, or related field; St",
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772475",
+   "title": "Security Engineer - Incident Response",
+   "company": "asymmetric.re",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-23",
+   "expires": "07.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Security-Engineer-Incident-Response/asymmetric.re/772475",
+   "summary": "asymmetric.re Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Security Engineer - Incident Response Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Security Engineer - Incident Response asymmetric.re Inostranstvo | Rad od kuće 07.01.2027. senior Asymmetric Research Asymmetric Research (AR) is a security firm that works with teams responsible for the world’s most consequential systems. Spanning research, engineering, incident response, protective services, or whatever the problem demands, AR goes deep to help clients build and operate securely in adversarial environments. Culture AR is a fully remote organization and members of our team have been strongly committed to open-source values for decades, having worked at organizations with deep open-source roots and strong security programs, including Google, Netflix, Mozilla, Stripe, and Jump Crypto. We pride ourselves on maintaining the highest levels of confidentiality, trust, and professionalism. We value quality over quantity and impact over hours worked. We’re looking for people who enjoy solving challenging problems, take pride in their work, and proactively look for ways to make a difference. About the Role We are seeking an experienced Security Engineer who will directly support the Solana Incident Report Network (SIRN) . In this role, you will serve as a primary operational resource for incident command, triage, and response workflows across the SIRN program. You will work closely with AR's incident response team and project stakeholders to ensure timely, well-documented, and effectively coordinated responses to security events affecting the Solana ecosystem. This is a hands-on, execution-focused role, ideal for a practitioner who thrives in high-tempo environments and is comfortable owning end-to-end incident lifecycle responsibilities. Key Responsibilities Incident Command & Triage Serve as Incident Commander for SIRN-related security cases, owning coordination from detection through resolution and post-incident review. Lead incident triage efforts, rapidly assessing scope, severity, and impact to drive prioritization and response decisions. Coordinate with internal AR teams and external Solana ecosystem stakeholders throughout active incident lifecycles. 24x7 On-Call availability Telemetry & Detection Develop, tune, and triage telemetry signals relevant to SIRN use cases, including on-chain event monitoring and infrastructure-level detection. Identify gaps in current detection coverage and propose improvements to signal fidelity and alert quality. Runbook Curation Author, maintain, and continuously improve incident runbooks tailored to SIRN scenarios. Ensure runbooks reflect the current threat landscape, ecosystem-specific attack patterns, and lessons learned from prior incidents. Project & Logistics Support Provide operational and logistical support to the SIRN project team, including tracking deliverables, coordinating stakeholder communications, and ensuring project milestones are met. Escalate to AR Engineering and Consulting leads as appropriate. Maintain clear documentation across all assigned workstreams. Requirements 5-7 years of security engineering or incident response experience, with demonstrated depth in operational IR roles. Proven experience as an Incident Commander or equivalent lead role in complex, fast-moving security events. Hands-on experience developing or tuning telemetry, detection pipelines, or monitoring systems (SIEM, on-chain alerting, or equivalent). Familiarity with runbook",
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior Data Engineer",
+   "company": "LiveKit",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139424",
+   "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
+   "company": "Red Hat",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
+   "summary": "About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a \"maintenance\" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-23T19:38:50+00:00"
+  },
   {
    "source": "infostud",
    "id": "772132",
@@ -533,7 +742,7 @@
    "expires": "06.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Product-Designer/Supabase/772243",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Figma @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Figma Novo",
    "matched": [
     "helloworld"
    ],
@@ -553,7 +762,7 @@
    "expires": "06.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Product-Manager-Institutional/Ava-Labs/772245",
-   "summary": "Ava Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Senior global.searchSelectItemEvents = {\"772305\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772305\",\"item_name\":\"IT Business Systems Analyst \\u2013 Finance And Purchasing\",\"item_index\":0,\"item_brand\":\"Essex Solutions Balkan d.o.o.\",\"item_category\":\"IT Analyst\",\"item_category2\":\"Programiranje\",\"item_category3\":\"junior\",",
+   "summary": "Ava Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Senior global.searchSelectItemEvents = {\"772365\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772365\",\"item_name\":\"AI Governance & Security Specialist\",\"item_index\":0,\"item_brand\":\"Telesign\",\"item_category\":\"Security Expert\",\"item_category2\":\"\",\"item_category3\":\"intermediate\",\"item_category4\":\"Brand\",\"item_category5\":\"of",
    "matched": [
     "helloworld"
    ],
@@ -585,27 +794,6 @@
    ],
    "details": "Staff Offensive Security Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Staff Offensive Security Engineer Block Labs Inostranstvo | Rad od kuće 06.01.2027. AWS QA SoC TypeScript Cloud senior About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web3, Artificial Intelligence, and iGaming . We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency iGaming platforms, our standard is excellence. We move fast, but we build for the long term. If you are looking to work alongside a team that values deep technical expertise, thoughtful system design, and product ownership, Block Labs is where you belong. The role We run real-time gaming and entertainment platforms with payments that move real money, including digital assets, and desktop and mobile clients used by players around the world. When security fails here, money is at stake. You will be the first engineer in the company dedicated to security, and the person whose job is to break our systems before someone else does. We don’t hire into squads. We work as a small number of very strong individual contributors, each owning an outcome end to end and working with AI agents at a pace that used to take a team. You get an outcome and constraints, not a backlog: you decide what to attack, prove what you find, propose the fix and stay on it until it is verified closed. Everyone, from developers to QA, takes part in security, and much of our review already runs through agents. You bring the focus and the depth nobody else has. Key Responsibilities Attack everything we run: web apps, APIs, payment and wallet flows, cloud infrastructure, and our desktop and mobile clients. Reverse engineer client applications and their traffic, tamper with them, and find where the server trusts what it shouldn’t. Go after business logic, not only the usual lists: race conditions, balance and bonus abuse, deposit and withdrawal flows, trust between our services and third-party providers. Turn every finding into a short report with a working proof and a proposed fix, and follow it until it is verified closed in production. Review new third-party integrations before they go live. Work with AI agents every day as your main way of working: automated review, attack tooling, and regression checks so a fixed issue never comes back. Own the security backlog and its priorities, propose the initiatives that raise our bar, and be part of any serious security incident. About You 6+ years in offensive security (pentesting, red teaming, bug bounty or product security), with hands-on exploitation, not scanner output. You have found and proven real vulnerabilities in production systems, and you can say exactly what you found, how you proved it and what changed because of it. Strong in web and API security, and at home in cloud environments (AWS, Cloudflare). You have reverse engineered client applications: traffic interception, protocol analysis, app or binary tampering. You read code fluently (Go, TypeScript or similar) and can write the fix, not just the ticket. AI agents are how you work, not a helper. You have your own ",
    "first_seen": "2026-12-22T19:57:43+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139356",
-   "title": "Cloud Incident Response Sr. Consultant (Remote)",
-   "company": "CrowdStrike",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-22T07:40:11+00:00"
   },
   {
    "source": "remoteok",
