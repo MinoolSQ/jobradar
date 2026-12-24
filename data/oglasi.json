@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T19:38:50+00:00",
+ "generated_at": "2026-12-24T07:34:31+00:00",
  "window_days": 3,
- "cutoff": "2026-12-20",
- "count": 41,
- "new_count": 9,
+ "cutoff": "2026-12-21",
+ "count": 44,
+ "new_count": 8,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -102,7 +102,7 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 23,
+   "vraceno": 25,
    "strane": 1,
    "stop": "kraj"
   },
@@ -112,12 +112,12 @@
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 51,
+   "vraceno": 53,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 94,
+   "vraceno": 95,
    "strane": 4,
    "stop": "kraj"
   },
@@ -127,12 +127,12 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 19,
+   "vraceno": 20,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 43,
+   "vraceno": 44,
    "strane": 2,
    "stop": "kraj"
   },
@@ -152,12 +152,180 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 39,
+   "vraceno": 42,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139429",
+   "title": "GCP Cloud Administrator",
+   "company": "Rackspace",
+   "location": "Asia",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
+   "summary": "Job Description â GCP Cloud Administrator Role Overview: Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization. Key Responsibilities: Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL. Manage IAM roles, permissions,",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139453",
+   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+   "company": "CrowdStrike",
+   "location": "Asia",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139430",
+   "title": "Monitoring Engineer",
+   "company": "Unisys",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+   "summary": "What success looks like in this role: Job Summary: We are seeking a motivated Monitoring Engineer with 3 years plus of experience, including 2 years plus administering Nagios XI, to join our team. The ideal candidate works independently with minimal guidance, takes initiative to expand and improve monitoring coverage, and is comfortable operating in a mixed Windows/Linux environment. Key Responsib",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139455",
+   "title": "Senior Contract Lifecycle Management Administrator",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
+   "summary": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can under",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139438",
+   "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+   "company": "Broadcom",
+   "location": "Asia",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+   "summary": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retention, Onboarding & IC Development Â·Â Â Â Â Â Â Retain & Develop Top Talent: Lead, mentor, and retain high-performing Indi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139441",
+   "title": "Staff Software Engineer - Backend",
+   "company": "agiloft",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+   "summary": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thr",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139457",
+   "title": "System Software Integration and CI Engineer",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+   "summary": "NVIDIAâs impact on computer graphics, personal computer gaming, and high-performance computing has been evolving for over 25 years. Itâs a distinctive heritage of innovation thatâs motivated by great technologyâand remarkable people. Currently, weâre harnessing the boundless possibilities of AI to build the next era of computing. An era where our GPU functions as the intelligence behind ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139454",
+   "title": "VP, AI Safety",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-24T07:34:31+00:00"
+  },
   {
    "source": "infostud",
    "id": "772349",
@@ -253,7 +421,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/GTM-Automation-Engineer-Clay-Instantly/Wing-Assistant/772487",
-   "summary": "Wing Assistant Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. JavaScript Python SaaS DNS Senior Novo",
+   "summary": "Wing Assistant Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. JavaScript Python SaaS DNS Senior global.searchSelectItemEvents = {\"772365\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772365\",\"item_name\":\"AI Governance & Security Specialist\",\"item_index\":0,\"item_brand\":\"Telesign\",\"item_category\":\"Security Expert\",\"item_category2\":\"\",\"item_category3\":\"intermediate\",\"item_catego",
    "matched": [
     "helloworld"
    ],
@@ -278,7 +446,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Manager-Business-Systems/RobCo/772476",
-   "summary": "RobCo Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Hardware ERP CRM LESS Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "RobCo Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Hardware ERP CRM LESS Senior Novo",
    "matched": [
     "helloworld"
    ],
@@ -300,7 +468,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Readiness-Enablement-Manager-Network-APIs/Telesign/772366",
-   "summary": "Telesign 4.7 Beograd 07.01.2027. Agile Intermediate",
+   "summary": "Telesign 4.7 Beograd 07.01.2027. Agile Intermediate Istaknuti poslodavci",
    "matched": [
     "helloworld"
    ],
@@ -320,7 +488,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Security-Engineer-Incident-Response/asymmetric.re/772475",
-   "summary": "asymmetric.re Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Senior Novo",
+   "summary": "asymmetric.re Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Senior Istaknuti poslodavci @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
    "matched": [
     "helloworld"
    ],
@@ -699,7 +867,7 @@
    "expires": "06.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Engineering-Director/Synthesia-Ltd/772244",
-   "summary": "Synthesia Ltd Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. ARM SaaS Senior Novo",
+   "summary": "Synthesia Ltd Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. ARM SaaS Senior",
    "matched": [
     "helloworld"
    ],
@@ -742,7 +910,7 @@
    "expires": "06.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Product-Designer/Supabase/772243",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Figma Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Figma",
    "matched": [
     "helloworld"
    ],
@@ -788,7 +956,7 @@
    "expires": "06.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Staff-Offensive-Security-Engineer/Block-Labs/772242",
-   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. AWS QA SoC TypeScript Cloud Senior Novo",
+   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. AWS QA SoC TypeScript Cloud Senior",
    "matched": [
     "helloworld"
    ],
@@ -900,27 +1068,6 @@
    "first_seen": "2026-12-21T21:45:06+00:00"
   },
   {
-   "source": "remoteok",
-   "id": "remoteok-1139337",
-   "title": "Customer Engineering Manager",
-   "company": "BrowserStack",
-   "location": "Asia",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-20",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
-   "summary": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-21T21:45:06+00:00"
-  },
-  {
    "source": "helloworld",
    "id": "772055",
    "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
@@ -969,7 +1116,7 @@
    "expires": "05.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Graduate-Software-Engineer-Open-Source-and-Linux-Canonical-Ubuntu/Canonical/772061",
-   "summary": "Canonical Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Linux JavaScript C++ Java Python Bash C Golang Cloud <a href=\"/oglasi-za-posao/kubernetes\" class=\"btn btn-xs btn-primary w-auto jobtag __jobtag __ga4_job_tech_tag",
+   "summary": "Canonical Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Linux JavaScript C++ Java Python Bash C Golang Cloud Kubernetes Junior",
    "matched": [
     "helloworld"
    ],
@@ -1021,90 +1168,6 @@
     "weworkremotely"
    ],
    "first_seen": "2026-12-21T21:45:06+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139336",
-   "title": "Staff Engineer / Tech Lead- HazardHub",
-   "company": "Guidewire",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-20",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-   "summary": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industryâs most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. Youâll bring deep expertise in designing, architecting, building, and maintaining geospatial APIs and their surrounding ecosystem, and youâll be recognized across t",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-21T21:45:06+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139308",
-   "title": "Assistant General Counsel",
-   "company": "Thomson Reuters",
-   "location": "Europe",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-20",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
-   "summary": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal & Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral to advancing Thomson Reuters' global privacy strategy, leading a geographically distributed team of privacy lawyers, and ensuring robust dat",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-21T07:28:30+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139298",
-   "title": "Backend Engineer III, User Safety",
-   "company": "Reddit",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-20",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
-   "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of in",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-21T07:28:30+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139294",
-   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-   "company": "GitLab",
-   "location": "North America",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-20",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-21T07:28:30+00:00"
   }
  ]
 }
