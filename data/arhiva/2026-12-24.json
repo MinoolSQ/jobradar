@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T07:34:31+00:00",
+ "generated_at": "2026-12-24T19:36:17+00:00",
  "window_days": 3,
  "cutoff": "2026-12-21",
- "count": 44,
- "new_count": 8,
+ "count": 52,
+ "new_count": 9,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 6,
+   "vraceno": 7,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 25,
+   "vraceno": 30,
    "strane": 1,
    "stop": "kraj"
   },
@@ -77,8 +77,8 @@
    "stop": "kraj"
   },
   "data analyst": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "devops": {
@@ -92,7 +92,7 @@
    "stop": "kraj"
   },
   "cloud": {
-   "vraceno": 1,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,62 +102,301 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 25,
+   "vraceno": 29,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 23,
+   "vraceno": 28,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 53,
-   "strane": 2,
+   "vraceno": 64,
+   "strane": 3,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 95,
+   "vraceno": 119,
    "strane": 4,
    "stop": "kraj"
   },
   "help desk": {
-   "vraceno": 2,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 20,
+   "vraceno": 26,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 44,
+   "vraceno": 53,
    "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 3,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "mrezni": {
-   "vraceno": 1,
-   "strane": 1,
-   "stop": "kraj"
-  },
-  "windows": {
    "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
+  "windows": {
+   "vraceno": 4,
+   "strane": 1,
+   "stop": "kraj"
+  },
   "racunari": {
-   "vraceno": 42,
+   "vraceno": 56,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "772601",
+   "title": "Customer Support Specialist (Night shift)",
+   "company": "M Plus Serbia d.o.o.",
+   "location": "Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "Podrška",
+    "Hardware"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/customer-support-specialist-night-shift/m-plus-serbia-doo/772601",
+   "summary": "The Support Specialist assists customers with technical issues, troubleshoots hardware and software, and supports new customer launches. The role is remote and requires primarily night shifts, including weekends.",
+   "matched": [
+    "help desk",
+    "it support"
+   ],
+   "first_seen": "2026-12-24T19:36:17+00:00",
+   "details": "O poslodavcu WE'RE HIRING! Customer Support Specialist (Night shift) M Plus Serbia is a Business Process Outsourcing company, and Customer Care is our core. Individual dedication, team expertise, and passion involved⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ in each interaction with clients and customers represent our commitment to reliable service delivery. We are looking for a proactive and customer-oriented Support Specialist to join our team. The role involves assisting customers, providing timely support, resolving issues, and ensuring a smooth experience throughout their journey, while also supporting new customer launches. We're committed⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ to bringing passion and customer focus to the business. Primary Responsibilities: On-call responsiveness to support inquiries, both virtually and in-person; Managing, maintaining, and troubleshooting hardware and software across sites; Setting up and installing hardware; Inputting data for client sites; New customer launch support; Leading training sessions; Creating templates to make communication more efficient; Communicating technical details to users in layman’s terms. Reference: 5FyXrIw_stKPqw What we expect from⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ you: Excellent English communication skills, both written and verbal; Communicate effectively with customers to identify needs and provide solutions; Strong critical thinking skills; Self-driven, can operate independently, and respond to unexpected situations with confidence; Able to manage multiple competing priorities; Must have good Microsoft Office skills with a working knowledge of Teams, Word and Excel; Experience with various operating⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ systems and POS systems is a plus; Willingness to work primarily during night shifts, including weekends. What you will get from us: Remote model of work; Paid training; Opportunity to work with a dynamic, fast-growing team; Benefit package available to all our employees (day off for a birthday, discounts with our partners from different industries). If you are ready⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ to contribute to this position, apply now with your CV in English. We look forward to your application! Note: Only shortlisted candidates will be contacted. Best of luck! M Plus Serbia Pozdrav od Mplus Serbia tima! Mplus grupa oformljena je od strane evropskih lidera u okviru Business Proces Outsourcing (BPO) industrije. Samim tim, dugogodišnje lokalno poznata Trizma se priključila istoj. Naša mreža okupila je preko poznavaoce preko 30 jezika i saradnike u preko 56 zemalja. Negujemo radnu atmosfteru gde svako može da pokaže ideje i razvija se u smeru svoje vizije. Verujemo u vrednost raznolikosti, kao i učenje kroz deljenje iskustava. Ukoliko govorite i jezike kao što su:… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"Trenutno sam na poziciji kontakt centar menažera, a počela od korisničke podrške pre malo više od 10 godina. Mplus mi je kroz godine dao prostora za razvoj karijere, to je ono što motiviše mene i…\" Pročitajte celo iskustvo Beneficije Obuke, konferencije Edukacija, profesionalni razvoj Zabavni sadržaj Kompanijski popusti Porodica i roditeljstvo Nagrade, bonusi, pokloni Timska druženja Zdravlje Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandida"
+  },
+  {
+   "source": "infostud",
+   "id": "772565",
+   "title": "IT Business Solutions Specialist",
+   "company": "MediGroup",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Prodaja / konsultanti"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-business-solutions-specialist/medigroup/772565",
+   "summary": "IT Business Solutions Specialist povezuje poslovne korisnike i IT timove u privatnom zdravstvenom sistemu koji pripada međunarodnoj grupaciji. Analizira procese i učestvuje u implementaciji tehnoloških rešenja, sa fokusom na finansije i ERP sisteme.",
+   "matched": [
+    "podaci",
+    "it podrska",
+    "tehnicka podrska"
+   ],
+   "first_seen": "2026-12-24T19:36:17+00:00",
+   "details": "O poslodavcu Postanite deo našeg tima: IT Business Solutions Specialist U MediGroup-u verujemo da savremena zdravstvena zaštita podrazumeva i kvalitetna tehnološka rešenja koja omogućavaju efikasnije poslovanje i bolje iskustvo naših pacijenata. Zato nastavljamo da razvijamo naše IT sisteme i tražimo IT Business Solutions Specialist-a koji će povezivati poslovne potrebe sa tehnološkim rešenjima, unapređivati procese i doprinositi digitalnoj transformaciji našeg sistema. Ako uživate u analizi poslovnih procesa, pronalaženju praktičnih rešenja i povezivanju tehnologije sa potrebama poslovanja, ovo⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ može biti prava prilika za vas! Ko smo mi? MediGroup je najveći privatni zdravstveni sistem u Srbiji, sa više od 2.500 profesionalaca, prisustvom u 40 gradova i stručnim timovima u više od 40 medicinskih oblasti. Našu mrežu čine bolnice, domovi zdravlja, poliklinike, dijagnostički centri i više od 70 laboratorijskih lokacija. Pružamo sveobuhvatnu zdravstvenu zaštitu – od prevencije i dijagnostike do lečenja i oporavka. Od decembra 2025. godine deo smo grupacije Mehiläinen, jedne od vodećih privatnih zdravstvenih grupacija u Evropi, sa sedištem u Finskoj. To nam otvara prostor za razmenu znanja, inovacije i primenu savremenih digitalnih rešenja u zdravstvu. MEDIGROUP SU PACIJENTI. MEDIGROUP SU ZAPOSLENI. MEDIGROUP SU LJUDI. \"Najbolje korisničko iskustvo.\" Vaša uloga i prilika Kao IT Business Solutions Specialist, bićete važna veza između poslovnih korisnika i IT timova. Vaš zadatak biće da razumete potrebe različitih sektora, analizirate postojeće procese i učestvujete u⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ razvoju i implementaciji tehnoloških rešenja koja doprinose efikasnijem poslovanju, sa posebnim fokusom na finansijske procese i ERP sisteme. U svakodnevnom radu očekuju vas: Saradnja sa poslovnim korisnicima i menadžmentom u prepoznavanju, analizi i definisanju poslovnih potreba. Prevođenje poslovnih zahteva u jasne funkcionalne i tehničke specifikacije za IT timove. Analiza postojećih poslovnih procesa i predlaganje rešenja za njihovo unapređenje i automatizaciju. Učešće u razvoju, testiranju, implementaciji i unapređenju ERP i drugih poslovnih sistema. Praćenje ključnih pokazatelja performansi (KPI) i priprema analiza koje podržavaju poslovno odlučivanje. Saradnja sa eksternim IT partnerima i kolegama iz finansija, operacija i drugih sektora. Učešće u planiranju i realizaciji projekata digitalizacije i optimizacije poslovanja. Pružanje podrške i obuka poslovnih korisnika za efikasno korišćenje implementiranih rešenja. Reference: 5FyXrIw_stKPqw Šta očekujemo od vas? Tražimo osobu koja razume kako funkcionišu poslovni procesi i⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ zna na koji način tehnologija može da ih unapredi. Važno nam je da imate izražene analitičke sposobnosti, da lako povezujete poslovne potrebe sa tehničkim mogućnostima i da uživate u saradnji sa različitim timovima. Potrebno je da imate: Visoku stručnu spremu iz oblasti ekonomije, informacionih tehnologija ili srodnih oblasti. Minimum tri godine iskustva na poslovima IT poslovne analize ili sličnim pozicijama, poželjno na projektima vezanim za finansijske procese ili ERP implementacije. Dobro poznavanje finansijskih procesa, uključujući računovodstvo, kontroling i izveštavanje. Iskustvo u radu sa ERP sistemima (Microsoft Dynamics, SAP, Oracle ili slični sistemi). Iskustvo u korišćenju BI alata (Power BI, Tableau, Qlik Sense) i osnovno po"
+  },
+  {
+   "source": "infostud",
+   "id": "772510",
+   "title": "IT Developer",
+   "company": "Beverly Group",
+   "location": "Kragujevac",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Windows",
+    "Podrška",
+    "Hardware"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027",
+   "salary": "neto 1.000 USD (mesečno) ",
+   "url": "https://poslovi.infostud.com/posao/it-developer/beverly-group/772510",
+   "summary": "IT developer razvija interni softver i pruža tehničku podršku zaposlenima, uz održavanje opreme i sistema. Pozicija je u Kragujevcu, u industriji američkog kamionskog transporta, sa fiksnom drugom smenom od 14 do 23 časa.",
+   "matched": [
+    "podaci",
+    "it podrska",
+    "help desk",
+    "tehnicka podrska",
+    "it support",
+    "mrezni",
+    "windows",
+    "racunari"
+   ],
+   "first_seen": "2026-12-24T19:36:17+00:00",
+   "details": "O poslodavcu Lokacija: Kragujevac Departman: IT Developer Industrija: U.S. Trucking Radno vreme: od 14h do 23h, fiksna druga smena O poziciji Tražimo odgovornu i pouzdanu osobu za poziciju IT developer , koja će raditi na razvijanju kompanijskog softvera, koja će pružati⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ svakodnevnu tehničku podršku zaposlenima i brinuti o nesmetanom funkcionisanju IT opreme, sistema i korisničkih naloga. Otvorene su pozicije za front-end i back-end developere sa iskustvom. Glavne odgovornosti Razvoj, unapređenje i održavanje internog kompanijskog softvera i aplikacija. Implementacija novih funkcionalnosti u skladu sa definisanim poslovnim zahtevima. Razvoj i održavanje korisničkog interfejsa⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ (Front-end) / razvoj i održavanje serverske logike, baza podataka i API integracija (Back-end). Analiza tehničkih zahteva i predlaganje optimalnih rešenja za unapređenje postojećih sistema. Otklanjanje tehničkih grešaka, testiranje i optimizacija performansi aplikacija. Saradnja sa članovima IT tima na planiranju, raspodeli i realizaciji razvojnih zadataka. Dokumentovanje razvijenih funkcionalnosti, tehničkih izmena i procesa rada. Upravljanje korisničkim nalozima,⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ pristupima i dozvolama u okviru kompanijskih sistema. Pružanje svakodnevne tehničke podrške zaposlenima i rešavanje IT problema. Instalacija, konfiguracija i održavanje računarske opreme, softvera i mrežnih sistema. Praćenje ispravnosti IT infrastrukture i pravovremeno reagovanje na tehničke poteškoće. Primena bezbednosnih procedura i kontrola pristupa podacima i sistemima. Reference: 5FyXrIw_stKPqw Šta očekujemo od kandidata? Prethodno iskustvo, idealno u razvijanju sličnih⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ softvera unutar trucking industrije; Poznavanje osnova dijagnostike računarskog hardvera i softvera; Osnovno poznavanje dijagnostikovanja i rešavanja problema sa mrežom; Odlične komunikacione veštine; Strpljenje i profesionalan odnos prema korisnicima; Sposobnost brzog prepoznavanja i rešavanja problema; Dobra organizacija i sposobnost određivanja prioriteta; Odgovornost i samostalnost u radu. Šta nudimo? Stabilno radno okruženje; Konkurentnu zaradu; Uvođenje u posao i podršku tokom procesa adaptacije; Mogućnost profesionalnog razvoja; Mogućnost usavršavanja u⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ oblasti IT-a; Profesionalan i podržavajući tim. Kako se prijaviti? Ukoliko smatraš da je ova pozicija pravi izbor za tebe, postavi svoj CV. Pridruži nam se i postani deo našeg tima! Beverly Group Srbija, Kragujevac, Nikole Pasica 7/2/6 PIB: 113138695 Matični broj: 66606414 Više o poslodavcu Više o poslodavcu na HelloWorld Konkurišite Pozovite poslodavca Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Kragujevac IT IT Help Desk / Support IT Developer Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva p"
+  },
+  {
+   "source": "infostud",
+   "id": "772537",
+   "title": "IT Support Specialist",
+   "company": "PWO SEE d.o.o.",
+   "location": "Čačak | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "SAP",
+    "Windows",
+    "VPN",
+    "Podrška",
+    "Cloud",
+    "Active Directory"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-support-specialist/pwo-see-doo/772537",
+   "summary": "The IT Support Specialist provides remote first- and selected second-level support within a global service desk. The role combines troubleshooting and user administration with endpoint management, Microsoft Intune policy implementation and smaller IT projects.",
+   "matched": [
+    "cloud",
+    "administrator",
+    "help desk",
+    "it support",
+    "windows"
+   ],
+   "first_seen": "2026-12-24T19:36:17+00:00",
+   "details": "O poslodavcu Reporting Line: Team Lead Incident Management & Service Desk Who are we? PWO Group is a global company in the mobility industry, shaping environmentally friendly mobility of the future. We are technology leaders in climate-friendly lightweight construction and combine innovation, economic efficiency and sustainability. Our corporate strategy is summarized by PEOPLE. PLANET. PROGRESS. Your Role As IT Support Specialist, you are a key point of contact for employees regarding IT incidents, service requests, and workplace-related support topics. You independently resolve first- and selected second-level issues within defined workplace and endpoint⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ technologies while maintaining clear ownership of user communication and ticket coordination. Working within the global Service Desk organization, you provide remote support, perform structured troubleshooting, manage user administration activities, contribute to endpoint management, and coordinate solutions with specialized IT teams and external service providers. In addition to daily support, you lead smaller IT projects and implement technical improvements based on defined requirements, including the implementation and testing of Microsoft Intune policies. Your Responsibilities Encompass User Support & Technical Assistance Serve as the primary contact for IT incidents and service requests Provide professional remote support to users across the PWO Group Troubleshoot IT issues and resolve first- and selected second-level support requests within defined technologies Manage user communication and provide timely status updates Perform end-to-end coordination of complex issues with infrastructure, security, application teams, and external providers Maintain ownership of tickets until resolution or closure Reference: 5FyXrIw_stKPqw Remote Workplace & Client Support Provide first- and second-level support for Windows, Microsoft 365, Teams, Outlook, VPN, printers, and collaboration tools within the defined support scope Support software installation, configuration, and remote troubleshooting activities Support mobile device enrollment, configuration, compliance, and⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ troubleshooting Verify issue resolution and confirm service restoration with users Coordinate with local IT teams or service partners when physical intervention is required User Administration & Identity Management Perform standard user administration in Active Directory, Microsoft Entra ID, and Microsoft 365 Manage user accounts, password resets, group memberships, and approved access requests Support remote onboarding and offboarding processes Assign licenses according to approved processes and authorization requirements Execute user lifecycle activities in line with security and compliance requirements Maintain accurate records of completed administrative activities Incident & Service Request Management Process incidents and service requests in accordance with defined service processes Perform structured technical analysis, collect relevant diagnostic information, and apply appropriate corrective actions Apply documented procedures, knowledge articles, and standard solutions Collaborate with specialized support teams and external providers until resolution Monitor ticket progress and support adherence to service targets Ensure complete, understandable, and accurate ticket documentation Software Deployment & Endpoint Support Manage software deploy"
+  },
+  {
+   "source": "infostud",
+   "id": "772593",
+   "title": "Product Data Specialist - German Language",
+   "company": "CIIB Digital Service",
+   "location": "Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "ERP",
+    "AI/ML"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/product-data-specialist-german-language/ciib-digital-service/772593",
+   "summary": "Die Rolle im E-Commerce-Dienstleistungsteam verbindet die Pflege von Produktdaten mit der Analyse grosser Datenmengen. Durch den Einsatz von KI und Automatisierung trägt die Person zur Datenqualität und effizienteren Prozessen für Kunden verschiedener Branchen bei.",
+   "matched": [
+    "data analyst"
+   ],
+   "first_seen": "2026-12-24T19:36:17+00:00",
+   "details": "O poslodavcu Arbeitest du gerne mit Daten, entdeckst neue Technologien und überlegst dir, wie Dinge besser, schneller oder effizienter umgesetzt werden können? Dann könntest du gut zu uns passen. Bei CIIB sind wir ein⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ eingespieltes E-Commerce-Dienstleistungsteam und betreuen Kunden aus verschiedenen Branchen, hauptsächlich aus der Schweiz. KI und Automatisierung sind fester Bestandteil unseres Arbeitsalltags. Wir experimentieren, lernen voneinander und stellen hohe Ansprüche an unsere Arbeit. Deine Aufgaben Produktdaten in verschiedenen PIM-, ERP- und E-Commerce-Systemen recherchieren, strukturieren, pflegen und optimieren; Grosse Datenmengen verarbeiten, analysieren und auf Vollständigkeit, Konsistenz und Qualität prüfen; KI und Automatisierung aktiv einsetzen,⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ Ergebnisse validieren und bestehende Prozesse verbessern; Eigenständig Prioritäten setzen und Verantwortung für Qualität und Produktivität übernehmen; Kundenbedürfnisse verstehen und effiziente Lösungen mit echtem Mehrwert entwickeln; Neue Technologien testen, an Pilotprojekten mitwirken, Prozesse dokumentieren und Wissen im Team teilen. Reference: 5FyXrIw_stKPqw Was du mitbringst Sehr gute Deutschkenntnisse (C1), Englischkenntnisse von Vorteil; Gute Excel-Kenntnisse (Formeln, Filter, Datenabgleiche und strukturierte Datenverarbeitung) von Vorteil; Erste Erfahrungen mit PIM-, ERP- oder E-Commerce-Systemen von Vorteil; Echtes Interesse an⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ KI, Automatisierung und datenbasierten Arbeitsprozessen; Analytisches Denkvermögen sowie eine strukturierte und zuverlässige Arbeitsweise; Neugier, Eigeninitiative und Mut, neue Lösungswege auszuprobieren; Flexibilität, Teamgeist und die Fähigkeit, über die eigenen Aufgaben hinauszudenken. Was wir dir bieten? Mitspracherecht - Deine Aufgabe ist nicht nur ein Job – es ist die Chance, das Unternehmen zu prägen. Deine Vision wird Wirklichkeit. Lerne von den Besten - Du hast die Möglichkeit, mit und für unsere Kunden zu arbeiten, Einblicke in ihre erfolgreichen Online-Shops⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ zu gewinnen und dein E-Commerce-Wissen zu erweitern. Flexibler Arbeitstag - Beginne deinen Arbeitstag dort, wo du dich am wohlsten fühlst. Homeoffice bedeutet bei uns nicht nur Flexibilität, sondern auch eine gute Work-Life-Balance. Teamgeist - Geniesse eine Arbeitsatmosphäre, die keine Grenzen kennt – von gemeinsamen Aktivitäten im Büro bis hin zu solchen ausserhalb. Mehr Zeit für dich - Du hast dir eine Pause und Erholung verdient. Deshalb bieten wir dir bei einer Festanstellung 25 Tage⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ bezahlten Urlaub pro Jahr. Gesundheit im Fokus - Deine Gesundheit steht bei uns an erster Stelle. Wir bieten dir eine private Krankenversicherung, die dir Sicherheit und Ruhe gibt. CIIB Digital Service d.o.o. CIIB Digital Service je nearshoring tim unutar CIIB Grupe sa sedištem u Beogradu. Za međunarodne klijente realizujemo operativni deo digitalnih usluga iz Srbije, u bliskoj saradnji sa CIIB GmbH u Švajcarskoj, po principu remote-first rada. Pomažemo kompanijama da unaprede i skaliraju svoje digitalne procese – od početne ideje do svakodnevne operativne realizacije. Fokusirani smo na merljive rezultate, jasno definisane procese i praktična rešenja koja timovima iz različitih zemalja i jezičkih… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.info"
+  },
+  {
+   "source": "helloworld",
+   "id": "772533",
+   "title": "Game Product Owner",
+   "company": "Partyhat",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "canvas"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Game-Product-Owner/Partyhat/772533",
+   "summary": "Partyhat Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. Canvas Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Game Product Owner Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Game Product Owner Partyhat Inostranstvo | Rad od kuće 08.01.2027. Canvas senior The Mission We aren’t looking for a traditional software project manager or a passive corporate coordinator who just tracks tasks on a timeline. We need a \"Slot Architect\" to command the production roadmap of our gaming pipeline. Your job is to take raw, high-vibe concepts and forge them into world-class, hyper-retentive iGaming titles that capture player attention with surgical precision. This is a remote, high-availability role for a metric-driven gaming purist who understands that building a legendary slot is an exact mix of math, visual psychology, and relentless kinetic flow. We value execution, deep industry obsession, and a killer product instinct over standard corporate pedigrees. You are a self-proclaimed slots nerd who deconstructs game loops in your spare time and understands exactly what makes a player hit \"spin\" again. If you have the data-driven rigor to master slot mechanics, the leadership depth to align decentralized creative teams, and the drive to ship high-performing gaming math models, we will give you the sovereignty to pilot our gaming empire. Key Responsibilities End-to-End Game Production: Take absolute ownership of the game development lifecycle—guiding slot titles from raw wireframes and math prototypes to final compliance, deployment, and live-ops tracking. Math & Mechanic Architecture: Collaborate deeply with mathematicians to design, stress-test, and refine volatility profiles, RTP (Return to Player) configurations, and hitting frequencies that drive extreme player retention. Cross-Functional Team Leadership: Direct, inspire, and align a decentralized squad of shared specialists—including slot developers, digital illustrators, kinetic animators, and backend engineers—to maintain a flawless delivery pipeline. Ecosystem Sourcing & Roadmap Management: Maintain an aggressive, highly optimized product delivery schedule, identifying emerging iGaming trends and structural player shifts before they hit the mainstream market. Stakeholder & Compliance Communication: Manage clear technical communication loops with data teams, domain architects, and executive partners, ensuring every title is perfectly positioned for regulatory compliance and maximum distribution leverage. Feature Optimization: Analyze live player behavior, spin telemetry, and revenue metrics with cold, analytical rigor—running real-time product tweaks and mechanic modifications to maximize lifetime value (LTV). The Requirements The \"Gaming Veteran\": Proven hands-on game production or product ownership experience strictly within the iGaming or digital gaming ecosystem. You know the structural DNA of a winning slot machine. Math Literacy: A rock-solid understanding of the mathematical fundamentals of slots (including hit rates, bonus triggers, cascading mechanics, and payout distribution logic). You speak numbers as fluently as UI design. Elite Project & People Management: A demonstrated track record of leading complex technical teams and organizing fast-moving delivery pipelines without a single feature or timeline metric slipping through the cracks. Hyper-Availability: This isn't a 9-to-5 corporate track. The global iGaming market operates 24/7/365, and major feature rollouts happen fast. You must be available 7 days a week to handle real-time product anomalies, launch",
+   "first_seen": "2026-12-24T19:36:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772534",
+   "title": "Senior Backend Engineer",
+   "company": "Partyhat",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "node",
+    "redis",
+    "rest",
+    "golang",
+    "mongodb",
+    "microservices",
+    "kafka"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-Backend-Engineer/Partyhat/772534",
+   "summary": "Partyhat Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. Node Node.js Redis REST Golang MongoDB Microservices Kafka Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior Backend Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Backend Engineer Partyhat Inostranstvo | Rad od kuće 08.01.2027. Node Node.js Redis REST Golang MongoDB Microservices Kafka senior The Mission We aren’t looking for a traditional server administrator or a standard database developer who just writes basic CRUD APIs. We need an elite Backend Systems Architect who can build world-class, hyper-scalable, and fault-tolerant infrastructure with surgical precision. Your job is to engineer our core distributed systems, optimize real-time data pipelines, and ensure absolute service reliability under immense global load. This is a remote, high-availability role for a technical powerhouse who views backend systems as a high-performance engine and is comfortable operating at the absolute frontier of the Web3 economy. We value structural integrity, clean concurrent code, and engineering momentum over corporate credentials. Whether you have designed high-throughput financial rails or led the architecture for high-velocity distributed platforms, we care about your ability to ship. If you have the analytical rigor to handle massive data concurrency, eliminate latency spikes, and protect data integrity, we will give you the runway to build our engine room. Key Responsibilities Backend Systems Development: Design, scale, and maintain high-performance server-side logic that remains rock-solid under heavy concurrent user velocity. API Architecture: Build and optimize flexible, self-documenting API schemas that connect our complex internal data layers seamlessly to our consumer interfaces. Distributed Systems: Architect resilient, decentralized system nodes that communicate asynchronously with zero single points of failure. Database Design: Structure highly performant database schemas, indexes, and caching strategies to ensure sub-millisecond retrieval speeds for critical data. Infrastructure Scalability: Constantly stress-test, optimize, and scale our core service clusters to handle explosive traffic spikes and massive computational throughput. Service Reliability: Implement rigorous monitoring, automated failover protocols, and strict error-handling mechanics to ensure absolute 24/7/365 system uptime. The Technical Stack You must possess elite-level, hands-on mastery of the following stack: Node.js: Ability to stand up independent microservices, experience with REST APIs, understanding of advanced event loop and memory optimizations. GraphQL: Complex schema design, familiarity with resolver optimizations such as N+1 problem and dataloaders, efficient context management with high concurrency requests. Golang: Concurrent programming patterns (goroutines/channels), and high throughput microservice experience. MongoDB: Advanced indexing strategies, aggregation pipeline optimizations, non-relational database design. Kafka: Real-time event streaming, message broker architecture, and distributed partition management. Redis: In-memory caching architecture, handling of real-time pub/sub mechanics, knowledge of efficient commands and operations. The Requirements The \"Systems Architect\": Proven experience shipping production-grade, highly resilient backend ecosystems. You have a deep understanding of data structures, concurrency, and network protocols. Analytical Rigor: You don't guess when it comes to systems performance. You use profiling tools, load-testing frameworks, and internal monitoring metric",
+   "first_seen": "2026-12-24T19:36:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772532",
+   "title": "Senior Backend Engineer (Go)",
+   "company": "Block Labs",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "cloud",
+    "restful",
+    "microservices",
+    "kafka"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-Backend-Engineer-Go/Block-Labs/772532",
+   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. Cloud RESTful Microservices Kafka Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior Backend Engineer (Go) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Backend Engineer (Go) Block Labs Inostranstvo | Rad od kuće 08.01.2027. Cloud RESTful Microservices Kafka senior About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web3, Artificial Intelligence, and iGaming . We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency iGaming platforms, our standard is excellence. We move fast, but we build for the long term. If you are looking to work alongside a team that values deep technical expertise, thoughtful system design, and product ownership, Block Labs is where you belong. About The Role We are building the backend that powers how players experience our platform: a set of multi-tenant services that turn high-volume player activity into engaging, personalised, and trustworthy experiences. It is a broad and evolving remit, with real room to shape new products and capabilities as the platform grows. You’ll be joining a senior, highly technical team building greenfield backend services that react to player activity in real time and at scale. We value autonomy, craftsmanship, and long-term thinking, and we’re building event-driven systems designed for resilience, low latency, and trust. Key Responsibilities Design and build distributed backend services that power player engagement across a multi-tenant platform. Develop core platform features and services across a broad and evolving set of player-facing domains, from engagement and personalisation to platform integrity. Consume and process high-volume player activity streams, integrating with internal platforms (payments, game providers, player data) and relevant third-party tools. Collaborate with product, frontend, data, and infrastructure teams to deliver reliable, end-to-end systems. Contribute to architectural design and drive technical decisions across services. Ensure scalability, fault-tolerance, and data integrity, including the correctness guarantees required when balances and player-facing decisions are involved. Maintain clean, testable, and well-documented Go code following industry best practices. About You 6+ years of experience in backend development, ideally on high-throughput, real-time, or consumer-facing systems. Strong proficiency in Go as a primary backend language; experience with gRPC and RESTful APIs is highly valued. Solid understanding of distributed systems, multi-tenant architectures, and microservices. Experience building consumer-facing or platform services where engagement, personalisation, or platform integrity matter is a strong advantage. Comfortable working in cloud-native environments. Deep commitment to software reliability, observability, and security best practices. Excellent communication skills and a collaborative mindset. Nice to Have Experience with rules engines, real-time scoring, or decisioning systems. Background in fintech, real-time gaming and entertainment platforms, or other high-traffic consumer products. Familiarity with event-driven systems, Kafka, or message queues. Prior experience designing APIs for multi",
+   "first_seen": "2026-12-24T19:36:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772531",
+   "title": "Staff Software Engineer — Identity & Access Management",
+   "company": "Xsolla",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sql",
+    "git",
+    "postgresql",
+    "golang",
+    "soc",
+    "kafka",
+    "kubernetes",
+    "active directory",
+    "oauth",
+    "saml"
+   ],
+   "posted": "2026-12-24",
+   "expires": "08.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Staff-Software-Engineer-Identity-Access-Management/Xsolla/772531",
+   "summary": "Xsolla Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. SQL Git PostgreSQL Golang SoC Kafka Kubernetes Active Directory Oauth SAML Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Staff Software Engineer — Identity & Access Management Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Staff Software Engineer — Identity & Access Management Xsolla Inostranstvo | Rad od kuće 08.01.2027. SQL Git PostgreSQL Golang SoC Kafka Kubernetes Active Directory Oauth SAML senior About you We're looking for a Staff Engineer to join our Identity & Access Management (IAM) platform team. This is an individual contributor role with outsized technical scope: you'll be the technical anchor for how Xsolla builds secure, high-scale auth infrastructure — setting direction, making hard architectural calls, and raising the bar across the org. You will own the strategy behind authentication, authorization, and session management at scale, and evolve our OAuth 2.0 / OIDC flows and token lifecycle to meet both product and compliance needs. You operate with significant autonomy, but your decisions ripple across teams — so you'll spend real time building buy-in with engineering and security stakeholders, not just designing in isolation. You are technically deep, calm under pressure, and comfortable being the escalation point when production IAM issues get hard. You write the RFCs and design docs that people actually read, and you create leverage for the broader engineering org through documentation, tooling, and mentorship — without needing a management title to do it. How we work Xsolla operates across multiple time zones, and the IAM platform underpins authentication and authorization for every product we ship. Strong written communication is essential — your architectural decisions and designs need to stand on their own and be actionable without you in the room. We value directness, technical depth, and follow-through. If a design or production issue has real security or reliability implications, we expect you to say so clearly, defend your position with evidence, and stay engaged until it's resolved. About US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com . Responsibilities Own IAM Architecture & Strategy — Own the technical strategy and architecture of our IAM platform, covering authentication, authorization, and session management at scale. Design Auth Protocols — Design and evolve our OAuth 2.0 / OIDC flows, token lifecycle, and security primitives to meet both product and compliance requirements. Drive Cross-Team Technical Decisions — Drive decisions on protocol design, data modeling, and platform reliability, and build buy-in across engineering and security teams. De-Risk Proactively — Identify systemic risks and performance bottlenecks; lead initiatives to resolve them before they become incidents. Set Engineering Standards — Define engineering standards, review critical code",
+   "first_seen": "2026-12-24T19:36:17+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1139429",
@@ -488,7 +727,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Security-Engineer-Incident-Response/asymmetric.re/772475",
-   "summary": "asymmetric.re Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Senior Istaknuti poslodavci @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "asymmetric.re Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Senior Novo",
    "matched": [
     "helloworld"
    ],
@@ -663,25 +902,6 @@
    "summary": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to d",
    "matched": [
     "remoteok"
-   ],
-   "first_seen": "2026-12-23T07:27:59+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Manager, Data Engineering",
-   "company": "TTEC Digital",
-   "location": "USA Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-22",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Austin, TX At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. We are seeking a hands-on, client-facing Senior Manager of Data Engineering to lead architecture and delivery of enterprise data platforms and",
-   "matched": [
-    "weworkremotely"
    ],
    "first_seen": "2026-12-23T07:27:59+00:00"
   },
