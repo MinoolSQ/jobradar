@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T07:47:36+00:00",
+ "generated_at": "2026-12-25T19:23:17+00:00",
  "window_days": 3,
  "cutoff": "2026-12-22",
- "count": 49,
- "new_count": 10,
+ "count": 60,
+ "new_count": 12,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 20,
+   "vraceno": 30,
    "strane": 1,
    "stop": "kraj"
   },
@@ -37,8 +37,8 @@
    "stop": "kraj"
   },
   "spark": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "airflow": {
@@ -52,7 +52,7 @@
    "stop": "kraj"
   },
   "sql": {
-   "vraceno": 2,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
@@ -62,7 +62,7 @@
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 1,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
@@ -82,12 +82,12 @@
    "stop": "kraj"
   },
   "devops": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 7,
+   "vraceno": 8,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,23 +102,23 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 21,
+   "vraceno": 28,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 20,
+   "vraceno": 25,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 43,
+   "vraceno": 57,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 88,
-   "strane": 3,
+   "vraceno": 112,
+   "strane": 4,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,12 +127,12 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 20,
+   "vraceno": 27,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 43,
+   "vraceno": 48,
    "strane": 2,
    "stop": "kraj"
   },
@@ -142,22 +142,325 @@
    "stop": "kraj"
   },
   "mrezni": {
-   "vraceno": 2,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
   "windows": {
-   "vraceno": 4,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 42,
+   "vraceno": 55,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "772668",
+   "title": "DevOps inženjer",
+   "company": "OTP banka Srbija",
+   "location": "Novi Sad, Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "DevOps",
+    "Sistemska administracija"
+   ],
+   "posted": "2026-12-25",
+   "expires": "09.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/devops-inzenjer/otp-banka-srbija/772668",
+   "summary": "",
+   "matched": [
+    "devops",
+    "administrator"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00",
+   "details": "O poslodavcu Reference: 4arsgpKnWihaVA OTP banka Mi nismo samo bankari. Mi živimo inovacije, znamo gde želimo da stignemo i zato širimo pozitivnu energiju promena. Svakodnevno odlazimo na posao s ciljem da svojoj porodici, komšijama i ljudima oko nas život učinimo lepšim i lakšim. Našu strategiju čine oni elementi koje klijenti najviše cene: stabilnost, profitabilnost, rast i inovacije. Nastojimo da delamo bolje i drugačije kako bismo doprinosili poslovnom uspehu naših klijenata i nas samih. Svojim transparentnim i timskim radom negujemo… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao IT DevOps System Administrator / Engineer DevOps inženjer Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Employer branding studio Poslovi Infostud vodeća platforma za zapošljavanje u Srbiji, deo centra za zapošljavanje i razvoj karijere - Infostud. © Infostud rešenja d.o.o. Subotica , 2000 - 2026 . Sadržaj sajta Poslovi.infostud.com je vlasništvo Infostuda . Zabranjeno je njegovo preuzimanje bez dozvole Infostuda , zarad komercijalne upotrebe ili u druge svrhe, osim za lične potrebe posetilaca sajta. Uslovi korišćenja. Početna Poslodavci Poslovi Sačuvano Moj nalog"
+  },
+  {
+   "source": "infostud",
+   "id": "772734",
+   "title": "Linux & Cloud SysOps Engineer",
+   "company": "GET - Global Engineering Technologies",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "Sistemska administracija"
+   ],
+   "posted": "2026-12-25",
+   "expires": "09.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/linux-cloud-sysops-engineer/get-global-engineering-technol/772734",
+   "summary": "The Linux and Cloud SysOps Engineer builds resilient infrastructure and automates operations to support AI agent deployment and monitoring. The role uses Linux, cloud platforms and infrastructure as code, with rotational shifts and standby night availability.",
+   "matched": [
+    "spark",
+    "administrator",
+    "it support"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00",
+   "details": "O poslodavcu Global Engineering Technologies – GET is a Serbia-based software and IT services company working with international clients across industries such as logistics, banking, automotive, pharmaceuticals, and enterprise technology. At GET, you’ll be part of a team that builds reliable software, integration, BI, and consulting solutions for complex business environments – with a focus on technical quality, collaboration,⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ and practical problem-solving. Care to start the conversation? Career Opportunity Linux & Cloud SysOps Engineer Profile We are seeking a SysOps Engineer with a strong background in Linux and automation to bridge the gap between traditional infrastructure and the evolving world of Artificial Intelligence. In this role, you will be responsible for building resilient, high-performance environments using Infrastructure as Code (IaC) and collaborating closely with AI Engineers to optimize the deployment and monitoring of AI agents. What you will do: Infrastructure as Code (IaC): Design, build, and maintain resilient, scalable, and reproducible infrastructure deployments using Terraform or CloudFormation; Linux Administration (RHEL Focus): Manage, harden, and maintain enterprise Linux infrastructure with a⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ primary focus on Red Hat Enterprise Linux (RHEL), handling patching, storage (LVM), SELinux policies, and performance tuning, alongside Ubuntu and Windows environments; Cloud Environments: Architect, manage, and optimize scalable multi-account AWS (or Azure/GCP) infrastructure, ensuring high availability, cost efficiency, and strict IAM/network security compliance; Operations Automation & Tooling: Eliminate manual tasks by writing Bash and advanced Python scripts to build custom tools and self-healing system features; CI/CD & Containerization: Automate software delivery and vendor application setups using GitHub Actions or Jenkins; Monitoring, AIOps & High Availability: Oversee system continuity, failover, and proactive incident response using Prometheus, Grafana stack for logging and AIOps anomaly detection; Support & Documentation: Participate in project setup meetings, maintain detailed system documentation, and manage user/license access; Flexibility to Work in⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ Shifts: Readiness to work rotational shifts with stand-by night availability. Reference: 4arsgpKnWihaVA What you will bring: At least 4 years of working experience in a SysOps position with a strong focus on Linux; Good organizational skills and ability to manage projects according to schedule; Willingness to learn new things, investigate unknown problems, and improve existing implementations; Good command of written and spoken English. Bonus Points: Advanced AI & ML Frameworks: Experience working with AI agents and Model Context Protocol (MCP) integration; Certifications & Systems: AWS certification, Windows Server administration, PowerShell scripting, and API gateway knowledge; Cloud FinOps: Hands-on exposure to cloud cost optimization and FinOps practices for high-compute AI workloads. Beyond the Paycheck Building Career Capital: A long-term career path with us; Work Where⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ You Spark: Hybrid work model; Wellness & Joy: Private health insurance, pension insurance, FitPass, and tickets; Brain Fuel 2.0: Access to Udemy, Pluralsight, GET Library, and foreign language classes; Analog Break: Team buildin"
+  },
+  {
+   "source": "infostud",
+   "id": "772618",
+   "title": "Mrežni i terenski tehničar/ka, 4 dana nedeljno",
+   "company": "Metoda d.o.o.",
+   "location": "Beograd | Terenski rad",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Podrška"
+   ],
+   "posted": "2026-12-25",
+   "expires": "24.01.2027",
+   "salary": "neto 100.000 RSD (mesečno) ",
+   "url": "https://poslovi.infostud.com/posao/mrezni-i-terenski-tehnicar-ka-4-dana-nedeljno/metoda-doo/772618",
+   "summary": "Posao obuhvata mrežno kabliranje, instalaciju interneta kod klijenata i manje elektroinstalaterske radove. Radi se u Beogradu i na terenu, od ponedeljka do četvrtka, uz službena putovanja u zemlji i inostranstvu.",
+   "matched": [
+    "it tehnicar",
+    "mrezni",
+    "racunari"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00",
+   "details": "O poslodavcu Konkurs za radnu poziciju Mrežni i terenski tehničar/ka Luke Ćelovića Trebinjca 13, Beograd, uz rad na terenu Neto 100.000 RSD 08:00–17:00 h Dnevnica do 90 € u inostranstvu Pon Uto Sre Čet 4 radna dana Pet Sub Ned 3 slobodna dana Opis posla Postavljanje i povezivanje mrežnih kablova Instalacija interneta kod klijenata Manji⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ radovi na električnim instalacijama Skeniranje pošte Krečenje naših prostorija Službena putovanja po Srbiji radi obilaska novih lokacija Službena putovanja u inostranstvo radi registracije naših firmi Reference: 4arsgpKnWihaVA 4 radna dana. 3 slobodna dana. Svake nedelje. Petak, subota i nedelja su vaši. Ako volite praktičan i fizički posao, teren i putovanja, a ne sedenje za računarom, ovo je posao za vas. Metoda d.o.o. je firma iz Beograda za internet⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ domene, web hosting, elektronsku poštu i servere. Uz svaki domen kupci dobijaju besplatan hosting, a cilj nam je najbolji i najjeftiniji hosting u Srbiji. www.metoda.rs Šta očekujemo Dobro znanje engleskog jezika, uključujući tehnički engleski, neophodno je zbog stalne komunikacije sa strancima i na putovanjima Vozačka dozvola B kategorije i spremnost za vožnju Spremnost za putovanja⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ u zemlji i inostranstvu Spremnost da se po potrebi ostane i 15–20 dana u inostranstvu Važeći pasoš ili mogućnost da se izvadi Spretnost u fizičkim i majstorskim poslovima Odgovornost, tačnost i uredan odnos prema klijentima Poželjno je znanje još jednog stranog jezika, pored engleskog. Iskustvo u kabliranju, električnim instalacijama ili krečenju je prednost, ali nije uslov. Šta nudimo Četiri radna⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ dana i tri slobodna dana svake nedelje Neto plata 100.000 RSD mesečno Službena putovanja plaćena posebno, povrh plate: dnevnica 3.471 RSD u Srbiji i do 90 evra u inostranstvu, uz pokrivene troškove prevoza i smeštaja Obuka na poslu Ugovor o radu na 6 meseci, uz mogućnost produženja, puno radno vreme Raznovrstan posao na terenu, bez sedenja za računarom Prijava je jednostavna: kliknite na „Konkurišite“ i pošaljite kratku⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ biografiju. Dovoljno je da navedete koje praktične poslove umete da radite, koje jezike govorite i od kada možete da počnete. Mesto rada: Luke Ćelovića Trebinjca 13, Beograd Više o nama: www.metoda.rs Metoda d.o.o. Metoda d.o.o. je firma iz Beograda za internet domene, web hosting, elektronsku poštu i servere. Ovlašćeni smo registar RNIDS-a za .rs i .срб domene i radimo na svojim serverima u Beogradu. Uz svaki domen kupci dobijaju besplatan hosting, poštu na svom domenu i SSL sertifikat. Cilj nam je najbolji i najjeftiniji hosting u Srbiji. Radimo četiri dana nedeljno, od ponedeljka do četvrtka. Petak, subota i nedelja su slobodni. Više o nama: www.metoda.rs Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Technician Mrežni i terenski tehničar/ka, 4 dana nedeljno Blog O nama Česta "
+  },
+  {
+   "source": "infostud",
+   "id": "772656",
+   "title": "Operativni koordinator za 3D skeniranje",
+   "company": "Studentska i omladinska zadruga Bulevar",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Podrška",
+    "3D"
+   ],
+   "posted": "2026-12-25",
+   "expires": "24.01.2027",
+   "salary": "neto 85.000 RSD (mesečno) ",
+   "url": "https://poslovi.infostud.com/posao/operativni-koordinator-za-3d-skeniranje/studentska-i-omladinska-zadrug/772656",
+   "summary": "Operativni koordinator za 3D skeniranje u Beogradu organizuje aktivnosti na više tržišta i pruža podršku spoljnim saradnicima. Prati kvalitet i rokove izvršavanja zadataka, rešava operativne probleme i priprema izveštaje pomoću digitalnih alata.",
+   "matched": [
+    "it podrska"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00",
+   "details": "O poslodavcu Omladinska i studentska zadruga Bulevar vam nudi posao: Posao za omladince na poziciji: Operativni koordinator za 3D skeniranje Mesto: Beograd Opis posla: Koordinacija, organizacija i unapređivanje⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ aktivnosti 3D skeniranja na više tržišta; Saradnja sa spoljnim saradnicima i pružanje operativne podrške; Davanje smernica u vezi sa instrukcijama i radnim procedurama; Odgovaranje na upite i rešavanje operativnih problema; Praćenje kvaliteta i blagovremenog izvršavanja zadataka; Identifikovanje mogućnosti za unapređenje procesa skeniranja; Priprema izveštaja i praćenje učinka pomoću internih sistema i digitalnih alata; Saradnja sa drugim timovima⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ u cilju unapređenja korisničkog iskustva; Rad na zanimljivim projektima i saradnja sa vodećim kompanijama u industriji; Mogućnost profesionalnog razvoja i sticanja praktičnog iskustva; Rad sa stručnim timom u prijatnom, multikulturalnom okruženju; Fleksibilan model rada – od kuće, hibridno ili iz kancelarije. Reference: 4arsgpKnWihaVA Prijava na broj u dnu oglasa. Uslovi: Odlično⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ znanje engleskog jezika (govornog i pisanog); Visok nivo tehnološke i digitalne pismenosti; Dobre organizacione sposobnosti i pažnja prema detaljima; Sposobnost obavljanja više zadataka istovremeno; Proaktivan pristup i sposobnost rešavanja problema; Dobro snalaženje u digitalnim alatima i sistemima za izveštavanje; Iskustvo u korisničkoj podršci je prednost, ali nije neophodno. Zarada: 85.000 RSD Poslovnica za prijavu: Za prijavu u poslovnice na⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ Novom Beogradu, u Birčaninovoj 42 i na Vračaru: broj u dnu oglasa. Zainteresovani kandidati se mogu prijaviti Omladinskoj i studentskoj zadruzi na sledeće načine: CV poslati elektronskim putem; Uživo u poslovnici na adresi Birčaninova 42, Savski venac; Knjeginje Zorke 5, Vračar; Otona Župančića 32a, Novi Beograd. Studentsko-omladinske zadruge mogu angažovati isključivo⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ lica koja nisu mlađa od 15 godina ni starija od 30 godina na osnovu Zakona o zadrugama (član 23). Ostale prijave neće biti uzete u razmatranje. Omladinska i studentska zadruga Bulevar Omladinska i studentska zadruga Bulevar u vršenju svoje osnovne delatnosti i ostvarivanju svojih ciljeva, zapošljavanje radnika i objavljivanja oglasa za posao, ostvaruje saradnju sa preko 600 aktivnih poslodavaca na teritoriji Republike Srbije. U skladu sa važećim Zakonom o zadrugama, Omladinska zadruga Bulevar, na organizovan način obezbeđuje zadrugarima obavljanje privremenih i povremenih poslova kao i zapošljavanje kod privrednih subjekata u skladu sa propisima kojima… Više o poslodavcu Konkurišite Pozovite poslodavca Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT Delivery Manager Operativni koordinator za 3D skeniranje Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upozna"
+  },
+  {
+   "source": "infostud",
+   "id": "772653",
+   "title": "Senior .NET Developer",
+   "company": "Phoenix Pharma d.o.o.",
+   "location": "Novi Sad, Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    ".NET",
+    "C#",
+    "SQL",
+    "JavaScript",
+    "Git",
+    "SQL Server",
+    "Windows",
+    "WEB API",
+    "REST",
+    "C",
+    "Microsoft SQL Server",
+    "Programiranje",
+    "ERP"
+   ],
+   "posted": "2026-12-25",
+   "expires": "09.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/senior-.net-developer/phoenix-pharma-doo/772653",
+   "summary": "Softverski developer razvija i održava komponente korporativnog ERP sistema i povezanih poslovnih aplikacija u farmaceutskoj industriji. Fokus je na modernizaciji postojećeg sistema, razvoju aplikacija i API servisa, uz rad na daljinu u multinacionalnoj kompaniji.",
+   "matched": [
+    "sql",
+    "it podrska",
+    "tehnicka podrska",
+    "windows"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00",
+   "details": "O poslodavcu PHOENIX grupa je renomirana multinacionalna kompanija u oblasti farmaceutskog poslovanja. Kao vodeći evropski distributer u farmaceutskoj industriji, zajedno sa veleprodajom,⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ maloprodajom i farmaceutskim uslugama staramo se da farmaceutski proizvodi budu u pravo vreme i na pravom mestu. Šta je u srcu ove pozicije Projektovanje, razvoj i održavanje softverskih komponenti korporativnog ERP sistema i povezanih poslovnih aplikacija. Razvoj desktop i web aplikacija, kao⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ i REST/Web API servisa. Projektovanje i unapređenje struktura podataka i poslovne logike u Microsoft SQL Server okruženju. Učešće u modernizaciji postojećeg ERP sistema i zameni legacy komponenti. Saradnja sa projektnim timovima na analizi poslovnih zahteva i definisanju tehničkih rešenja. Napredno poznavanje C# i .NET platforme. Napredno poznavanje Microsoft SQL Server-a i T-SQL-a. Reference: 4arsgpKnWihaVA Šta pokreće⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ tvoj ritam Minimum tri godine profesionalnog iskustva u razvoju softvera. Iskustvo u razvoju Windows desktop aplikacija, prvenstveno Windows Forms. Iskustvo u razvoju web aplikacija i poznavanje JavaScript-a. Iskustvo u projektovanju i razvoju REST/Web API servisa. Poznavanje objektno-orijentisanog programiranja, softverskih obrazaca i relacionih baza podataka. Iskustvo u radu⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ sa Git-om. Samostalnost u analizi poslovnih i tehničkih zahteva. Iskustvo u razvoju ERP sistema i poznavanjem procesa veleprodaje, distribucije i logistike. Šta su benefiti za tebe Remote način rada. Slobodan dan za rođendan. Slobodan dan za polazak đaka prvaka. Razvoj i napredak u sklopu multinacionalne kompanije. Programi⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ edukacije i dodatno usavršavanje. Podršku iskusnih kolega u svakodnevnom radu. Organizovani sistematski pregledi za zaposlene. Minimum 23 dana godišnjeg odmora. Možeš da apliciraš online, uključiš svoja očekivanja u vezi plate, kao i najraniji datum kada možeš da počneš da radiš. PHOENIX Kompanije PHOENIX grupa u Evropi27 zemaljaviše od 36.000 zaposlenih56.000 klijenataviše od 2.500 sopstvenih apotekaPHOENIX grupa u SrbijiLider u veledrogerijskom poslovanjuPHOENIX PharmaEL PharmaINO-PHARMAU BENU​AU Livsaneviše od 2.000 zaposlenihviše od 370 sopstvenih apoteka4 distributivna centraPHOENIX grupa, kompanija sa sedištem u Manhajmu (SR Nemačka), vodeća je evropska kompanija koja pruža jedinstvenu i sveobuhvatnu zdravstvenu uslugu u kompletnom lancu snabdevanja.Kompanija je veza između… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"​Zvanje diplomiranog farmaceuta na Univerzitetu u Beogradu stekao sam 2010. godine. Nakon završenog staža u apoteci i položenog državnog ispita, svoju karijeru započeo sam u PHOENIX veleprodaji kao…\" Pročitajte celo iskustvo Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao IT .NET Developer Senior .NET Developer Blog O nama Česta pitanja Kontaktirajte nas "
+  },
+  {
+   "source": "infostud",
+   "id": "772681",
+   "title": "Službenica/Službenik u IT sektoru",
+   "company": "Petite Geneve Petrović d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Adobe Illustrator",
+    "Adobe Photoshop",
+    "Podrška",
+    "Hardware"
+   ],
+   "posted": "2026-12-25",
+   "expires": "24.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/sluzbenica-sluzbenik-u-it-sektoru/petite-geneve-petrovic-doo/772681",
+   "summary": "IT stručnjak pruža podršku zaposlenima u prodaji, administraciji, servisu i obezbeđenju. Uloga obuhvata sprovođenje politike bezbednosti podataka i podršku nadogradnji hardvera i softvera, uz rad u okviru radnog vremena prodajnih salona.",
+   "matched": [
+    "administrator",
+    "it podrska",
+    "help desk",
+    "it support",
+    "racunari"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00",
+   "details": "O poslodavcu PETITE GENÈVE PETROVIĆ je porodična kompanija koja već trideset i pet godina gradi svoju reputaciju na profesionalnoj i prepoznatljivoj posvećenosti ljubiteljima vrhunskih časovnika i juvelirskih kreacija. U skladu sa⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ razvojem naše organizacije, u potrazi smo za talentovanim kadrovima koji uvek pružaju više od proseka, motivisanim da kroz kvalitet svog rada predstavljaju instituciju čiji su deo. Za godine koje dolaze, tražimo osobe koje bi se zahvaljujući ličnoj kulturi, vaspitanju i pozitivnom stavu mogle uklopiti u naše tradicionalne vrednosti i pridružiti našem iskusnom timu. Vaše odgovornosti: Podrška svim članovima tima (timovi prodaje, administracije,⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ servisnog centra i obezbeđenja) Razumevanje trenutnih i budućih poslovnih ciljeva i tekućih zadataka u IT sektoru Odgovornost za praćenje propisane politike korišćenja računara, sprovođenje politike o bezbednosti i privatnosti podataka Podrška u obnavljanju i nadograđivanju kompanijskog hardware i software dela Međusobno uvažavanje i besprekorna komunikacija sa svim članovima tima i spoljnim saradnicima Reference: 4arsgpKnWihaVA Vaše osobine: Prethodno iskustvo od 3-5 godina u IT sektoru⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ sa poznavanjem što više od navedenih tema: Održavanje hardware-a (štampača, laptop računara, mobilnih telefona), instalacija i postavljanje software-a Administracija i monitoring lokalne računarske mreže Viši nivo poznavanja rada u Microsoft Office paketu Srednji nivo poznavanja web development-a (HTML, CSS, Javascript) Srednji nivo poznavanja rada u alatima Adobe Illustrator i Adobe Photoshop Fleksibilnost, pozitivan stav i posvećenost timskom radu Izuzetna kultura preuzimanja odgovornosti, lični⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ integritet i etika Spremnost na rad u okviru radnog vremena prodajnih salona Profesionalan, nenametljiv i uredan izgled PETITE GENEVE PETROVIĆ pruža radni ambijent sa snažnim timskim duhom, uz mogućnosti za lični razvoj i napredak, kao i uzbudljivu dinamiku svojstvenu regionalnoj kompaniji prisutnoj u tri države. Svesni da rad u timu PETITE GENEVE PETROVIĆ zahteva⁠‍​‌‍‍‍‍⁠‍⁠​‍​​‍‍‌​‍‍‍‌⁠‌‌‍‍​‍‍​‌‌‍‍‌‌‌​ izuzetnu posvećenost svih članova kolektiva, upućujemo poziv isključivo kandidatima sa dokazanom radnom etikom. Za uspešnu prijavu, neophodno je unapred pripremiti radnu biografiju, motivaciono pismo i poželjno fotografiju skorijeg datuma. Petite Geneve Petrović d.o.o. Pozivamo Vas da posetite zvaničnu web stranicu kako biste se bliže upoznali sa radom naše kompanije: https://www.petitegeneve.com/rs-en/about-us Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Help Desk / Support Službenica/Službenik u IT sektoru Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do "
+  },
+  {
+   "source": "helloworld",
+   "id": "772698",
+   "title": "Cloud Platform Engineer",
+   "company": "Supabase",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "aws",
+    "dns",
+    "cloud",
+    "less"
+   ],
+   "posted": "2026-12-25",
+   "expires": "09.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Cloud-Platform-Engineer/Supabase/772698",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 09.01.2027. AWS DNS Cloud LESS Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Cloud Platform Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Cloud Platform Engineer Supabase Inostranstvo | Rad od kuće 09.01.2027. AWS DNS Cloud LESS senior About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role As a Cloud Platform Engineer at Supabase, you’ll join Cloud Engineering, part of Engineering Operations, and shape the foundations that let engineering teams build, ship, and operate infrastructure safely and independently across AWS and GCP. This is a role spanning cloud governance, platform engineering, and hands-on operations. You’ll work across AWS and GCP account structure, identity and access management, Infrastructure as Code (IaC), reusable platform primitives, security boundaries, and self-service workflows for engineers. You’ll be joining at a point where many of these foundations are being actively defined or reworked. We’re looking for someone who can take ambiguous, messy, business-critical infrastructure problems and turn them into pragmatic systems, tools, standards, and written guidance that scale with the company and empower teams to go faster. What You’ll Be Responsible For Designing and implementing cloud governance across AWS and GCP, including identity, account organization, access controls, and guardrails. Building reusable infrastructure and building blocks using Infrastructure as Code (IaC), enabling teams to provision and manage infrastructure safely and consistently. Creating self-service capabilities that reduce organizational friction and let engineers move more quickly within sensible boundaries. Owning resource governance and visibility: management tagging, a trustworthy inventory of what exists and who owns it, and consistent cross-account billing data. Developing reusable security primitives, including secrets storage, KMS, certificate management, token vending, direct service-to-service authentication, mTLS, and related platform services. Owning cloud-level network and operational primitives: IP address management, DNS, and health signals such as service-limit and quota alerting. Combining software engineering with hands-on operations and total ownership: building, deploying, monitoring, troubleshooting, and improving what you own. Establishing and sharing cloud engineering best practices through documentation, internal tooling, examples, and enablement. You Might Be a Good Fit If You Have 5+ years of experience in cloud governance, platform engineering, and/or operations, have operated production systems at scale, and carried on-call for them. Have previously undertaken a significant migration, e.g. rearchitected an AWS account topology, introduced IaC for existing infrastructure, centralized identity/SSO, or brought a second cloud under governance. Enjoy building internal platform and self-service experiences for other engineers. Are genuinely deep in at least one—ideally two—of the three strength areas below (and tell us which is your center of gravity): Tooling & ecosystem: You’re intimately familiar with the breadth of AWS services in general, and IAM/SSO in particular. You know their Well-Architected Framework, and when to reach outside. You have working knowledge of GCP. You use IaC routinely and have run i",
+   "first_seen": "2026-12-25T19:23:17+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Machine Learning Platform Engineer",
+   "company": "Reddit",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-25",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772697",
+   "title": "Platform Engineer",
+   "company": "Resend",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "node",
+    "aws",
+    "typescript",
+    "cloud"
+   ],
+   "posted": "2026-12-25",
+   "expires": "09.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Platform-Engineer/Resend/772697",
+   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 09.01.2027. Node Node.js AWS TypeScript Cloud Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Platform Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Platform Engineer Resend Inostranstvo | Rad od kuće 09.01.2027. Node Node.js AWS TypeScript Cloud senior Resend is growing fast, and there are now 6 million developers using it. We’re building tools that make email better for developers. We care about dependable infrastructure, thoughtful design, and the experience of everyone building with our products. The Platform Squad builds and maintains the infrastructure, tools, and systems that keep Resend running reliably, securely, and at scale, empowering our teams to build, deploy, and operate services with confidence. This role is fully remote based in Americas or European timezones, with some expected travel for team offsites, conferences, meetups, and more. Read more about how we work, how we hire, and what we value here . In this role, you will… Build and improve the platform that powers Resend, providing reliable infrastructure and tooling that enables engineers to move quickly and safely Design and operate scalable cloud infrastructure, primarily on AWS, with a focus on reliability, performance and security Automate operational work and build self-service workflows that make common infrastructure and engineering tasks easier Establish platform standards and patterns that help teams build, deploy, and operate services consistently Improve reliability and observability across Resend, including participating in incident response and turning operational issues into lasting improvements Partner with engineers across Resend to solve infrastructure and platform problems and build reusable solutions You will be a great fit if you... Bring 8+ years of experience across infrastructure engineering, platform, or SRE Have strong experience managing production infrastructure as code, using tools like AWS CDK, Terraform, or Pulumi Understand distributed systems and cloud infrastructure, including queues, workers, databases, caching, networking, and load balancing Have solid working knowledge of AWS Have strong experience with observability and monitoring, using tools like Datadog, Grafana, or OpenTelemetry Are comfortable working across the stack, from load balancers and networking to delivery pipelines Take ownership, communicate trade-offs clearly, and are comfortable working independently while knowing when to ask for help Communicate clearly in written and spoken English and can consistently overlap with Americas working hours You will be an exceptional fit if you also... Have operated high-throughput systems at scale Have built internal platforms, developer tooling, or self-service infrastructure Have worked on developer tools, public APIs, or email infrastructure Have deep experience with Node.js, TypeScript, Go, and Postgres What it means to join the team... Meaningful ownership: Help decide what we build and take responsibility for how it works Autonomy: Make decisions, propose improvements, and move work forward A high bar for quality: Care about everything from API behavior to how a service recovers from failure A collaborative, low-ego team: Give honest feedback, share knowledge, and help each other grow Remote work: Work with a fully remote team, with flexibility around shared working hours Comp: $150,000 - $180,000 USD. We hire globally, and welcome candidates with different levels of experience, so our salary range is intentionally broad to reflect this. Our Recruiting team will be h",
+   "first_seen": "2026-12-25T19:23:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772693",
+   "title": "Platform Engineer - Compute",
+   "company": "Supabase",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "aws",
+    "azure",
+    "typescript",
+    "cloud",
+    "kubernetes"
+   ],
+   "posted": "2026-12-25",
+   "expires": "09.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Platform-Engineer-Compute/Supabase/772693",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 09.01.2027. AWS Azure TypeScript Cloud Kubernetes Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Platform Engineer - Compute Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Platform Engineer - Compute Supabase Inostranstvo | Rad od kuće 09.01.2027. AWS Azure TypeScript Cloud Kubernetes senior About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scale across multiple regions, handle high-volume workloads, and provide low-latency, highly available compute services. You'll design, build, and operate systems that are both robust and highly automated — enabling us to provision new projects reliably at scale, optimize resource utilization, and deliver a seamless experience to the millions of databases which we manage. What You’ll Be Responsible For Help build and maintain the Supabase Cloud offering; Design and implement systems to provision, scale, and manage the multi-region compute workloads powering Supabase projects; Own the full lifecycle of compute orchestration: project creation, warm pools, autoscaling, resizing, and resource optimization; Improve automation and observability across the compute stack to ensure high availability and performance; Improve our system architecture to reduce costs while balancing security, reliability, and performance; Collaborate cross-functionally with other teams to help leverage compute as a core platform offering; Participate in on-call rotations, incident response, and post-incident reviews; Resolve escalated support issues, while also identifying and resolving systemic issues across the platform. You Might Be A Good Fit If You Have strong software engineering skills (Go and Typescript required); Experience building and operating cloud infrastructure or distributed systems at scale; Have 5+ years experience with cloud infrastructure (AWS required, additional experience with GCP and Azure is a plus) - particularly compute, networking, and storage services; Have 3+ years experience working with building custom Kubernetes controllers, and operating large-scale (tens-to-hundreds of thousands of pods) clusters; Are knowledgable about networking and multi-region infrastructure design; Are familiar with Postgres; Have experience with Infrastructure as Code tools (Pulumi highly preferred, Terraform/CDK etc acceptable) Have experience working with QEMU, KVM, and NAS is a plus; Have experience with being part of on-call rotations for large production system; What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. ",
+   "first_seen": "2026-12-25T19:23:17+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772695",
+   "title": "Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior)",
+   "company": "Xsolla",
+   "location": "Inostranstvo, Inostranstvo",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "python",
+    "rest",
+    "saas",
+    "dns"
+   ],
+   "posted": "2026-12-25",
+   "expires": "09.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Security-Engineer-Email-Messaging-and-Domain-Security-Mid-level-Senior/Xsolla/772695",
+   "summary": "Xsolla Inostranstvo, Inostranstvo 09.01.2027. Python REST SaaS DNS Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior) Xsolla Inostranstvo 09.01.2027. Python REST SaaS DNS senior About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com . About the role Every day Xsolla sends a large volume of email and SMS to partners, players and employees: verification codes, receipts, payout notices and account alerts. Attackers use the same channels for phishing, spoofing and fraud, and every abuse incident hurts our sender reputation and the delivery of messages people actually need. You will be the person in Security who owns email, messaging and domain security. You set the policies, review designs and implementations, and drive incidents in these channels from detection to recovery. The Infrastructure team runs the systems and their configuration; you make sure they are secure, monitored and resilient, and you work directly with email and SMS providers to restore reputation after incidents. This is a role for an experienced specialist: 3+ years in security engineering with hands-on email, messaging or DNS security work (Mid-level), or 5+ years (Senior). The team's working language and all documentation are in English, so English at CEFR B2 (upper-intermediate) level or above is required. We check it during the interview. What you will do Own email authentication across our domains. Drive SPF, DKIM and DMARC to enforcement (p=reject) on corporate, product and third-party sending domains, and roll out MTA-STS, TLS-RPT and BIMI where they make sense. Keep an inventory of who sends mail on our behalf. Protect domains and DNS. Registrar security (registry lock, MFA, least-privilege access), DNSSEC, change monitoring, and prevention of subdomain takeover and DNS hijacking. Monitor brand abuse. Detect lookalike and typosquatted domains and impersonation of Xsolla and our products, and coordinate takedowns with Legal and external vendors. Secure corporate email. Tune anti-phishing, anti-spoofing, attachment and URL protection in Google Workspace and email security tooling, and automate triage and removal of malicious messages reported by users or caught by detections. Secure transactional email and SMS. Review how products send email and SMS through providers (for example SendGrid, Twilio or similar): API key handling, sender identity, rate limits and abuse controls. Detect and stop SMS pumping and toll fraud, smishing and abuse of verification flows. Drive incidents in these channels. Be the escalation point for phishing, BEC, spoofing, SMS fraud, domain and deliverability incidents. Coordinate the response wi",
+   "first_seen": "2026-12-25T19:23:17+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior Machine Learning Platform Engineer",
+   "company": "Reddit",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-25",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-25T19:23:17+00:00"
+  },
   {
    "source": "infostud",
    "id": "772153",
@@ -381,30 +684,6 @@
   },
   {
    "source": "infostud",
-   "id": "772601",
-   "title": "Customer Support Specialist (Night shift)",
-   "company": "M Plus Serbia d.o.o.",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "Podrška",
-    "Hardware"
-   ],
-   "posted": "2026-12-24",
-   "expires": "08.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/customer-support-specialist-night-shift/m-plus-serbia-doo/772601",
-   "summary": "The Support Specialist assists customers with technical issues, troubleshoots hardware and software, and supports new customer launches. The role is remote and requires primarily night shifts, including weekends.",
-   "matched": [
-    "help desk",
-    "it support"
-   ],
-   "first_seen": "2026-12-24T19:36:17+00:00",
-   "details": "O poslodavcu WE'RE HIRING! Customer Support Specialist (Night shift) M Plus Serbia is a Business Process Outsourcing company, and Customer Care is our core. Individual dedication, team expertise, and passion involved⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ in each interaction with clients and customers represent our commitment to reliable service delivery. We are looking for a proactive and customer-oriented Support Specialist to join our team. The role involves assisting customers, providing timely support, resolving issues, and ensuring a smooth experience throughout their journey, while also supporting new customer launches. We're committed⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ to bringing passion and customer focus to the business. Primary Responsibilities: On-call responsiveness to support inquiries, both virtually and in-person; Managing, maintaining, and troubleshooting hardware and software across sites; Setting up and installing hardware; Inputting data for client sites; New customer launch support; Leading training sessions; Creating templates to make communication more efficient; Communicating technical details to users in layman’s terms. Reference: 5FyXrIw_stKPqw What we expect from⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ you: Excellent English communication skills, both written and verbal; Communicate effectively with customers to identify needs and provide solutions; Strong critical thinking skills; Self-driven, can operate independently, and respond to unexpected situations with confidence; Able to manage multiple competing priorities; Must have good Microsoft Office skills with a working knowledge of Teams, Word and Excel; Experience with various operating⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ systems and POS systems is a plus; Willingness to work primarily during night shifts, including weekends. What you will get from us: Remote model of work; Paid training; Opportunity to work with a dynamic, fast-growing team; Benefit package available to all our employees (day off for a birthday, discounts with our partners from different industries). If you are ready⁠‍‌​‌‌⁠​‍‌‌⁠‍‍⁠​‍​⁠​​⁠⁠⁠‍⁠​‍⁠‌​‍‍​⁠⁠‍‍‍⁠ to contribute to this position, apply now with your CV in English. We look forward to your application! Note: Only shortlisted candidates will be contacted. Best of luck! M Plus Serbia Pozdrav od Mplus Serbia tima! Mplus grupa oformljena je od strane evropskih lidera u okviru Business Proces Outsourcing (BPO) industrije. Samim tim, dugogodišnje lokalno poznata Trizma se priključila istoj. Naša mreža okupila je preko poznavaoce preko 30 jezika i saradnike u preko 56 zemalja. Negujemo radnu atmosfteru gde svako može da pokaže ideje i razvija se u smeru svoje vizije. Verujemo u vrednost raznolikosti, kao i učenje kroz deljenje iskustava. Ukoliko govorite i jezike kao što su:… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"Trenutno sam na poziciji kontakt centar menažera, a počela od korisničke podrške pre malo više od 10 godina. Mplus mi je kroz godine dao prostora za razvoj karijere, to je ono što motiviše mene i…\" Pročitajte celo iskustvo Beneficije Obuke, konferencije Edukacija, profesionalni razvoj Zabavni sadržaj Kompanijski popusti Porodica i roditeljstvo Nagrade, bonusi, pokloni Timska druženja Zdravlje Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandida"
-  },
-  {
-   "source": "infostud",
    "id": "772565",
    "title": "IT Business Solutions Specialist",
    "company": "MediGroup",
@@ -580,7 +859,7 @@
    "expires": "08.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Backend-Engineer-Go/Block-Labs/772532",
-   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. Cloud RESTful Microservices Kafka Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "Block Labs Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. Cloud RESTful Microservices Kafka Senior Novo",
    "matched": [
     "helloworld"
    ],
@@ -829,7 +1108,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/AI-Governance-Security-Specialist/Telesign/772365",
-   "summary": "Telesign 4.7 Beograd 07.01.2027. Cloud Intermediate",
+   "summary": "Telesign 4.7 Beograd 07.01.2027. Cloud Intermediate Istaknuti poslodavci",
    "matched": [
     "helloworld"
    ],
@@ -881,7 +1160,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/GTM-Automation-Engineer-Clay-Instantly/Wing-Assistant/772487",
-   "summary": "Wing Assistant Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. JavaScript Python SaaS DNS Senior global.searchSelectItemEvents = {\"772365\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772365\",\"item_name\":\"AI Governance & Security Specialist\",\"item_index\":0,\"item_brand\":\"Telesign\",\"item_category\":\"Security Expert\",\"item_category2\":\"\",\"item_category3\":\"intermediate\",\"item_catego",
+   "summary": "Wing Assistant Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. JavaScript Python SaaS DNS Senior global.searchSelectItemEvents = {\"772668\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772668\",\"item_name\":\"DevOps in\\u017eenjer\",\"item_index\":0,\"item_brand\":\"OTP banka Srbija\",\"item_category\":\"DevOps System Administrator \\/ Engineer\",\"item_category2\":\"Sistemska administracija\",\"it",
    "matched": [
     "helloworld"
    ],
