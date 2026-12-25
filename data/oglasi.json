@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T19:36:17+00:00",
+ "generated_at": "2026-12-25T07:47:36+00:00",
  "window_days": 3,
- "cutoff": "2026-12-21",
- "count": 52,
- "new_count": 9,
+ "cutoff": "2026-12-22",
+ "count": 49,
+ "new_count": 10,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 30,
+   "vraceno": 20,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 9,
+   "vraceno": 7,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,23 +102,23 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 29,
+   "vraceno": 21,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 28,
+   "vraceno": 20,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 64,
-   "strane": 3,
+   "vraceno": 43,
+   "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 119,
-   "strane": 4,
+   "vraceno": 88,
+   "strane": 3,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,17 +127,17 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 26,
+   "vraceno": 20,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 53,
+   "vraceno": 43,
    "strane": 2,
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 5,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,233 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 56,
+   "vraceno": 42,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "772153",
+   "title": "Software Developer",
+   "company": "Institut BioSens",
+   "location": "Novi Sad",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Spring",
+    "Angular",
+    "Android",
+    "Java",
+    "Git",
+    "Maven",
+    "Hibernate",
+    "SCRUM",
+    "Programiranje",
+    "LESS"
+   ],
+   "posted": "2026-12-25",
+   "expires": "24.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/software-developer/institut-biosens/772153",
+   "summary": "The Software Developer writes scalable, reusable code and collaborates with clients and project managers on priorities and project scope. The role is based at a research and development institute in Novi Sad, where the product development center creates digital solutions for agriculture.",
+   "matched": [
+    "administrator",
+    "it support"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00",
+   "details": "O poslodavcu BioSense Institute, a research and development Institute for information technologies in biosystems, was founded in 2015 and is a pioneer in the digital transformation of agriculture in Serbia. By exploring the scientific and‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ technological frontiers of innovative IT applications in agriculture, the Institute strives to provide both the Serbian and global agricultural sectors with superior digital solutions to achieve higher yields with less investment. Its most prominent project, ANTARES (H2020), supported by the European Commission and the Republic of Serbia, has enabled BioSense to become a leading Center of Excellence for advanced technologies in sustainable‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ agriculture. The new building of BioSense Institute, with expanded capacities and highly sophisticated equipment, facilitates the implementation of cutting-edge projects applicable on a global scale. Institute’s Center for Product Development provides high-tech solutions for economy and state institutions based on the Institute's scientific results. These solutions, originating from the fields of IoT, GIS, and satellite technologies, enhance the competitiveness of domestic companies and‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ the efficiency of public administration, thereby actively accelerating the digital transformation of Serbian and European agriculture. The Center for Product Development is looking for a Software Developer (at the Center for Product Development) in Novi Sad Expected skills and experience: Degree in Computer Science or Information Technology (minimum VI level of education). Minimum 2 years of relevant professional experience. Excellent command of English. Desirable: Java, Spring, Angular, Hibernate, Git, Maven, Enterprise JavaBeans,‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ Angular JS, Android, OpenLayers, PostGis, Gradle, GIS systems, web services and integration with external systems. Familiarity with Scrum methodology. Reference: uVmJ0uWlVFLz6Q Your responsibilities: Creatively solving complex problems. Writing high-performance, scalable, reusable code. Driving a code review driven culture to encourage quality development. Working closely with clients and project managers in order to set project priorities and make scoping decisions. Contributing to internal initiatives such as the improvement of our‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ development processes. What we offer: The ability to make a difference in a dynamic and rewarding working environment. Competitive remuneration package. Flexible working hours. Working with very experienced and talented people. Modern, dynamic and friendly working environment. Institut BioSens Zorana Đinđića 1, Novi Sad, Srbija PIB: 109015886 Matični broj: 08953643 Više o poslodavcu Više o poslodavcu na HelloWorld Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Novi Sad IT Software Developer / Programmer / Engineer Software Developer Blog O nama Česta pitanja Kontaktirajte "
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139481",
+   "title": "Associate Systems Admin",
+   "company": "Unisys",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+   "summary": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration duties with guidance, including: Performing daily administrative tasks such as device configuration and troubleshooting. Responding to issues and client requests. Evaluating client h",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139507",
+   "title": "CUDA Python Technical Product Manager",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-24",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+   "summary": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, va",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139480",
+   "title": "Head of Product and Technology Finance",
+   "company": "Zoom",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
+   "summary": "What You Can Expect As Head of Product & Technology Finance, you will shape how Zoom invests more than $1B each year across product, engineering, security, DevOps and infrastructure. Day to day, you will partner with senior Product and Technology leaders on strategic plans, budgets, forecasts and analysis, and lead the Finance team that supports them. This role reports to the Corporate and Technol",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139482",
+   "title": "IBM z/OS Systems Administrator",
+   "company": "Unisys",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482",
+   "summary": "What success looks like in this role: Position Overview We are seeking an experienced Associate Principal Engineer, Systems Administration to provide senior-level technical leadership and hands-on support for enterprise IBM z/OS mainframe environments. This role is responsible for the administration, maintenance, troubleshooting, upgrades, and continuous improvement of business-critical mainframe ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139504",
+   "title": "Security Advisor II, Falcon Complete (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-24",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139506",
+   "title": "Senior Incident Response Technical Program Manager",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-24",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
+   "summary": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate with top engineering teams and engage with groundbreaking technology driving the fu",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139484",
+   "title": "Senior Linux Security Engineer",
+   "company": "eBay",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-23",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+   "summary": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts. Our customers are our compass, authenticity thrives, bold ideas are welcome, and",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139489",
+   "title": "Senior Security Engineer",
+   "company": "Think Ahead",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-24",
+   "expires": null,
+   "salary": "135000-165000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+   "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139502",
+   "title": "Sr. Intel Public Relations Specialist (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-24",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-25T07:47:36+00:00"
+  },
   {
    "source": "infostud",
    "id": "772601",
@@ -334,7 +555,7 @@
    "expires": "08.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Backend-Engineer/Partyhat/772534",
-   "summary": "Partyhat Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. Node Node.js Redis REST Golang MongoDB Microservices Kafka Senior Novo",
+   "summary": "Partyhat Inostranstvo, Inostranstvo | Rad od kuće 08.01.2027. Node Node.js Redis REST Golang MongoDB Microservices Kafka Senior",
    "matched": [
     "helloworld"
    ],
@@ -608,7 +829,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/AI-Governance-Security-Specialist/Telesign/772365",
-   "summary": "Telesign 4.7 Beograd 07.01.2027. Cloud Intermediate Novo",
+   "summary": "Telesign 4.7 Beograd 07.01.2027. Cloud Intermediate",
    "matched": [
     "helloworld"
    ],
@@ -635,7 +856,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/FinOps-engineer/Xsolla/772486",
-   "summary": "Xsolla Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. SQL AWS DevOps SaaS Cloud Kubernetes Senior Novo",
+   "summary": "Xsolla Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. SQL AWS DevOps SaaS Cloud Kubernetes Senior",
    "matched": [
     "helloworld"
    ],
@@ -685,7 +906,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Manager-Business-Systems/RobCo/772476",
-   "summary": "RobCo Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Hardware ERP CRM LESS Senior Novo",
+   "summary": "RobCo Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Hardware ERP CRM LESS Senior",
    "matched": [
     "helloworld"
    ],
@@ -707,7 +928,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Readiness-Enablement-Manager-Network-APIs/Telesign/772366",
-   "summary": "Telesign 4.7 Beograd 07.01.2027. Agile Intermediate Istaknuti poslodavci",
+   "summary": "Telesign 4.7 Beograd 07.01.2027. Agile Intermediate",
    "matched": [
     "helloworld"
    ],
@@ -727,7 +948,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Security-Engineer-Incident-Response/asymmetric.re/772475",
-   "summary": "asymmetric.re Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Senior Novo",
+   "summary": "asymmetric.re Inostranstvo, Inostranstvo | Rad od kuće 07.01.2027. Senior",
    "matched": [
     "helloworld"
    ],
@@ -802,69 +1023,6 @@
   },
   {
    "source": "remoteok",
-   "id": "remoteok-1139381",
-   "title": "AWS Developer (Remote Opportunity)",
-   "company": "Mind Computing",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
-   "summary": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon Web Services (AWS). This individual will bring strong expertise in AWS services, application developme",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-23T07:27:59+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139382",
-   "title": "DevOps Engineer (Remote Opportunity)",
-   "company": "Mind Computing",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
-   "summary": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on infrastructure automation, infrastructure-as-code (IaC), CI/CD pipelines, cloud security, and operatio",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-23T07:27:59+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139375",
-   "title": "GTM Data Lead",
-   "company": "ClickHouse",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "finance"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": "150000-220000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-   "summary": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this role you will: Lead and grow the GTM data team, setting priorities, technical standards, and a roadmap ",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-23T07:27:59+00:00"
-  },
-  {
-   "source": "remoteok",
    "id": "remoteok-1139389",
    "title": "Incident and Security Operations Lead",
    "company": "Xsolla",
@@ -879,27 +1037,6 @@
    "salary": "110000-130000 USD",
    "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
    "summary": "About You: We are looking for an Incident and Security Operations Lead who is operationally driven, collaborative, analytical, and a strong communicator to join our Global Technical Operations (GTO) team. The best candidate will thrive in a fast-paced, highly collaborative and dynamic setting. They will be excited to lead the response to operational and security incidents alongside cross-functiona",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-23T07:27:59+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139380",
-   "title": "Pega Developer (Remote Opportunity)",
-   "company": "Mind Computing",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": "125000-135000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
-   "summary": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to d",
    "matched": [
     "remoteok"
    ],
@@ -1095,27 +1232,6 @@
    "first_seen": "2026-12-22T19:57:43+00:00"
   },
   {
-   "source": "remoteok",
-   "id": "remoteok-1139372",
-   "title": "Marketing Data Lead",
-   "company": "ClickHouse",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "finance"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": "150000-220000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
-   "summary": "ClickHouse is hiring a Marketing Data Lead to be the go-to expert for marketing data and analytics across the company and a trusted partner to Marketing leaders. In this role, you'll own how we measure marketing, from campaign and pipeline attribution to sourced vs. influenced definitions, and partner with growth on the product-led side. In this role you will: Be the go-to person for marketing ana",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-22T19:57:43+00:00"
-  },
-  {
    "source": "helloworld",
    "id": "772243",
    "title": "Senior Product Designer",
@@ -1150,7 +1266,7 @@
    "expires": "06.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Product-Manager-Institutional/Ava-Labs/772245",
-   "summary": "Ava Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Senior global.searchSelectItemEvents = {\"772365\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772365\",\"item_name\":\"AI Governance & Security Specialist\",\"item_index\":0,\"item_brand\":\"Telesign\",\"item_category\":\"Security Expert\",\"item_category2\":\"\",\"item_category3\":\"intermediate\",\"item_category4\":\"Brand\",\"item_category5\":\"of",
+   "summary": "Ava Labs Inostranstvo, Inostranstvo | Rad od kuće 06.01.2027. Senior",
    "matched": [
     "helloworld"
    ],
@@ -1184,69 +1300,6 @@
    "first_seen": "2026-12-22T19:57:43+00:00"
   },
   {
-   "source": "remoteok",
-   "id": "remoteok-1139346",
-   "title": "Manager/Senior Manager, Forward Deployed Engineering",
-   "company": "Databricks",
-   "location": "Asia",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
-   "summary": "CSQ427R331 About the Team Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curio",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-22T07:40:11+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139354",
-   "title": "Senior Cybersecurity Engineer, Incident Commander",
-   "company": "NVIDIA",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
-   "summary": "NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense & Response team, you will align responders and partner teams, guide evidence-based decisions, and drive response from escalation through recovery. This senior individual-contributor role shapes how NVIDIA detects, investi",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-22T07:40:11+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139352",
-   "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
-   "company": "CrowdStrike",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-22T07:40:11+00:00"
-  },
-  {
    "source": "weworkremotely",
    "id": "wwr-ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Staff Site Reliability Engineer",
@@ -1264,130 +1317,6 @@
     "weworkremotely"
    ],
    "first_seen": "2026-12-22T07:40:11+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "772008",
-   "title": "Account Executive",
-   "company": "Truckd LLC",
-   "location": "Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "crm"
-   ],
-   "posted": "2026-12-21",
-   "expires": "05.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Account-Executive/Truckd-LLC/772008",
-   "summary": "Truckd LLC Rad od kuće online intervju 05.01.2027. CRM Intermediate",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Account Executive 2 izvršioca Account Executive Truckd LLC Rad od kuće online intervju 05.01.2027. CRM intermediate About Truckd LLC We're a US based software company building a Transportation Management System (TMS) for the trucking industry. Our platform TMS Forge is an all-in-one transportation management system (TMS) for US trucking companies. Dispatch, fleet and load management, safety, maintenance, billing & settlements, and factoring all run in one app, for one price per truck. The team is small, distributed, and moving fast. The role Small US carriers, from owner-operators to fleets of about 50 trucks, often run on spreadsheets, paper and several disconnected tools. You'll call these companies, learn how they work today, and show them how TMS Forge makes their day simpler. You'll work directly with our owner and sales team, and your feedback from calls will shape what we build next. What you'll do Call US trucking companies (1–50 trucks) from lead lists and your own research; Run short discovery conversations about how they handle dispatch, invoicing, driver pay and safety; Book demos and free trials, and follow up until they become paying customers; Track every call and deal in our CRM; Report weekly: calls, conversations, demos booked, deals closed; Pass on what carriers ask for and why they say no. What we're looking for Fluent spoken and written English. You'll be on the phone with US truck owners and dispatchers every day and send follow-up emails and messages. 2+ years of experience in sales, cold calling or call-center work with US clients. A track record of hitting calls or sales targets. Be ready to share your numbers. Experience in US trucking: dispatcher, broker agent, carrier back office, or similar. You should know what a rate con, factoring, a load board and a DOT number are. Experience with a CRM (HubSpot, Salesforce, or similar). Familiarity with load boards (DAT, Truckstop) or any TMS. Able to work as an independent contractor (registered business or individual). You're comfortable hearing \"no\" and calling again. You're organized and self-driven, and you work well remotely. You're available during US business hours. Nice to have Experience selling software (SaaS). What we offer Contract with a US company, paid in USD; Pay: Base + commission; Fully remote; An easy product to pitch: competitive pricing and features; Direct work with the company owner and real influence on the product. Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. [email protected] :~# Helloworld.rs koristi kolačiće kako bi ti pružao najbolje korisničko iskustvo. Nastavkom korišćenja sajta smatraćemo da imamo saglasnost sa korišćenjem kolačića. Više o kolačićima možeš pročitati ovde . U redu Kontaktiraj nas Text... Ime E-mail Tema * Izaberi sa liste Problem pri slanju prijave za posao Problem sa registracijom ili loginom Odjava sa mejling liste Aktivacija ili deaktivacija korisničkog naloga Ostalo Poruka Pošalji Odustani Greška ... Ok Budi oba",
-   "first_seen": "2026-12-21T21:45:06+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "772055",
-   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-   "company": "ElevenLabs",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "python",
-    "cloud",
-    "kubernetes",
-    "oauth"
-   ],
-   "posted": "2026-12-21",
-   "expires": "05.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Full-Stack-Engineer-Backend-Leaning-Platform-Engineering/ElevenLabs/772055",
-   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python Cloud Kubernetes Oauth Intermediate",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Full-Stack Engineer (Backend Leaning) - Platform Engineering Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Full-Stack Engineer (Backend Leaning) - Platform Engineering ElevenLabs Inostranstvo | Rad od kuće 05.01.2027. Python Cloud Kubernetes Oauth intermediate About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role Core Platform builds the foundations every other team at ElevenLabs builds on: how users, workspaces and permissions work across our products. Our systems sit on the path of every request and are relied on by millions of users and by enterprise customers, so correctness, security and safe rollout matter as much as speed. We are hiring full stack engineers (backend leaning) for two focus areas. Depending on the team you join, your responsibilities might include: Workspaces & User Management (serving external customers) Building and improving the building blocks customers touch dire",
-   "first_seen": "2026-12-21T21:45:06+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "772061",
-   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-   "company": "Canonical",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "linux",
-    "javascript",
-    "c",
-    "java",
-    "python",
-    "bash",
-    "c",
-    "golang",
-    "cloud",
-    "kubernetes"
-   ],
-   "posted": "2026-12-21",
-   "expires": "05.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Graduate-Software-Engineer-Open-Source-and-Linux-Canonical-Ubuntu/Canonical/772061",
-   "summary": "Canonical Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Linux JavaScript C++ Java Python Bash C Golang Cloud Kubernetes Junior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu Canonical Inostranstvo | Rad od kuće 05.01.2027. Linux JavaScript C++ Java Python Bash C Golang Cloud Kubernetes junior We are hiring 2026 and 2027 Graduate Software Engineers into engineering teams around the world. As a global platform company we offer a wide range of software engineering challenges, in both open source products and commercial business systems. We have teams that work in a variety of languages, typically Python, Golang, Rust, C/C++, JavaScript and of course... Bash. We work from the very lowest levels of the Linux system - BIOS and boot loaders, firmware, kernel and drivers, all the way up to desktop applications and containers. We work on tiny devices like the Raspberry Pi and new RISC-V boards, all the way up to supercomputers, clouds and Kubernetes clusters. We work on compilers and toolchains, and we work on security, cryptography, performance and documentation. Some of our teams focus on packaging thousands of pieces of software, others focus on deep contributions to a single body of code. If you are excited about the potential that open source has for humanity and the enterprise, you have outstanding results in your academic career, and you are excited to contribute to the open source stack, this is the best way to apply to Canonical. We will work with you to identify teams and projects that would be interesting and a good fit for your skills and motivations. The process is highly competitive, it will require effort and excellence to succeed if you apply here. Most of our engineering teams work from home. We try to align a single team in a single time zone - EMEA (Europe, Middle East and Africa), APAC (Asia Pacific and Indian Ocean), and AMER (North, South and Central Americas). Even though you work from home, we try to ensure you always have colleagues alongside to coach and mentor you, and for the companionship of shared problem solving and pair programming. Larger projects have multiple teams and might span the globe. We work with the open source community and specialize in building teams that work well in the 'fishbowl' of open source engineering. This is full time work, five days a week, often solving hard problems with significant responsibility. We don't generally work weekends and nights and we do enjoy good holidays but we also expect productive and intense engagement Monday to Friday. We bring all our engineering teams together in person twice a year for a deep 'sprint' with other teams to stimulate discussion and enable a wide range of career development paths. This is a fantastic way to demonstrate and develop your skill in software, learn about a wide range of technologies, make a meaningful impact to open source, and see some very interesting new cities that you might never otherwise get to visit. If you find the open source stack amazing, and you have been a consistent high-performing student in your school and university, then this will be a challenging and exciting start to your career. Location: This is a Globally remote role. The role entails Shaping the roadmap for your product at global sprints every six months Focusing on design and user experience, even for developer tooling and command line apps Writing high quality, resilient and performant code, potentially serving mil",
-   "first_seen": "2026-12-21T21:45:06+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "772052",
-   "title": "Senior Software Engineer",
-   "company": "Clera",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "python",
-    "aws",
-    "postgresql",
-    "typescript",
-    "cloud",
-    "kubernetes"
-   ],
-   "posted": "2026-12-21",
-   "expires": "05.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Senior-Software-Engineer/Clera/772052",
-   "summary": "Clera Inostranstvo, Inostranstvo | Rad od kuće 05.01.2027. Python AWS PostgreSQL TypeScript Cloud Kubernetes Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Senior Software Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Software Engineer Clera Inostranstvo | Rad od kuće 05.01.2027. Python AWS PostgreSQL TypeScript Cloud Kubernetes senior About the Role Join a data and infrastructure software company as a senior engineer, with opportunities across product, backend and data engineering, AI/ML, cloud infrastructure, SDKs, and frontend platform work. This collection role matches experienced engineers to teams where they can build and ship impactful software. What You'll Do Build and own product features end to end, working with users and developers to understand their needs. Develop high-throughput, data-intensive services and systems. Create AI and LLM features, including agents, evaluations, tracing, and framework integrations. Build and operate cloud infrastructure across Kubernetes and multi-cloud environments, including customer-controlled deployments. Develop SDKs, connectors, open-source tools, design systems, and accessible data-rich interfaces. What We're Looking For At least 5 years of professional software engineering experience, with a track record of shipping production systems or products end to end. Experience at a venture-backed startup, or as a founder or member of a founding team. Comfort with data-intensive systems or high-scale infrastructure, plus autonomy, product sense, and interest in engaging with users and developers. Relevant experience with technologies such as TypeScript, React, Next.js, Go, Python, Rust, ClickHouse, PostgreSQL, Kubernetes, AWS, or Terraform. Experience with analytics databases, observability, developer tools, open-source projects, AI/ML, LLM frameworks, APIs, SDKs, or complex data visualizations is valuable. Compensation & Benefits Base salary: $150,000 to $240,000 annually. Equity is available to eligible hires. Visa sponsorship policy was not provided. Location Fully remote in the United States or listed European countries. Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotica. Zabranjeno je njegovo preuzimanje bez dozvole. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. [email protected] :~# Helloworld.rs koristi kolačiće kako bi ti pružao najbolje korisničko iskustvo. Nastavkom korišćenja sajta smatraćemo da imamo saglasnost sa korišćenjem kolačića. Više o kolačićima možeš pročitati ovde . U redu Kontaktiraj nas Text... Ime E-mail Tema * Izaberi sa liste Problem pri slanju prijave za posao Problem sa registracijom ili loginom Odjava sa mejling liste Aktivacija ili deaktivacija korisničkog naloga Ostalo Poruka Pošalji Odustani Greška ... Ok Budi obavešten! Prati kompaniju i ne propusti nove važne informacije. Dobićeš email obaveštenje kada poslodavac objavi novi oglas za posao, kada neko podeli platu, iskustvo o radu ili sa intervjua. Prati Odustani Tvoj Infostud profil je spreman Jedan korak te deli do kreiranog profila. Završi popunjavanje",
-   "first_seen": "2026-12-21T21:45:06+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Site Reliability Engineer",
-   "company": "Red Hat",
-   "location": "USA Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-21",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Raleigh *Telecommuting role to be performed anywhere in the U.S. Be part of a team rotation that responds to network incidents and alerts. Help design new software features and solutions with peers. What You Will Do: Assist with the upgrading of infrastructure software and the deployment of new software, including building, deploying, and supporting software created. Write and execut",
-   "matched": [
-    "weworkremotely"
-   ],
-   "first_seen": "2026-12-21T21:45:06+00:00"
   }
  ]
 }
