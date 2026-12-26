@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T07:28:37+00:00",
+ "generated_at": "2026-12-26T18:14:17+00:00",
  "window_days": 3,
  "cutoff": "2026-12-23",
- "count": 46,
- "new_count": 2,
+ "count": 47,
+ "new_count": 1,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -102,7 +102,7 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 21,
+   "vraceno": 22,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,33 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 42,
+   "vraceno": 43,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139529",
+   "title": "Program Manager, Customer Data & AI Enablement",
+   "company": "Thomson Reuters",
+   "location": "Canada Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-25",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+   "summary": "Job Description: The Program Manager, Customer Data & AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to enhance customer experience and drive business growth. Key Responsibilities: Program leadership: Owning a roadmap of the customer data and audience strategy products end to end - intake, ranking against ",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-26T18:14:17+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1139527",
@@ -1186,7 +1207,7 @@
    "expires": "07.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Readiness-Enablement-Manager-Network-APIs/Telesign/772366",
-   "summary": "Telesign 4.7 Beograd 07.01.2027. Agile Intermediate Istaknuti poslodavci",
+   "summary": "Telesign 4.7 Beograd 07.01.2027. Agile Intermediate",
    "matched": [
     "helloworld"
    ],
