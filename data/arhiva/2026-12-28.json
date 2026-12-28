@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-28T08:25:01+00:00",
+ "generated_at": "2026-12-28T23:26:43+00:00",
  "window_days": 3,
  "cutoff": "2026-12-25",
- "count": 24,
- "new_count": 3,
+ "count": 35,
+ "new_count": 10,
  "errors": [],
  "infostud_queries": {
   "python": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 4,
+   "strane": 1,
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 1,
+   "vraceno": 7,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 14,
+   "vraceno": 21,
    "strane": 1,
    "stop": "kraj"
   },
@@ -47,28 +47,28 @@
    "stop": "kraj"
   },
   "backend": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 2,
+   "strane": 1,
    "stop": "kraj"
   },
   "sql": {
-   "vraceno": 1,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "aws": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 4,
+   "strane": 1,
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 1,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "kubernetes": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 4,
+   "strane": 1,
    "stop": "kraj"
   },
   "fastapi": {
@@ -82,7 +82,7 @@
    "stop": "kraj"
   },
   "devops": {
-   "vraceno": 2,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
@@ -92,33 +92,33 @@
    "stop": "kraj"
   },
   "cloud": {
-   "vraceno": 1,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
   "linux": {
-   "vraceno": 1,
+   "vraceno": 5,
    "strane": 1,
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 14,
+   "vraceno": 19,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 6,
+   "vraceno": 9,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 22,
-   "strane": 1,
+   "vraceno": 34,
+   "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 37,
-   "strane": 2,
+   "vraceno": 61,
+   "strane": 3,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,12 +127,12 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 11,
+   "vraceno": 18,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 15,
+   "vraceno": 21,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,337 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 30,
-   "strane": 1,
+   "vraceno": 41,
+   "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "772834",
+   "title": "AI Architect",
+   "company": "Bakson LTD",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "Linux",
+    "Node",
+    "Python",
+    "AWS",
+    "Prototype",
+    "Azure",
+    "Batch",
+    "Cloud",
+    "Kubernetes",
+    "AI/ML"
+   ],
+   "posted": "2026-12-28",
+   "expires": "27.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/ai-architect/bakson-ltd/772834",
+   "summary": "The AI Architect leads customer discovery and designs GPU infrastructure, inference platforms and AI gateways. The role includes hands-on prototyping, implementation reviews and pre-sales support, with most work scheduled during Latin American and Canadian business hours.",
+   "matched": [
+    "python",
+    "data engineer",
+    "aws",
+    "data platform",
+    "kubernetes",
+    "cloud",
+    "linux",
+    "it support"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu We are hiring an AI Architect for our engineering team. You will be the senior technical voice for customers who are building or operating AI infrastructure: GPU clusters, inference platforms, AI gateways, and the services that sit on top of them. Our customers range from chip vendors and neoclouds running thousands of GPUs, to enterprises standing up their first production LLM services, to platform vendors who⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ have us build parts of their product. They ask us how the leading AI labs and AI-native companies run their platforms, and they expect answers grounded in experience. You will lead discovery and architecture phases of engagements, produce reference architectures and recommendations, and hand clear designs to our engineers for implementation. You will also support pre-sales scoping and estimates. This is a hands-on architect role. You are expected to prototype, validate assumptions in a lab, and review the implementation, not only produce slides. Our team requires individuals with focus on delivery and results, hunger to learn, ability to adapt, and can thrive in a self-directed environment where you’ll figure out what’s needed to deliver rather than wait for detailed instructions. About the Partner Insight Softmax is a leading organization in the fields of machine learning, data⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ science, and high-performance computing (HPC). We are dedicated to providing innovative solutions in computing technology to solve complex problems in various sectors including research, science, manufacturing, finance, and data analytics. Key Responsibilities: Lead technical discovery with customers and translate business goals into AI platform architectures, phased roadmaps and effort estimates. Design inference serving platforms on Kubernetes and bare metal: model serving, GPU scheduling and partitioning, autoscaling, multi-tenancy, and capacity planning. Design AI gateway and routing layers: tenant-aware routing, model pools, budgets and quotas, rate limiting, observability, and multi-site failover. Define reference architectures for multi-tenant GPU clouds, sovereign and air-gapped deployments, and hybrid cloud and on-prem estates. Advise on AI usage governance: cost visibility, token accounting, audit, data handling, and security posture for LLM services. Evaluate and recommend build, buy or compose decisions across open source and commercial AI⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ infrastructure components. Review implementations delivered by our AI and platform engineers and own the technical quality of the outcome. Represent Insight Softmax in customer architecture reviews, partner enablement sessions and executive readouts. Reserve time each week for pre-sales support, internal platform work and mentoring. Reference: 1hBYDdi3vF9iGQ Required Skills and Experience: At least 8 years in infrastructure, platform or ML engineering, with at least 3 years designing and operating production AI or ML platforms at scale. Hands-on experience deploying LLM inference in production (for example vLLM, TensorRT-LLM, llm-d, Triton) including tensor and pipeline parallelism, batching, caching and performance tuning. Deep understanding of GPU infrastructure: NVIDIA and AMD accelerators, drivers and runtimes, GPU scheduling on Kubernetes, high-speed interconnects and storage for AI workloads. Experience designing AI gateway or API management layers (for example LiteLLM, T"
+  },
+  {
+   "source": "infostud",
+   "id": "772770",
+   "title": "AI Customer Success Specialist",
+   "company": "Info Point d.o.o.",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Podrška",
+    "CRM"
+   ],
+   "posted": "2026-12-28",
+   "expires": "12.01.2027",
+   "salary": "neto 1.500 - 2.500 EUR (mesečno) ",
+   "url": "https://poslovi.infostud.com/posao/ai-customer-success-specialist/info-point-doo/772770",
+   "summary": "Saradnik za podršku i implementaciju AI rešenja pomaže poslovnim korisnicima da uvedu alate u svakodnevni rad. Kroz obuke, podešavanje i praćenje korišćenja doprinosi njihovoj samostalnosti. Radi se iz kancelarije na Novom Beogradu, radnim danima od 8 do 16 časova.",
+   "matched": [
+    "it podrska",
+    "tehnicka podrska"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu Podrška, implementacija i edukacija poslovnih korisnika AI rešenja Novi Beograd • Rad iz kancelarije • Ponedeljak–petak, 08–16 h • 1 izvršilac Da li se kolege vama obraćaju kada žele da nauče nešto novo o veštačkoj inteligenciji? Da li često pronalazite jednostavniji način da završite posao pomoću AI-ja? Istražujete nove funkcionalnosti, testirate različite AI alate i uživate u tome da drugima pokažete kako mogu da ih primene? Ukoliko vas motiviše da svoje znanje pretvorite u⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ konkretne rezultate za poslovne korisnike, želimo da vas upoznamo. Ko smo mi? Info Point je domaća kompanija, stara 11 godina, koja je razvila Checkpoint.rs, platformu za poslovne informacije, analizu kompanija, procenu poslovnih rizika i razvoj prodaje. Formiramo novi AI sektor i tražimo osobu koja će biti deo njegovog razvoja od samog početka. Checkpoint AI – poslovni portal sa integrisanom veštačkom inteligencijom. Pitaj Checkpoint AI – analiza poslovnih podataka kroz pitanja na prirodnom jeziku. Checkpoint MCP – povezivanje poslovnih podataka sa alatima kao što su ChatGPT, Claude i Microsoft Copilot. API integracije i specijalizovana rešenja za različite industrije i poslovne potrebe. Reference: 1hBYDdi3vF9iGQ Razvijamo i nova AI rešenja za kompanije sa kompleksnijim zahtevima. Više o proizvodima na www.checkpoint.rs i ai.checkpoint.rs. Šta će biti vaš posao? Pomažete klijentima da AI rešenja postanu deo njihovog svakodnevnog poslovanja. Pratite koliko su samostalni u radu i kakvu⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ vrednost ostvaruju korišćenjem naših proizvoda. Priprema primera iz delatnosti klijenta, učešće u prodajnim prezentacijama i podrška tokom DEMO perioda. Odgovaranje na funkcionalna i tehnička pitanja. Uvođenje novih korisnika u rad i pomoć pri povezivanju i podešavanju Checkpoint MCP-a. Individualne i grupne online edukacije, radionice o postavljanju AI upita i webinari. Praćenje aktivacije i korišćenja proizvoda, kontaktiranje nedovoljno aktivnih korisnika, rešavanje problema i evidentiranje narednih koraka u CRM sistemu. Analiza povratnih informacija, testiranje funkcionalnosti pre i nakon uvođenja i predlaganje unapređenja razvojnom timu. Kreiranje interne biblioteke AI upita i primera, kao i edukacija kolega. Prepoznavanje i prosleđivanje novih prilika prodavcima koji vode pregovore, zaključuju i obnavljaju ugovore. Koga tražimo? Očekujemo da nova AI rešenja istražujete i pre nego što vas neko zamoli da to uradite. Važno nam je da razumete⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ problem korisnika, samostalno istražite rešenje i prenesete znanje tako da korisnik ubuduće može samostalno da obavi zadatak. Obavezni uslovi Najmanje šest meseci svakodnevnog korišćenja plaćene verzije jednog od alata ChatGPT, Claude, Microsoft Copilot ili Gemini i praktično poznavanje još jednog od njih. Prihvatamo i poslovne pretplate koje finansira poslodavac. Odlične komunikacione i prezentacione veštine, strpljenje u radu sa korisnicima različitog nivoa tehničkog znanja, organizovanost i samostalnost u rešavanju problema. Razumevanje poslovnih procesa i prepoznavanje mogućnosti za njihovo unapređenje pomoću AI-ja. Svakodnevno praćenje AI novosti, samostalno testiranje funkcionalnosti i sposobnost jednostavnog objašnjavanja složenih rešenja. Kritičko razmišljanje, provera tačnosti AI odgovora i razumevanje ograničenja AI modela. Engleski jezik za praćenje stručne dokumentacije i usmenu poslovnu komunikaciju. P"
+  },
+  {
+   "source": "infostud",
+   "id": "772836",
+   "title": "AI Engineer",
+   "company": "Bakson LTD",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Linux",
+    "Python",
+    "AWS",
+    "Ansible",
+    "Azure",
+    "Batch",
+    "Cloud",
+    "Embedded",
+    "Kubernetes",
+    "AI/ML"
+   ],
+   "posted": "2026-12-28",
+   "expires": "27.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/ai-engineer/bakson-ltd/772836",
+   "summary": "The AI Engineer deploys and operates LLM inference services, AI gateways and RAG systems in customer environments. The role combines Python automation with GPU platform engineering, with hybrid and remote options and most working hours aligned with Latin American and Canadian time zones.",
+   "matched": [
+    "python",
+    "data engineer",
+    "aws",
+    "data platform",
+    "kubernetes",
+    "cloud",
+    "linux",
+    "it support"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu We are hiring an AI Engineer for our engineering team. You will implement the AI platforms and services our architects design and our customers run: inference stacks, AI gateways, RAG and agent systems, and the automation around them. You will work directly inside customer environments, from neoclouds with thousands of GPUs to⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ enterprises deploying their first production LLM service, and on our own platform product work for vendor partners. The role is forward-deployed in spirit. You will spend much of your time embedded with a customer team, shipping working systems and leaving behind documentation and automation they can run. Our team requires individuals with focus on delivery and results, hunger to learn, ability to adapt, and can thrive in a self-directed environment where you’ll figure out what’s needed to deliver rather than wait for detailed instructions. About the Partner: Insight Softmax is a leading organization in the fields of machine learning, data science, and high-performance computing (HPC). We are dedicated to providing⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ innovative solutions in computing technology to solve complex problems in various sectors including research, science, manufacturing, finance, and data analytics. Key Responsibilities: Deploy and operate LLM inference services on Kubernetes and bare metal GPU clusters, including model serving, autoscaling, GPU scheduling and performance tuning. Build and operate AI gateway and routing layers: tenant keys, model pools, quotas, rate limits, caching, failover and usage metrics. Implement RAG pipelines, agentic workflows, evaluation harnesses and the APIs that expose them to customer applications. Write production-quality services and automation in Python, with infrastructure as code for the surrounding platform. Instrument AI services for observability: latency, throughput, token and cost accounting, quality⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ signals. Run benchmarks and load tests, and turn results into tuning changes and capacity recommendations. Integrate AI services with customer identity, security and data systems. Document deployments and hand over runbooks to customer and internal operations teams. Reserve time each week for pre-sales support, internal platform work and knowledge sharing. Reference: 1hBYDdi3vF9iGQ Required Skills and Experience: At least 4 years of software or platform engineering experience, with at least 2 years building and running LLM or ML services in production. Hands-on with at least one inference server (for example vLLM, TensorRT-LLM, Triton, llm-d) and with running GPU workloads on Kubernetes. Strong Python. Comfortable building services, CLIs and automation, with tests. Working knowledge of Kubernetes, containers, Helm⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ and GitOps workflows. Strong Linux chops. Deep knowledge of at least one of AWS, GCP, or Azure. Preferably AWS. Experience with LLM application patterns: prompt and context management, retrieval, tool use, structured output, evaluation. Able to work independently inside a customer environment and communicate progress clearly. Optional Experience and Skills: AI gateway tooling (for example LiteLLM, Envoy or Traefik based gateways, Kubernetes Gateway API inference extensions). Vector databases and embedding pipelines. Fine-tuning, quantization and model optimization. Multi-tenant GPU platforms, GPU partitioning and Dynamic R"
+  },
+  {
+   "source": "infostud",
+   "id": "772849",
+   "title": "HPC Infrastructure Engineer",
+   "company": "Bakson LTD",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "SQL",
+    "Linux",
+    "Node",
+    "AWS",
+    "Azure",
+    "Sistemska administracija",
+    "Cloud",
+    "Kubernetes",
+    "LESS"
+   ],
+   "posted": "2026-12-28",
+   "expires": "27.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/hpc-infrastructure-engineer/bakson-ltd/772849",
+   "summary": "The HPC Infrastructure Engineer builds and scales computing infrastructure for CFD and simulation services integrated with machine learning. The role offers hybrid or remote work, with 80% of working hours aligned to Latin American and Canadian business time zones.",
+   "matched": [
+    "data engineer",
+    "backend",
+    "sql",
+    "aws",
+    "kubernetes",
+    "cloud",
+    "linux"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu We are hiring an HPC Infrastructure Engineer for our engineering team. Within the HPC realm, we design and build CFD (computational fluid dynamics) and simulation services. The ideal candidate will have a strong background in building and maintaining high-performance computing services, expertise in distributed systems, and a passion for systems engineering, scaling, and storage architecture. This role involves working⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ closely with our development teams to design, implement, and optimize HPC solutions that meet our growing needs. This opportunity is particularly unique, placed within our skunkworks team at Insight Softmax. While the exact nature and purpose of this work is confidential, it is an extremely exciting set of projects and objectives that touch HPC, ML, Simulation, and Quantum swimlanes. Our HPC team is building CFD services and architecture that will integrate directly with ML and Simulation services. You will interface and work with some of the most experienced and talented people on the planet across these swimlanes. The infrastructure team we are putting together requires individuals with focus on delivery and results, hunger to learn, ability to adapt,⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ and also thrive in an environment where you will not be provided all the training nor instructions to get your deliverables done. You will be given top-level engineering goals and milestones, so you are responsible for figuring out and delivering what is required to get there. Folks with startup experience may be more comfortable in this position, as will people that have a mental itch that can never be fully scratched. While senior-level individuals often bring well-needed experience to the table, we are always open to less-experienced individuals who may have great attributes suitable for our team culture. Depending on engineering objectives, priorities, and team member skill sets, in the future we may swap team members between⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ responsibilities, or we may all team up together to finish one project more quickly, so you may have the opportunity to work on other projects (ML, Simulation, Quantum, etc) outside of HPC. About the Partner Insight Softmax is a leading organization in the fields of machine learning, data science, and high-performance computing (HPC). We are dedicated to providing innovative solutions in computing technology to solve complex problems in various sectors including research, science, manufacturing, finance, and data analytics. Key Responsibilities Design, build, and maintain high-performance computing (HPC) infrastructure. Develop and implement scalable distributed systems for complex computing tasks. Scaling services and systems from smaller deployments of ~50 nodes into larger ~250+ node clusters. Using orchestration, configuration management, virtualization, linux, CLI, deploy tools, monitoring, APM. Monitor HPC systems performance and⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ implement improvements to ensure scalability and efficiency. Optimizing engineering and deliverables to balance feature development, product quality, service reliability. Reference: 1hBYDdi3vF9iGQ Required Skills and Experience: At least 3-5 years of experience in HPC infrastructure, systems engineering, or a similar role. Strong understanding of systems engineering principles and scaling strategies. Deep knowledge of at least one of AWS, GCP, or"
+  },
+  {
+   "source": "infostud",
+   "id": "772843",
+   "title": "IT Business Systems Analyst – Sales",
+   "company": "Essex Solutions Balkan d.o.o.",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "SQL",
+    "SAP",
+    "MAP",
+    "QA",
+    "Programiranje",
+    "ERP",
+    "CRM"
+   ],
+   "posted": "2026-12-28",
+   "expires": "12.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/it-business-systems-analyst-sales/essex-solutions-balkan-doo/772843",
+   "summary": "The IT Business Systems Analyst connects Sales with the European IT team to turn business needs into automated solutions. Based in Belgrade, the role covers sales and EDI process improvements from requirements through deployment and support.",
+   "matched": [
+    "sql",
+    "administrator",
+    "it support"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu Location: Belgrade Team: European IT About the role You will be the link between our Sales organization and the European IT team. You'll turn sales needs into working,⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ automated solutions, with a focus on sales and EDI processes. You'll own requirements from first conversation through go-live and support, and you'll see the effect of your work on how Sales operates. What you'll do Understand and improve Work with Sales stakeholders to understand their goals and pain points. Map current sales⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ and EDI workflows, find inefficiencies, and recommend automation or process improvements. Keep up with trends in sales technology and EDI, and bring in ideas that fit. Reference: 1hBYDdi3vF9iGQ Design and deliver Turn business needs into clear functional and technical specifications for development teams. Plan and run projects or take part in them, and track progress⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ against agreed KPIs. Write test plans and test cases. Coordinate UAT with QA and Sales, and see issues through to resolution. Support production deployments and provide post-go-live support. Enable and support Troubleshoot the applications behind our sales processes. Build training materials and train Sales teams during rollouts, so changes are adopted. What you bring Must have At⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ least 1 year as an IT Business Systems Analyst or similar, ideally in a sales environment. Working knowledge of sales processes (e.g., order-to-cash) and EDI. Bachelor's degree in IT, Business Administration, or a related field, or equivalent experience. Technical grounding: basic programming/scripting and SQL. Strong analytical and problem-solving skills. Clear communication with both business and technical audiences. Fluent English, written⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ and spoken. Self-driven and comfortable working independently and in cross-functional teams. Nice to have Master's degree. Project management experience or certification. Experience with [ERP/CRM/EDI platform, e.g., SAP, Salesforce, a named EDI tool]. Experience with process-automation tools. Essex Solutions Balkan d.o.o. Kompanija Essex Solutions je vodeći, svetski dobavljač magnetnih žica koju koriste većina proizvođača originalne opreme (OEM) i lideri u autoindustriji, energetskom i industrijskom, komercijalnom i stambenom sektoru. Naša korporativna kultura je osnova na kojoj se temelje naše vizije. Mislimo drugačije i pristupamo izozovanim vodećim načinom razmišljanja u industriji, dok je poslovna strategija vođena rastom imajući u vidu naše osnovne vrednosti. Ključ ovih osnovnih… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Analyst IT Business Systems Analyst – Sales Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za m"
+  },
+  {
+   "source": "infostud",
+   "id": "772823",
+   "title": "Java Developer",
+   "company": "TeleTrader d.o.o.",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "SQL",
+    "Java",
+    "NoSQL",
+    "Programiranje",
+    "TCP"
+   ],
+   "posted": "2026-12-28",
+   "expires": "27.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/java-developer/teletrader-doo/772823",
+   "summary": "The Java Developer builds scalable, reliable backend services for electronic trading and contributes to product architecture and continuous delivery. The role is part of an international software company’s Trading Backend team in Belgrade.",
+   "matched": [
+    "data engineer",
+    "backend",
+    "sql"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu TeleTrader d.o.o. is a software company specialized in stock market data and financial analysis, offering a broad portfolio of tools for the processing, visualization and analysis of stock market data. TeleTrader is a⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ global company, active on the international market and headquartered in Vienna, Austria. It is part of baha Group, which develops its software in Belgrade, while selling its products globally across Europe, North America, and Asia. TeleTrader is announcing the following vacancy within its Trading Backend team: Java Developer Main Tasks: Participate in the full software development lifecycle including continuous delivery to production; Contribute to⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ the architecture and design of the product; Develop highly scalable and reliable backend services; Write clean, tested and well-documented code; Contribute ideas for new features and identify areas for improvement; Collaborate efficiently with your colleagues within the team and across teams. Reference: 1hBYDdi3vF9iGQ What are we looking for: Bachelor’s/Master’s degree in computer science, engineering or equivalent industry experience; 2+ years of experience in Java; Understanding of and practical experience with core⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ Java programming up to Java 25, in particular: Multithreaded/concurrent programming; Algorithms and data structures; Socket-level TCP/UDP networking, both unicast and multicast styles; SQL/NoSQL databases. Experience with availability, fault tolerance, replication, and scalability; Understanding of security and cryptography concepts from a programmer's perspective; Attention to detail, commitment to quality, and sense of responsibility; Engineering curiosity to deeply understand how things work internally; Attitude focused on learning new things and sharing knowledge with team members; Genuine interest⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ in financial markets, particularly real-time electronic trading; Eagerness to build deep domain expertise in electronic order management and the FIX protocol; Openness to integrating AI agentic tools (such as Claude Code or similar) into your daily workflow for research, code generation, and code reviews; Proficiency in written and spoken English. What we offer: Work in an established company with market leadership; Be part of an⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ experienced and dynamic team; Internal education; Flexible working hours; Professional physiotherapist (massage and exercises); Fully equipped gym on company premises; Fruit and hot beverages for employees; Private health insurance; Team-building and sports activities; Employee discounts. TeleTrader d.o.o. – part of baha Group https://www.baha.com/ TeleTrader d.o.o. Ko smo mi? TeleTrader je austrijska softverska kompanija, osnovana 1995. godine u Beču. Sa razvojem poslovanja 1997. godine osniva se ćerka kompanija u Beogradu, a danas je TeleTrader deo baha grupe i jedan je od vodećih distributera berzanskih podataka, tehnologije i web rešenja na svetskom tržištu kapitala, sa razvojnim timom od 160 stalno zaposlenih u Beogradu. Obezbeđuje finansijske informacije iz celog sveta za institucije poput banaka, brokerskih kuća, berzi, finansijskih… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekc"
+  },
+  {
+   "source": "infostud",
+   "id": "772839",
+   "title": "Kubernetes Platform Engineer",
+   "company": "Bakson LTD",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Linux",
+    "Python",
+    "AWS",
+    "Ansible",
+    "Azure",
+    "DevOps",
+    "Sistemska administracija",
+    "Kubernetes",
+    "SAML"
+   ],
+   "posted": "2026-12-28",
+   "expires": "27.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/kubernetes-platform-engineer/bakson-ltd/772839",
+   "summary": "The Kubernetes Platform Engineer builds and operates multi-tenant platforms for GPU and HPC workloads, with automation and security suited to enterprise environments. The role offers hybrid or remote work, with most hours aligned to Latin American and Canadian business time zones.",
+   "matched": [
+    "python",
+    "data engineer",
+    "aws",
+    "data platform",
+    "kubernetes",
+    "devops",
+    "linux",
+    "administrator",
+    "it support"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu We are hiring a Kubernetes Platform Engineer for our engineering team. You will design, build and operate multi-tenant Kubernetes platforms for GPU and HPC workloads, and the automation, identity and security layers around them. Our customers include a Kubernetes platform vendor who has us build and deliver their product, enterprises and telcos deploying GPU clusters inside strict security perimeters, and⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ neoclouds standing up multi-tenant capacity at scale. Much of this work happens inside large-enterprise security and compliance processes. You need to be comfortable getting things done in those environments: understanding why the controls exist, designing within them, and knowing when and how to push for an exception. This is a platform engineering role, not IT administration. You write code, build automation, and leave behind systems that run without you. Our team requires individuals with focus on delivery and results, hunger to learn, ability to adapt, and can thrive in a self-directed environment where you’ll figure out what’s needed to deliver rather than wait for detailed instructions. About the Partner Insight Softmax is a leading organization in the fields of machine learning, data science, and⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ high-performance computing (HPC). We are dedicated to providing innovative solutions in computing technology to solve complex problems in various sectors including research, science, manufacturing, finance, and data analytics. Key Responsibilities: Design, deploy and operate Kubernetes clusters on bare metal, cloud and edge, including multi-tenant and air-gapped deployments. Build cluster lifecycle automation: bare metal provisioning, immutable node images, cluster profiles and packages, upgrades and fleet management. Operate GPU workloads on Kubernetes: device plugins, Dynamic Resource Allocation, GPU partitioning, node tuning, high-speed networking and storage. Build and maintain infrastructure as code and CI/CD pipelines (Terraform, Ansible, GitLab or GitHub, Helm, GitOps). Implement identity and access: SSO and SAML, OIDC, Entra ID, Okta, AWS Organizations and IAM, role-based access across clusters and cloud accounts. Harden platforms for enterprise and sovereign⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ environments: network policy, secrets management, image signing and scanning, FIPS, audit logging, compliance evidence. Own day-2 operations for managed service customers: monitoring, alerting, on-call rotations, patching, incident response and runbooks. Work with customer security, network and platform teams to get access, approvals and changes through their processes. Reserve time each week for pre-sales support, internal platform work and mentoring. Reference: 1hBYDdi3vF9iGQ Required Skills and Experience: At least 5 years in platform, DevOps or SRE roles, with at least 3 years running production Kubernetes you built yourself. Deep Kubernetes knowledge: networking (CNI, Gateway API, service mesh), storage (CSI), scheduling, operators, multi-cluster management. Strong Linux chops, including networking, systemd, kernel and driver level troubleshooting. Robust infrastructure as code and CI/CD experience with Terraform, Ansible and a GitOps toolchain. Hands-on experience with enterprise identity and security: SSO, SAML and OIDC,⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ IAM design, secrets management, network segmentation, security review process"
+  },
+  {
+   "source": "infostud",
+   "id": "772831",
+   "title": "Product Manager",
+   "company": "Bakson LTD",
+   "location": "Beograd",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "SQL",
+    "Python",
+    "SCRUM",
+    "Menadžment",
+    "Agile"
+   ],
+   "posted": "2026-12-28",
+   "expires": "27.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/product-manager/bakson-ltd/772831",
+   "summary": "The Product Manager delivers an AI-powered pipeline that turns external entity data into information used by analysts and clients. Working across engineering, data science and analyst teams, the role improves data coverage, quality and automation.",
+   "matched": [
+    "python",
+    "data engineer",
+    "sql",
+    "data platform",
+    "it support"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00",
+   "details": "O poslodavcu Do you enjoy making sense of complex data systems end to end? Our entity data starts as raw provider records, powers our risk analysis and ends up in the financial data our clients rely on. Are you a hands-on product manager who works across teams and domains, and who is excited to use AI and other new technology to make that chain faster and more reliable? If you want your work to⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ have a positive impact, bringing transparency to how companies around the world conduct business, this is the role for you! About the Partner RepRisk is the world's most respected Data as a Service (DaaS) company for reputational risks and responsible business conduct. Our mission is to provide transparency on business conduct risks to drive positive change. Combining advanced AI with deep human expertise, and a proven methodology at the core, RepRisk's solutions bring performance and peace of mind, enabling clients to know more, be sure, and act faster. With our values of intellectual honesty and humility, operational excellence, and openness and respect, our diverse teams of talented experts pioneer solutions that enable clients to make better informed decisions. Headquartered in Zurich, and with offices in Toronto, New York, London, Berlin, Manila, and Tokyo, we stay close to clients and bring an independent lens to the industry.⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ United by our shared belief in the power of data, our 400 people are proud to be setting the global standard for business conduct data and driving positive and meaningful change through transparency. Key Responsibilities: Every risk incident RepRisk reports is linked to a company in our entity data, so its coverage and quality shape what our clients can see. As our Product Manager, you'll deliver the AI-powered pipeline that takes entity data from provider ingestion to our analysts and clients. Agile delivery: Work as the product manager in a cross-functional scrum team - own the backlog, write clear epics and user stories, and ship in regular increments. Roadmap & outcomes: Help shape the entity data roadmap, balance coverage, quality and automation, and track the metrics that show progress. Data sourcing & evaluation: Onboard and manage third-party data sources, from evaluation to production, monitor their coverage, completeness and freshness, and understand how sources are combined and⁠‌‌‍​‌​​‌‌‍​​​⁠‌⁠‌‍​‍⁠‌⁠‍⁠⁠​‌‌⁠⁠‌‍​‍​‌‍‌ traced so you can recommend improvements. AI & human feedback loops: Improve how we match and create entities with AI, with clear evaluation metrics and guardrails, and use analyst feedback to keep improving data quality. Cross-functional collaboration: Work closely with engineering, data science and analyst teams, and with the teams whose systems, products and AI tools depend on entity data. Stakeholder management: Keep stakeholders, from legal and commercial to client-facing teams, informed and aligned on priorities, trade-offs and releases. Prototyping: Use AI coding agents to develop prototypes of new applications or features to collect feedback from stakeholders and improve specifications for engineering teams. Reference: 1hBYDdi3vF9iGQ Required Skills and Experience: 4+ years of product management experience, with at least 2 years on AI, ML or data-intensive products; senior candidates typically bring 6+ years. A bachelor's or master's degree in computer science, engineering, statistics, business or a related "
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-nvidia-engineering-manager-eda-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Engineering Manager – EDA Infrastructure",
+   "company": "NVIDIA",
+   "location": "USA Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-28",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: US, WA, Remote NVIDIA is seeking an Engineering Manager or Senior Engineering Manager to lead a team building and improving infrastructure for chip design, validation, and tapeout within our EDA organization. You will manage engineers, guide technical decisions, and deliver reliable infrastructure in a defined area. You will partner with silicon, platform, storage, networking, data p",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-28T23:26:43+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "772799",
+   "title": "Senior Full Stack Mobile Developer (Java & React Native)",
+   "company": "Proximus d.o.o.",
+   "location": "Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "mysql",
+    "sql",
+    "javascript",
+    "css",
+    "ios",
+    "android",
+    "java",
+    "oracle",
+    "nosql",
+    "git",
+    "objective c",
+    "arm",
+    "azure",
+    "couchbase",
+    "devops",
+    "c",
+    "sass",
+    "swift",
+    "typescript",
+    "cloud",
+    "restful",
+    "kotlin",
+    "react native"
+   ],
+   "posted": "2026-12-28",
+   "expires": "12.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-Full-Stack-Mobile-Developer-Java-React-Native/Proximus-d.o.o/772799",
+   "summary": "Proximus d.o.o. 4 Rad od kuće online intervju 12.01.2027. MySQL SQL JavaScript CSS iOS Android Java Oracle NoSQL Git Objective-C ARM Azure Couchbase DevOps C SASS Swift TypeScript Cloud RESTful Kotlin React Native Senior",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior Full Stack Mobile Developer (Java & React Native) Senior Full Stack Mobile Developer (Java & React Native) Proximus d.o.o. 4 Rad od kuće online intervju 12.01.2027. MySQL SQL JavaScript CSS iOS Android Java Oracle NoSQL Git Objective-C ARM Azure Couchbase DevOps C SASS Swift TypeScript Cloud RESTful Kotlin React Native senior We are Team Possible! We are Team possible – the people behind Proximus, Proximus NXT, Proximus Ada, and more. Nice to see you here! United by a shared purpose, we’re building a smarter, trustful and more connected world. That means embracing technology and celebrating change. We think possible and then make it possible. And of course, we love what we do. Sounds like your kind of place? Summary We are looking for a Senior Full-Stack Mobile Developer with strong expertise in Java with some React Native experience. The ideal candidate combines senior-level proficiency in Java, microservices, and scalable backend architectures with combined practical React Native experience in developing cross-platform mobile applications for iOS and Android. Your Job You are a senior developer with strong Java backend experience, who has independently designed and implemented microservices from scratch. You support the design and development of high-quality backend and mobile applications, following best practices to ensure high availability, scalability, and resilience. You create effective documentation and write unit, integration, and API tests. You understand modern frontend architecture (component-driven design, micro frontends, feature-based architecture). You have strong understanding of RN internals (bridge, Fabric renderer, rendering pipeline). You collaborate with cross-functional teams to identify and prioritize product features. You challenge ideas and opinions to avoid pitfalls and unnecessarily complex or inefficient solutions. You create and maintain technical documentation for code changes and updates. You stay up to date with emerging trends and technologies and suggest new approaches to improve efficiency and productivity. You participate in code reviews to maintain code quality and identify opportunities for improvement. You participate in and contribute to the integration testing of developed features. You can optimize performance (memorization, virtualization, bundle/code splitting). Your Profile You have Bachelor's degree in Computer Science, Software Engineering, or a related field. You have 5+ years of experience in backend development using Java on Microservice Architecture. You have 1+ year of experience developing mobile applications with React Native (iOS & Android), including navigation, performance optimization, native modules/bridging (Swift/Objective-C, Kotlin/Java), mobile integrations (camera, biometrics, push notifications, secure storage), debugging and app release processes (App Store & Google Play). You have 3+ years of hands-on experience with JavaScript/TypeScript. You have 2+ years of experience working in Nx or Turborepo monorepo environments. You have 5+ years of experience with SQL and NoSQL databases (MySQL, Oracle, Couchbase, or similar). You have experience building performant RESTful APIs using GraphQL. You have strong experience building, maintaining, and scaling reusable component libraries and design systems. You have advanced knowledge of CSS and styling solutions including: Styled Components, Emotion, Tailwind CSS and Sass. You have experience with CI/CD pipelines and automa",
+   "first_seen": "2026-12-28T23:26:43+00:00"
+  },
   {
    "source": "infostud",
    "id": "772729",
@@ -604,7 +929,7 @@
    "expires": "09.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Cloud-Platform-Engineer/Supabase/772698",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 09.01.2027. AWS DNS Cloud LESS Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 09.01.2027. AWS DNS Cloud LESS Senior",
    "matched": [
     "helloworld"
    ],
@@ -648,7 +973,7 @@
    "expires": "09.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Platform-Engineer/Resend/772697",
-   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 09.01.2027. Node Node.js AWS TypeScript Cloud Senior global.searchSelectItemEvents = {\"772668\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772668\",\"item_name\":\"DevOps in\\u017eenjer\",\"item_index\":0,\"item_brand\":\"OTP banka Srbija\",\"item_category\":\"DevOps System Administrator \\/ Engineer\",\"item_category2\":\"Sistemska administracija\",\"ite",
+   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 09.01.2027. Node Node.js AWS TypeScript Cloud Senior",
    "matched": [
     "helloworld"
    ],
@@ -756,6 +1081,37 @@
    ],
    "first_seen": "2026-12-25T07:47:36+00:00",
    "details": "O poslodavcu BioSense Institute, a research and development Institute for information technologies in biosystems, was founded in 2015 and is a pioneer in the digital transformation of agriculture in Serbia. By exploring the scientific and‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ technological frontiers of innovative IT applications in agriculture, the Institute strives to provide both the Serbian and global agricultural sectors with superior digital solutions to achieve higher yields with less investment. Its most prominent project, ANTARES (H2020), supported by the European Commission and the Republic of Serbia, has enabled BioSense to become a leading Center of Excellence for advanced technologies in sustainable‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ agriculture. The new building of BioSense Institute, with expanded capacities and highly sophisticated equipment, facilitates the implementation of cutting-edge projects applicable on a global scale. Institute’s Center for Product Development provides high-tech solutions for economy and state institutions based on the Institute's scientific results. These solutions, originating from the fields of IoT, GIS, and satellite technologies, enhance the competitiveness of domestic companies and‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ the efficiency of public administration, thereby actively accelerating the digital transformation of Serbian and European agriculture. The Center for Product Development is looking for a Software Developer (at the Center for Product Development) in Novi Sad Expected skills and experience: Degree in Computer Science or Information Technology (minimum VI level of education). Minimum 2 years of relevant professional experience. Excellent command of English. Desirable: Java, Spring, Angular, Hibernate, Git, Maven, Enterprise JavaBeans,‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ Angular JS, Android, OpenLayers, PostGis, Gradle, GIS systems, web services and integration with external systems. Familiarity with Scrum methodology. Reference: uVmJ0uWlVFLz6Q Your responsibilities: Creatively solving complex problems. Writing high-performance, scalable, reusable code. Driving a code review driven culture to encourage quality development. Working closely with clients and project managers in order to set project priorities and make scoping decisions. Contributing to internal initiatives such as the improvement of our‍⁠‍‌‌‌‍‌‍​‍‌⁠‌​‍⁠‍‌‌‍‍‌‌‌‌‌​‌‌​‍⁠⁠​⁠⁠‍‍‌ development processes. What we offer: The ability to make a difference in a dynamic and rewarding working environment. Competitive remuneration package. Flexible working hours. Working with very experienced and talented people. Modern, dynamic and friendly working environment. Institut BioSens Zorana Đinđića 1, Novi Sad, Srbija PIB: 109015886 Matični broj: 08953643 Više o poslodavcu Više o poslodavcu na HelloWorld Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Novi Sad IT Software Developer / Programmer / Engineer Software Developer Blog O nama Česta pitanja Kontaktirajte "
+  },
+  {
+   "source": "helloworld",
+   "id": "771199",
+   "title": "Product Engineer",
+   "company": "The Flex",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "python",
+    "aws",
+    "docker",
+    "postgresql",
+    "prototype",
+    "saas",
+    "typescript",
+    "cloud",
+    "flex",
+    "less"
+   ],
+   "posted": "2026-12-29",
+   "expires": "29.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Product-Engineer/The-Flex/771199",
+   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex <a href=\"/oglasi-za-posao/less\" class=\"btn btn-xs btn-primary w-auto jobtag __jobtag __ga4_job_tech_tag \" data-tag",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Product Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Product Engineer The Flex Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS senior Meet the founder: watch this 60-second video About Us Base360.ai is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot. Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide. We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios. We're looking for an ambitious Product Engineer who wants to turn real customer problems into intuitive, reliable software. You'll work closely with founders, designers, and operators to identify what matters, build solutions, and improve them based on how people use them. If you enjoy owning the full journey from customer problem to shipped product—and you're excited by AI, automation, and short-term rentals—we want to meet you. What You'll Build As a Product Engineer, you'll help shape and scale Base360.ai across the entire short-term rental lifecycle. You'll build customer-facing features, operational dashboards, automation engines, AI-powered workflows, and integrations that help property managers grow without increasing their workload at the same rate. Your work will connect what users see with the systems behind it—from a guest’s check-in experience to the workflows coordinating reservations, cleaning, payments, and owner reporting. Your Mission Understand Customer Problems Work directly with property managers and internal teams to understand their workflows, identify friction, and decide which problems are worth solving. Build Products End-to-End Take features from idea and prototype through frontend, backend, integrations, testing, and deployment. Own the complete experience and how it performs in production. Create Intuitive User Experiences Work with designers to make complex short-term rental operations easy to manage. Build interfaces that help users complete tasks quickly and confidently. Create Powerful Automations Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements. Develop AI-Powered Features Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently. Connect the Ecosystem Build reliable APIs and integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other partners across the short-term rental ecosystem. Solve Real Operational Problems Build solutions for Real-time reservation and availability synchronization Dynamic pricing intelligence Smart lock access and key management Automated guest communication across channels Guest check-in and upsell journeys Operational forecasting Cleaning and maintenance automation Owner reporting and financial workflows AI-powered monitoring and alerts Measure and Improve Use customer feedback, product usage, and operational results to evaluate what you ship. Improve features based on ",
+   "first_seen": "2026-12-14T15:55:21+00:00"
   }
  ]
 }
