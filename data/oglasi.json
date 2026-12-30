@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T20:53:13+00:00",
+ "generated_at": "2026-12-30T08:06:27+00:00",
  "window_days": 3,
- "cutoff": "2026-12-26",
- "count": 29,
- "new_count": 10,
+ "cutoff": "2026-12-27",
+ "count": 26,
+ "new_count": 2,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -17,12 +17,12 @@
    "stop": "kraj"
   },
   "data inzenjer": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 23,
+   "vraceno": 24,
    "strane": 1,
    "stop": "kraj"
   },
@@ -107,17 +107,17 @@
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 7,
+   "vraceno": 8,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 31,
+   "vraceno": 32,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 61,
+   "vraceno": 65,
    "strane": 3,
    "stop": "kraj"
   },
@@ -127,7 +127,7 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 13,
+   "vraceno": 15,
    "strane": 1,
    "stop": "kraj"
   },
@@ -142,7 +142,7 @@
    "stop": "kraj"
   },
   "mrezni": {
-   "vraceno": 1,
+   "vraceno": 2,
    "strane": 1,
    "stop": "kraj"
   },
@@ -158,6 +158,48 @@
   }
  },
  "jobs": [
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139566",
+   "title": "Marketing Analytics Manager",
+   "company": "Keeper Security",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "marketing"
+   ],
+   "posted": "2026-12-29",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+   "summary": "Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago, Illinois.Â Keeperâs cybersecurity software is trusted by millions",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-30T08:06:27+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139563",
+   "title": "Product Manager - AI Inference & Model Serving",
+   "company": "Mirantis",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-29",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+   "summary": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open source innovation with deep expertise in Kubernetes orchestration, Mirantis empowers platform engineering teams to deliver composable, productio",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-30T08:06:27+00:00"
+  },
   {
    "source": "infostud",
    "id": "772971",
@@ -299,7 +341,7 @@
    "expires": "13.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Manager-Auth/Supabase/772929",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SaaS Cloud Oauth SAML Senior Novo",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SaaS Cloud Oauth SAML Senior global.searchSelectItemEvents = {\"772894\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772894\",\"item_name\":\"Menad\\u017eer prodaje\",\"item_index\":0,\"item_brand\":\"NB SOFT Agencija za programiranje\",\"item_category\":\"Menad\\u017eer prodaje\",\"item_category2\":\"Prodaja \\/ konsultanti\",\"item_category3\"",
    "matched": [
     "helloworld"
    ],
@@ -371,7 +413,7 @@
    "expires": "13.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Software-Engineer-Trust-Safety/Resend/772926",
-   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript Senior Novo",
+   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript Senior Istaknuti poslodavci @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
    "matched": [
     "helloworld"
    ],
@@ -802,128 +844,12 @@
    "expires": "12.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Medior-Data-Engineer-AIML/Enlight-Engineering-d.o.o/772728",
-   "summary": "Enlight Engineering d.o.o. 5 Odgovara na prijave Novi Sad | Hibrid online intervju 12.01.2027. Intermediate Novo",
+   "summary": "Enlight Engineering d.o.o. 5 Odgovara na prijave Novi Sad | Hibrid online intervju 12.01.2027. Intermediate",
    "matched": [
     "helloworld"
    ],
    "details": "Medior Data Engineer (AI/ML) Medior Data Engineer (AI/ML) Enlight Engineering d.o.o. 5 Odgovara na prijave Novi Sad | Hibrid online intervju 12.01.2027. intermediate Intermediate Data Engineer (AI/ML) Company: Enlight Engineering Location: Novi Sad About us Enlight Engineering is an international IT partner specializing in software engineering and consulting. We collaborate with software-dependent companies through long-term partnerships, combining client domain knowledge with our software development expertise to create reliable products. Our approach allows clients to focus on their business priorities while ensuring transparency and optimizing resources. Client overview Our client offers services tailored to meet the needs of drivers, enhancing convenience, productivity, and peace of mind during their drives. These services also support vehicle manufacturers in expanding their brand value within the rapidly emerging mobility services market. About the position We are looking for an Intermediate Data Engineer to help build and modernize an AWS-based enterprise data platform. Your primary focus will be designing and maintaining scalable data pipelines using Python, PySpark, SQL and AWS. Alongside core data engineering, you will also contribute to AI-assisted engineering workflows, leveraging modern GenAI tools and lightweight automation to speed up code generation, SQL development, Airflow DAG creation, testing, and documentation. Key Responsibilities Build and maintain scalable, production-grade data pipelines using Python, PySpark, SQL, and AWS. Design dimensional data models based on the Ralph Kimball methodology. Develop and orchestrate workflows using Apache Airflow. Work with AWS data services including S3, Glue, Redshift, Athena, Lambda, EMR, and open table formats such as Iceberg or Hudi. Contribute to AI-assisted engineering workflows (e.g., RAG-based assistants and agentic tooling) to support SQL/code generation, automated testing, code reviews, and technical documentation. Integrate data and AI-assisted workflows with engineering tools such as GitHub, Jira, Confluence, and CI/CD pipelines. Ensure all data and automation solutions meet enterprise standards for security, governance, quality, and reliability. What you will need 3–5 years of professional experience in Data Engineering. Strong hands-on experience with Python, SQL, Apache Airflow, and dimensional modeling. Practical experience building lakehouse/data pipelines on AWS (e.g., S3, Glue, Redshift, Athena, EMR, or similar). Exposure to Generative AI, LLMs, or AI-assisted development tools (e.g., prompt engineering, RAG concepts, Amazon Q Developer, or similar). Experience with Git, CI/CD, automated testing, data quality, and production support. Excellent English communication skills, both written and spoken. Nice to have Hands-on experience with Agentic AI frameworks or AWS AI services (e.g., Amazon Bedrock, LangGraph, MCP, Strands Agents, or tool calling). Familiarity with Python ML/analytics libraries (Pandas, Scikit-learn, XGBoost) or AWS SageMaker. Understanding of MLOps concepts (model versioning, deployment, and monitoring) or basic ML algorithms. Knowledge of statistical analysis and A/B testing. What we offer Professional development through training, education, and certification. Training in both professional and soft skills. Flexible working hours. Private healthcare. Hybrid work model. FitPass membership. A supportive and friendly environment that fosters pr",
    "first_seen": "2026-12-28T08:25:01+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139536",
-   "title": "Director, Federal PPS & Partner Delivery (Remote)",
-   "company": "CrowdStrike",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-26",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-27T07:27:41+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139530",
-   "title": "Full Stack Software Engineer",
-   "company": "SkyCell AG",
-   "location": "remote",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "full stack",
-    "dev",
-    "design",
-    "react",
-    "front end",
-    "infosec",
-    "docker",
-    "technical",
-    "customer support",
-    "testing",
-    "marketing",
-    "quality assurance"
-   ],
-   "posted": "2026-12-26",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-   "summary": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and fronte",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-27T07:27:41+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139535",
-   "title": "Professional Services Associate Project Manager (Remote)",
-   "company": "CrowdStrike",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-26",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-27T07:27:41+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139534",
-   "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-   "company": "CrowdStrike",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-26",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-27T07:27:41+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139533",
-   "title": "Senior Marketing Orchestration Manager",
-   "company": "Ping Identity",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-26",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
-   "summary": "About Ping Identity:Â At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.Â Our intelligent, cloud identity",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-27T07:27:41+00:00"
   },
   {
    "source": "helloworld",
@@ -949,7 +875,7 @@
    "expires": "29.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Engineer/The-Flex/771199",
-   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex <a href=\"/oglasi-za-posao/less\" class=\"btn btn-xs btn-primary w-auto jobtag __jobtag __ga4_job_tech_tag \" data-tag",
+   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS Senior Novo",
    "matched": [
     "helloworld"
    ],
