@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T08:06:27+00:00",
+ "generated_at": "2026-12-30T20:20:01+00:00",
  "window_days": 3,
  "cutoff": "2026-12-27",
- "count": 26,
- "new_count": 2,
+ "count": 37,
+ "new_count": 11,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 8,
+   "vraceno": 11,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,8 +22,8 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 24,
-   "strane": 1,
+   "vraceno": 32,
+   "strane": 2,
    "stop": "kraj"
   },
   "etl": {
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 5,
+   "vraceno": 6,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,23 +102,23 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 17,
+   "vraceno": 23,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 8,
+   "vraceno": 12,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 32,
+   "vraceno": 40,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 65,
-   "strane": 3,
+   "vraceno": 92,
+   "strane": 4,
    "stop": "kraj"
   },
   "help desk": {
@@ -127,12 +127,12 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 15,
+   "vraceno": 18,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 19,
+   "vraceno": 25,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,268 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 43,
+   "vraceno": 56,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "helloworld",
+   "id": "773044",
+   "title": "Head of Product",
+   "company": "Ruby Labs",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "sql",
+    "git",
+    "ruby",
+    "prototype"
+   ],
+   "posted": "2026-12-30",
+   "expires": "14.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Head-of-Product/Ruby-Labs/773044",
+   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. SQL Git Ruby Prototype Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Head of Product Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Head of Product Ruby Labs Inostranstvo | Rad od kuće 14.01.2027. SQL Git Ruby Prototype senior About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story at: https://rubylabs.com/about-us/ About the role We are looking for a Head of Product for one of our D2C subscription products. You will own what ships, how it ships, and the revenue it brings: every release that reaches users works properly and pays back. You report to the Managing Director. This is a hands-on role. You research, prototype and test with Claude Code yourself, decide which hypotheses reach production, and build a small product team as results come in. The bar for quality and execution is high and matches the product's position in its market. Broken releases, experiments without decisions, and roadmap items without measurable impact are not acceptable. Key Responsibilities Product Quality and Releases: Own everything in production and make the go/no-go call on every release. Set the standard for \"done\": tested, instrumented, rolled out in stages and monitored after release. No new feature starts while a critical bug is open. Specs and UI/UX: Write specs engineers can build from without guessing: user story, edge cases, analytics events, acceptance criteria and test cases. Review what ships against them, and make the final call on UI/UX across every core screen. Revenue and ARPU: Grow D7/D30 ARPU by 15% a quarter and lift trial-to-paid conversion through pricing, paywall, packaging and upsell experiments. Run each one from hypothesis and sample size to rollout and read-out. Retention: Own retention and churn. Find drop-off in cohorts and fix it through onboarding, engagement and a clean cancellation experience. Roadmap and Hypotheses: Own one prioritised roadmap and decide which hypotheses reach production, including those from the CRO team. Users and Customer Experience: Learn from users continuously through interviews, session replays, support tickets and reviews. Set the quality standard for customer support, track it, and remove the product causes of repeated complaints. Market Benchmark: Follow the strongest consumer products on the market, not only direct competitors. Bring what works into our product and build every feature to a world-class standard. Team and Processes: The team starts small: you do the work yourself first, using Claude Code or an alternative every day for research, data analysis, specs and working prototypes. Then hire people who work fluently with AI tools, set the hiring bar and coach them. Set up the processes the team runs on: specs, releases, experiments and reporting. Alternative Funnels and Acquisition: Launch alternative funnels on the current product and own each one through to payback on ad spend. Work with user acquisition and CRO so ads, landing pages and onboarding match what the product delivers. Qualifications Must-Have Experience Product Leadership: 3+ years in product for D2C subscription products, including 2+ years leading a product and people. Ownership: Full ownership of a product or a funnel, with final responsibility for its",
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "773046",
+   "title": "ML Researcher (remote)",
+   "company": "Fundamental",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "python",
+    "nexus",
+    "rest",
+    "foundation",
+    "swift"
+   ],
+   "posted": "2026-12-30",
+   "expires": "14.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/ML-Researcher-remote/Fundamental/773046",
+   "summary": "Fundamental Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. Python Nexus REST Foundation Swift Intermediate Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "ML Researcher (remote) Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. ML Researcher (remote) Fundamental Inostranstvo | Rad od kuće 14.01.2027. Python Nexus REST Foundation Swift intermediate About Fundamental Fundamental is an AI research lab pioneering the future of enterprise decision-making. Our flagship model, NEXUS is the world's most powerful Large Tabular Model (LTM) - purpose-built for the structured records that contain trillions of dollars in business value. With $275m in funding from leading investors and trusted by Fortune 100 companies, Fundamental is giving businesses the Power to Predict. At Fundamental, you'll work on unprecedented technical challenges in foundation model development and build technology that transforms how the world's largest companies make decisions. This is your opportunity to be part of a category-defining company from the ground-up. Join the team defining the future of enterprise AI. Key responsibilities As part of the Research team, you will contribute to ideation, designing, implementing, and evaluating breakthrough Machine Learning models that will be deployed in the real world. Your work will be focused on the entire lifecycle of the models. Alongside the rest of the ML researchers in the team, you will be responsible for our models’ performance in every meaning of this word - whether this means achieving high evaluation scores through novel architectures and training methods, establishing the evaluation protocols themselves, or implementing methods that allow for efficient training and inference. The greatest research is done through solid engineering, so alongside the research you will also take part in ensuring that our research code allows swift, rapid development and testing of new ideas - both your own and the rest of the team’s. Must have Strong familiarity with the full research cycle in Machine Learning Strong fundamentals of software engineering Strong knowledge of Python, and its ML frameworks Experience with: Full lifecycle of AI model development ML infrastructure frameworks and tools Developing new ML methods, algorithms and models GPUs (or TPUs) and distributed training Scaling up models and training regimes Knowledge of: Classical ML methods and algorithms Deep Learning techniques Expertise in at least one of the following: Tabular models, time series models, relational foundation models, structured data, large-scale foundation models Nice to have Published research at AI conferences Contributions to open source ML projects Experience working with tabular data / predictive analytics High Kaggle rank BSc/MSc/PhD in computer science/machine learning Benefits Competitive compensation with salary and equity Comprehensive health coverage for you and your dependents Paid parental leave for all new parents, inclusive of adoptive and surrogate journeys Relocation support for employees moving to join the team in one of our office locations A mission-driven, low-ego culture that values diversity of thought, ownership, and bias toward action Apply Here Link je kopiran. Preporuke se učitavaju... HelloWorld Logo Okupljamo IT zajednicu, podižemo transparentnost domaćeg IT tržišta rada i efikasno spajamo kandidate i poslodavce. O nama Za poslodavce Uslovi korišćenja Politika privatnosti Uklonjeni profili poslodavaca Za medije Kontakt Druželjubivi smo! 2026 · Made with in Subotica. Sadržaj sajta Helloworld.rs je u vlasništvu Infostud rešenja d.o.o. Subotic",
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "773045",
+   "title": "Manager, Engineering - Identity",
+   "company": "Camunda",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "spring",
+    "foundation",
+    "c",
+    "qa",
+    "saas",
+    "saml"
+   ],
+   "posted": "2026-12-30",
+   "expires": "14.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Manager-Engineering-Identity/Camunda/773045",
+   "summary": "Camunda Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. Spring Foundation C QA SaaS SAML Senior Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Manager, Engineering - Identity Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Manager, Engineering - Identity Camunda Inostranstvo | Rad od kuće 14.01.2027. Spring Foundation C QA SaaS SAML senior Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. About the Role An extensible, integration-ready enterprise-grade IAM solution is integral to Camunda’s long-term strategy. As our next Engineering Manager for Identity, you’ll lead the team that builds and delivers the Identity and Access Management (IAM) foundation that powers the entire Camunda 8 platform, both on-premise and as part of our SaaS offering. This is a key role which can have a deep impact on Camunda’s success, offering you the chance to have a direct impact on the company’s growth. As engineering manager, you will be tasked with end-to-end delivery of said solutions, and work closely with other engineering teams to ensure they are well integrated across the entire stack, making it secure, enterprise-ready, and easy to integrate at scale. You will coach and grow your team in order to deliver a high quality product within a predictable timeframe. At Camunda, we approach engineering in a holistic manner. As such, you will form strong partnerships with product management, design, QA, and sales, and work with your peers to not only deliver but directly influence the evolution of our platform to meet our customer’s needs. What You Will Do Own end-to-end delivery of reusable IAM components across the Camunda 8 stack—shaping authentication (multi‑protocol), authorization (RBAC), and federated organization management that work seamlessly for large, integration‑heavy enterprises. Partner closely with multiple engineering teams, SREs, QA, and the Product Leadership Team to develop and drive a clear technical and product vision; transparently steward the roadmap and track commitments from support, incidents, and the product backlog. Raise the bar on reliability and efficiency: keep build/release pipelines low‑effort and stable, ship security fixes within SLOs, and drive down support load, bug count, and incident rate. Grow and coach a team of senior and developing engineers—setting clear expectations, giving actionable feedback, and creating a culture of autonomy, accountability, and continuous improvement, especially",
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139579",
+   "title": "Principal Enterprise Strategist - Services Engagement",
+   "company": "CDW",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-29",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+   "summary": "As a Principal Enterprise Strategist, you serve as the foremost authority in Pre-Sales - Services Engagement, defining strategic vision and advising senior leadership. This role engages executive clients to deliver high-impact solutions, while driving innovation and thought leadership across CDWâs technology portfolio. What you will do â¢ Act as a segment-wide evangelist for transformational te",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "773110",
+   "title": "Product Design Analyst",
+   "company": "Inovatec d.o.o.",
+   "location": "Beograd, Kragujevac | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [],
+   "posted": "2026-12-30",
+   "expires": "29.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Product-Design-Analyst/Inovatec-d.o.o/773110",
+   "summary": "Inovatec d.o.o. 3 Beograd, Kragujevac | Hibrid 29.01.2027.",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Product Design Analyst Product Design Analyst Inovatec d.o.o. 3 Beograd, Kragujevac | Hibrid Beograd: Bulevar Zorana Djindjica Kragujevac: Dimitrija Tucovica 29.01.2027. Product Design Analyst About Inovatec Inovatec, now part of Solifi following its recent acquisition, is a growth company based in Vancouver, BC, established in 2006. We are North America's leading provider of cloud-based software solutions for the automotive, motorcycle, powersports, and equipment financing industries. Our solutions are used by some of the largest banks, credit unions, and finance companies in Canada and the U.S. At Inovatec, we foster a diverse and inclusive environment that encourages collaboration where we grow together and win as a team. We thrive by challenging the status quo to push the industry forward, and we know when to have fun! With team members across North America and Europe, we're committed to investing in the development of our team, no matter where they're located. Job Summary We are looking for a Product Design Analyst with a strong understanding of lending and leasing processes, financial calculations, and Loan Management Systems (LMS) to join our Solution Design team. The role requires solid knowledge of how financing products work throughout their entire lifecycle, from origination and payout to repayment, servicing, arrears management, and settlement. You will be responsible for translating business and client requirements into detailed functional solutions, defining how lending and leasing products, financial transactions, business rules, and operational processes should be implemented within the system. A key part of your role will be understanding how changes to product rules and processes affect financial calculations, repayment schedules, outstanding balances, and other interconnected system functionalities. You will work closely with Business and Engineering teams, combining financial domain knowledge with analytical and technical skills to design accurate, consistent, and implementable solutions. Your initial focus will be on enhancing our existing software for the UK market. Contract Type: Initial 12-month fixed-term contract, with the possibility of extension based on project and business needs. Key Responsibilities Analyze business and client requirements, identify gaps, and clarify open questions before starting the design. Translate requirements into detailed functional specifications, covering business rules, calculations, validations, workflows, and system behavior. Define functional integration requirements, including data mapping, data flows, and error handling. Create process flows, UI mockups, and practical examples, covering use cases and assessing the impact on other parts of the system. Collaborate with Business, Product, Development, Architecture, and QA teams, supporting implementation and testing. Requirements Bachelor's or Master's degree in Finance, Economics, IT, Business, or a related field. 2+ years of experience in functional analysis or solution design within lending, leasing, banking, or fintech. Strong understanding of financial concepts, including the end-to-end lending/leasing lifecycle, repayment schedules, interest calculations, and loan servicing. Ability to independently translate complex business requirements into detailed functional solutions. Good technical understanding of REST APIs, system integrations, and relational databases. Development experience is not required. Experience creating ",
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "title": "Senior Backend Developer (Python)",
+   "company": "Proxify AB",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-30",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "summary": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products. What we are looking for: 5+ years of experience building products with Python and Django. High proficiency in SQL with experien",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "helloworld",
+   "id": "773047",
+   "title": "Senior Backend Engineer",
+   "company": "Ruby Labs",
+   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "ios",
+    "android",
+    "aws",
+    "ruby",
+    "postgresql",
+    "redis"
+   ],
+   "posted": "2026-12-30",
+   "expires": "14.01.2027.",
+   "salary": null,
+   "url": "https://www.helloworld.rs/posao/Senior-Backend-Engineer/Ruby-Labs/773047",
+   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. iOS Android AWS Ruby PostgreSQL Redis Senior Istaknuti poslodavci Novo",
+   "matched": [
+    "helloworld"
+   ],
+   "details": "Senior Backend Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Backend Engineer Ruby Labs Inostranstvo | Rad od kuće 14.01.2027. iOS Android AWS Ruby PostgreSQL Redis senior About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story at: https://rubylabs.com/about-us/ About the role RubyLabs is hiring a Senior Backend Engineer to design, build and scale the backend systems behind Use.ai , our AI assistant product. You will own features from start to finish across two services: the product API, which handles accounts, subscriptions and user data, and the AI agent service, which runs conversations, tools and integrations with several AI model providers. This is a high-ownership role for an engineer who enjoys distributed-systems problems and cares both about shipping features and about running reliable infrastructure. You will work closely with our web, iOS and Android engineers and with product to keep our services consistent, well tested and well documented. Key Responsibilities Deliver new backend features with attention to scalability, performance and reliability. Maintain, optimise and improve existing services and infrastructure . Design, deploy and run services on Cloudflare's developer platform , backed by PostgreSQL. Build and extend monitoring and observability : logs, traces, dashboards and alerts. Investigate and fix production issues across distributed services , and lead incident investigations and root-cause analysis. Ship changes safely, with tests, feature flags and A/B experiments where they fit. Write clean, maintainable code that follows SOLID principles and good system design. Contribute to architecture decisions , documentation and infrastructure planning. Work with high standards of communication, ownership and delivery . Qualifications Must have Nice to have Production experience with Cloudflare Durable Objects, Workflows or Queues . Building backends for AI-powered products that use large language models. Experience with AWS or Redis . Feature flags, A/B experiments and staged rollouts. Using AI coding assistants as part of daily development. Experience in startups or small, high-autonomy engineering teams. A real interest in infrastructure, developer experience and observability. Location Ruby Labs operates within the CET (Central European Time) zone. Applicants from any country are welcome to apply for the position as long as they are located within approximately ± 4 hours of CET. This ensures optimal collaboration and communication during working hours. Benefits Discover the perks of being part of our vibrant team! We offer: Remote Work Environment: Embrace the freedom to work from anywhere, anytime, promoting a healthy work-life balance. Unlimited PTO: Enjoy unlimited paid time off to recharge and prioritize your well-being, without counting days. Paid National Holidays: Celebrate and relax on national holidays with paid time off to unwind and recharge. Company-provided MacBook: Experience seamless productivity with top-notch Apple MacBooks provided to all employees who need them. Flexible Independent Contractor Agreement: Unlock the benefits of flexibility, ",
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-fluent-llc-senior-data-engineer-databricks?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior Data Engineer (Databricks)",
+   "company": "Fluent, LLC",
+   "location": "Canada Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-30",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/fluent-llc-senior-data-engineer-databricks?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Toronto, Ontario, Canada Fluent is building the next generation advertising network, Partner Monetize & Advertiser Acquisition. Our vision is to build an ML/AI first network of advertisers and publishers to achieve a common objective, elevating relevancy in E-commerce for everyday shoppers. As a Senior Data Engineer on Fluent's Data Engineering team, you will bring your Databricks de",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior DevOps Engineer (Azure)",
+   "company": "Proxify AB",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-30",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Azure DevOps Engineer for one of our clients who would be responsible for ensuring the reliability, security, and scalability of Azure-based systems. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products. What we are lookin",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139576",
+   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-29",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+   "summary": "Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed systems, experience operating large-scale production infrastructure, and excellent communication and p",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139577",
+   "title": "Staff DevOps Eng",
+   "company": "Ad Hoc",
+   "location": "Mc Lean",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "design",
+    "ansible",
+    "sys admin",
+    "infosec",
+    "technical",
+    "customer support",
+    "dev",
+    "travel",
+    "devops",
+    "education",
+    "cloud",
+    "exec"
+   ],
+   "posted": "2026-12-29",
+   "expires": null,
+   "salary": "110000-165000 USD",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+   "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-30T20:20:01+00:00"
+  },
   {
    "source": "remoteok",
    "id": "remoteok-1139566",
@@ -341,7 +597,7 @@
    "expires": "13.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Manager-Auth/Supabase/772929",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SaaS Cloud Oauth SAML Senior global.searchSelectItemEvents = {\"772894\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_772894\",\"item_name\":\"Menad\\u017eer prodaje\",\"item_index\":0,\"item_brand\":\"NB SOFT Agencija za programiranje\",\"item_category\":\"Menad\\u017eer prodaje\",\"item_category2\":\"Prodaja \\/ konsultanti\",\"item_category3\"",
+   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SaaS Cloud Oauth SAML Senior global.searchSelectItemEvents = {\"773110\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_773110\",\"item_name\":\"Product Design Analyst\",\"item_index\":0,\"item_brand\":\"Inovatec d.o.o.\",\"item_category\":\"Poslovni analiti\\u010dar\",\"item_category2\":\"\",\"item_category3\":\"\",\"item_category4\":\"Standard\",\"ite",
    "matched": [
     "helloworld"
    ],
@@ -413,7 +669,7 @@
    "expires": "13.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Software-Engineer-Trust-Safety/Resend/772926",
-   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript Senior Istaknuti poslodavci @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript Senior Novo",
    "matched": [
     "helloworld"
    ],
