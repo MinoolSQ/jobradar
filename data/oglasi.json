@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T20:20:01+00:00",
+ "generated_at": "2026-12-31T08:07:52+00:00",
  "window_days": 3,
- "cutoff": "2026-12-27",
+ "cutoff": "2026-12-28",
  "count": 37,
- "new_count": 11,
+ "new_count": 1,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 32,
+   "vraceno": 31,
    "strane": 2,
    "stop": "kraj"
   },
@@ -77,8 +77,8 @@
    "stop": "kraj"
   },
   "data analyst": {
-   "vraceno": 0,
-   "strane": 0,
+   "vraceno": 1,
+   "strane": 1,
    "stop": "kraj"
   },
   "devops": {
@@ -102,22 +102,22 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 23,
+   "vraceno": 24,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 12,
+   "vraceno": 13,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 40,
+   "vraceno": 41,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 92,
+   "vraceno": 94,
    "strane": 4,
    "stop": "kraj"
   },
@@ -127,7 +127,7 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 18,
+   "vraceno": 19,
    "strane": 1,
    "stop": "kraj"
   },
@@ -137,7 +137,7 @@
    "stop": "kraj"
   },
   "serviser": {
-   "vraceno": 2,
+   "vraceno": 3,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,32 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 56,
+   "vraceno": 57,
    "strane": 2,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "773145",
+   "title": "Medior BI analitičar/-ka",
+   "company": "Erste Bank a.d.",
+   "location": "Novi Sad | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [],
+   "posted": "2026-12-31",
+   "expires": "15.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/medior-bi-analiticar-ka/erste-bank-ad/773145",
+   "summary": "",
+   "matched": [
+    "data analyst"
+   ],
+   "first_seen": "2026-12-31T08:07:52+00:00",
+   "details": "O poslodavcu Reference: jqhMULl98MVQzQ Erste Bank a.d. Mi smo ERSTE, gde Mogućnosti počinju sa MOGU Zamisli sebe u svetu mogućnosti uz ljude koji te podržavaju, inspirišu i gde možeš da da iskažeš svoju jedinstvenost kreirajući posebnu vrednost za sve naše klijente. To je ERSTE. Mi verujemo u radno okruženje u kojem se neguje zajedništvo, sloboda da stvaramo i gde se slave uspesi. Otvoreni smo prema novim idejama, jer izazove vidimo kao priliku za učenje i razvoj. Kada si deo našeg tima onda uvek imaš nekoga koga možeš da pitaš kako i zašto.… Više o poslodavcu Više o poslodavcu na HelloWorld Iskustva zaposlenih \"U Erste porodici sam od 2017. godine. Početak karijere sam ozvaničila kao deo tima na Projektu implementacije SAP Success Factors aplikacije u ulozi poslovnog analitičara. Nakon uspešnog Projekta…\" Pročitajte celo iskustvo Beneficije Dobrovoljno zdravstveno osiguranje Edukacija, profesionalni razvoj Porodica i roditeljstvo Fleksibilno radno vreme Rad od kuće Nagrade, bonusi, pokloni Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Novi Sad IT Data Analyst Medior BI analitičar/-ka Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslova Poslovi na email Upoznajte poslodavce Dok tražite posao Arhiva poslova Za medije Saopštenja Istraživanja Podacima do razumevanja procesa depopulacije Za poslodavce Objavite oglas Post a job Employer branding studio Poslovi Infostud vodeća platforma za zapošljavanje u Srbiji, deo centra za zapošljavanje i razvoj karijere - Infostud. © Infostud rešenja d.o.o. Subotica , 2000 - 2026 . Sadržaj sajta Poslovi.infostud.com je vlasništvo Infostuda . Zabranjeno je njegovo preuzimanje bez dozvole Infostuda , zarad komercijalne upotrebe ili u druge svrhe, osim za lične potrebe posetilaca sajta. Uslovi korišćenja. Početna Poslodavci Poslovi Sačuvano Moj nalog"
+  },
   {
    "source": "helloworld",
    "id": "773044",
@@ -316,30 +336,11 @@
    "expires": "14.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Backend-Engineer/Ruby-Labs/773047",
-   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. iOS Android AWS Ruby PostgreSQL Redis Senior Istaknuti poslodavci Novo",
+   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. iOS Android AWS Ruby PostgreSQL Redis Senior global.searchSelectItemEvents = {\"773110\":{\"event\":\"select_item\",\"ecommerce\":{\"items\":[{\"item_id\":\"JOB_773110\",\"item_name\":\"Product Design Analyst\",\"item_index\":0,\"item_brand\":\"Inovatec d.o.o.\",\"item_category\":\"Poslovni analiti\\u010dar\",\"item_category2\":\"\",\"item_category3\":\"\",\"item_category4",
    "matched": [
     "helloworld"
    ],
    "details": "Senior Backend Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Backend Engineer Ruby Labs Inostranstvo | Rad od kuće 14.01.2027. iOS Android AWS Ruby PostgreSQL Redis senior About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story at: https://rubylabs.com/about-us/ About the role RubyLabs is hiring a Senior Backend Engineer to design, build and scale the backend systems behind Use.ai , our AI assistant product. You will own features from start to finish across two services: the product API, which handles accounts, subscriptions and user data, and the AI agent service, which runs conversations, tools and integrations with several AI model providers. This is a high-ownership role for an engineer who enjoys distributed-systems problems and cares both about shipping features and about running reliable infrastructure. You will work closely with our web, iOS and Android engineers and with product to keep our services consistent, well tested and well documented. Key Responsibilities Deliver new backend features with attention to scalability, performance and reliability. Maintain, optimise and improve existing services and infrastructure . Design, deploy and run services on Cloudflare's developer platform , backed by PostgreSQL. Build and extend monitoring and observability : logs, traces, dashboards and alerts. Investigate and fix production issues across distributed services , and lead incident investigations and root-cause analysis. Ship changes safely, with tests, feature flags and A/B experiments where they fit. Write clean, maintainable code that follows SOLID principles and good system design. Contribute to architecture decisions , documentation and infrastructure planning. Work with high standards of communication, ownership and delivery . Qualifications Must have Nice to have Production experience with Cloudflare Durable Objects, Workflows or Queues . Building backends for AI-powered products that use large language models. Experience with AWS or Redis . Feature flags, A/B experiments and staged rollouts. Using AI coding assistants as part of daily development. Experience in startups or small, high-autonomy engineering teams. A real interest in infrastructure, developer experience and observability. Location Ruby Labs operates within the CET (Central European Time) zone. Applicants from any country are welcome to apply for the position as long as they are located within approximately ± 4 hours of CET. This ensures optimal collaboration and communication during working hours. Benefits Discover the perks of being part of our vibrant team! We offer: Remote Work Environment: Embrace the freedom to work from anywhere, anytime, promoting a healthy work-life balance. Unlimited PTO: Enjoy unlimited paid time off to recharge and prioritize your well-being, without counting days. Paid National Holidays: Celebrate and relax on national holidays with paid time off to unwind and recharge. Company-provided MacBook: Experience seamless productivity with top-notch Apple MacBooks provided to all employees who need them. Flexible Independent Contractor Agreement: Unlock the benefits of flexibility, ",
-   "first_seen": "2026-12-30T20:20:01+00:00"
-  },
-  {
-   "source": "weworkremotely",
-   "id": "wwr-fluent-llc-senior-data-engineer-databricks?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Data Engineer (Databricks)",
-   "company": "Fluent, LLC",
-   "location": "Canada Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [],
-   "posted": "2026-12-30",
-   "expires": null,
-   "salary": null,
-   "url": "https://weworkremotely.com/remote-jobs/fluent-llc-senior-data-engineer-databricks?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "summary": "Headquarters: Toronto, Ontario, Canada Fluent is building the next generation advertising network, Partner Monetize & Advertiser Acquisition. Our vision is to build an ML/AI first network of advertisers and publishers to achieve a common objective, elevating relevancy in E-commerce for everyday shoppers. As a Senior Data Engineer on Fluent's Data Engineering team, you will bring your Databricks de",
-   "matched": [
-    "weworkremotely"
-   ],
    "first_seen": "2026-12-30T20:20:01+00:00"
   },
   {
@@ -572,7 +573,7 @@
    "expires": "13.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Full-Stack-Engineer-Creative-Agents/ElevenLabs/772927",
-   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Cloud Senior Novo",
+   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Cloud Senior",
    "matched": [
     "helloworld"
    ],
@@ -623,7 +624,7 @@
    "expires": "13.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Senior-Data-Analyst/Ruby-Labs/772928",
-   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SQL Git Python Ruby R Senior Novo",
+   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SQL Git Python Ruby R Senior",
    "matched": [
     "helloworld"
    ],
@@ -669,7 +670,7 @@
    "expires": "13.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Software-Engineer-Trust-Safety/Resend/772926",
-   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript Senior Novo",
+   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript Senior",
    "matched": [
     "helloworld"
    ],
@@ -1131,7 +1132,7 @@
    "expires": "29.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Product-Engineer/The-Flex/771199",
-   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS Senior Novo",
+   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS Senior",
    "matched": [
     "helloworld"
    ],
