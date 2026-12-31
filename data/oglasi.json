@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T08:07:52+00:00",
+ "generated_at": "2026-12-31T20:37:15+00:00",
  "window_days": 3,
  "cutoff": "2026-12-28",
- "count": 37,
- "new_count": 1,
+ "count": 42,
+ "new_count": 5,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 11,
+   "vraceno": 12,
    "strane": 1,
    "stop": "kraj"
   },
@@ -87,7 +87,7 @@
    "stop": "kraj"
   },
   "junior": {
-   "vraceno": 6,
+   "vraceno": 7,
    "strane": 1,
    "stop": "kraj"
   },
@@ -102,22 +102,22 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 24,
+   "vraceno": 25,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 13,
+   "vraceno": 15,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 41,
+   "vraceno": 44,
    "strane": 2,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 94,
+   "vraceno": 102,
    "strane": 4,
    "stop": "kraj"
   },
@@ -127,12 +127,12 @@
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 19,
+   "vraceno": 22,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 25,
+   "vraceno": 26,
    "strane": 1,
    "stop": "kraj"
   },
@@ -152,12 +152,121 @@
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 57,
-   "strane": 2,
+   "vraceno": 62,
+   "strane": 3,
    "stop": "kraj"
   }
  },
  "jobs": [
+  {
+   "source": "infostud",
+   "id": "773164",
+   "title": "Inženjer za integraciju hardvera i softvera",
+   "company": "DLS specijalni sistemi d.o.o.",
+   "location": "Kragujevac",
+   "remote": false,
+   "hybrid": false,
+   "tags": [
+    "Programiranje",
+    "Hardware"
+   ],
+   "posted": "2026-12-31",
+   "expires": "15.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/inzenjer-za-integraciju-hardvera-i-softvera/dls-specijalni-sistemi-doo/773164",
+   "summary": "Inženjer za integraciju hardvera i softvera povezuje razvojne timove i usklađuje zahteve elektronskih i računarskih sistema. Kroz definisanje interfejsa, integraciju i testiranje doprinosi pravilnom radu komponenti i upravljačkog softvera.",
+   "matched": [
+    "it podrska",
+    "tehnicka podrska",
+    "racunari"
+   ],
+   "first_seen": "2026-12-31T20:37:15+00:00",
+   "details": "O poslodavcu DLS Specijalni sistemi d.o.o. je firma koja se bavi istraživanjem, razvojem i projektovanjem. U svom sastavu ima radionicu za izradu prototipova. Tražimo zainteresovane kandidate za poziciju: Inženjer za integraciju hardvera i softvera . Tražimo inženjera koji će predstavljati tehničku‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ vezu između hardverskog i softverskog tima, učestvovati u razvoju, integraciji i testiranju kompleksnih elektronskih i računarskih sistema. Osoba na ovoj poziciji biće zadužena za usklađivanje hardverskih i softverskih zahteva, komunikaciju između timova i obezbeđivanje pravilne funkcionalne integracije elektronskih komponenti, računara i upravljačkog softvera. Opis posla i odgovornosti: Predstavljanje tehničke veze između tima zaduženog za razvoj elektroinstalacija i hardverskih komponenti i tima zaduženog za razvoj softvera. Analiza i razumevanje električnih šema, blok-dijagrama i‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ arhitekture elektronskih sistema. Definisanje i usaglašavanje interfejsa između hardvera i softvera. Razumevanje komunikacije između računara, elektronskih modula, senzora, aktuatora i drugih uređaja. Učestvovanje u definisanju komunikacionih protokola i razmeni podataka između različitih komponenti sistema. Saradnja sa programerima prilikom razvoja upravljačkog softvera, prvenstveno u programskim jezicima C i Python. Praćenje implementacije funkcionalnih zahteva i provera njihove usklađenosti sa hardverskim mogućnostima sistema. Učestvovanje u integraciji, funkcionalnom testiranju i otklanjanju problema na nivou celokupnog sistema. Analiza problema nastalih‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ tokom povezivanja hardverskih i softverskih komponenti i koordinacija njihovog rešavanja. Izrada i održavanje tehničke dokumentacije, specifikacija interfejsa i testnih procedura. Reference: jAzBGrZk_t9h8Q Potrebne kvalifikacije i znanja: Završen fakultet tehničkog usmerenja (elektrotehnika, računarstvo, elektronika, automatika ili srodne oblasti). Dobro razumevanje elektronskih i računarskih sistema. Poznavanje principa rada mikrokontrolera, procesorskih sistema i računarskih platformi. Razumevanje komunikacionih interfejsa i protokola (UART, RS232/RS422/RS485, CAN, Ethernet i slično). Osnovno do dobro poznavanje programiranja u C/C++ i/ili Python programskom jeziku. Sposobnost čitanja i razumevanja električnih šema i tehničke dokumentacije. Poželjne kvalifikacije: Iskustvo u‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ razvoju embedded sistema. Iskustvo u integraciji računara, elektronskih modula i periferijskih uređaja. Poznavanje Linux operativnog sistema. Iskustvo u radu sa komunikacionim protokolima i dijagnostikom komunikacije. Iskustvo u radu sa sistemima za upravljanje, nadzor i kontrolu. Iskustvo u funkcionalnom testiranju i otklanjanju grešaka na integrisanim sistemima. Lične osobine: Izražene analitičke i organizacione sposobnosti. Sposobnost povezivanja različitih tehničkih oblasti i sagledavanja sistema kao celine. Dobre komunikacione veštine i sposobnost saradnje sa različitim inženjerskim timovima. Samostalnost u radu i proaktivnost u rešavanju tehničkih problema. Sistematičnost, preciznost‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ i odgovornost. Nudimo Vam: Ugovor o radu na određeno vreme i mogućnost produženja ugovora, siguran posao, podršku kolega, rad u dinamičnom i prijatnom radnom okruženju, mogućnost napredovanja i usavršavanja. Ukoliko smatrate da Vaš profil odgovara navedeni"
+  },
+  {
+   "source": "infostud",
+   "id": "773151",
+   "title": "Strategic Planning & AI Transformation Lead",
+   "company": "Yettel d.o.o.",
+   "location": "Beograd | Hibrid",
+   "remote": false,
+   "hybrid": true,
+   "tags": [
+    "Menadžment",
+    "AI/ML"
+   ],
+   "posted": "2026-12-31",
+   "expires": "15.01.2027",
+   "salary": null,
+   "url": "https://poslovi.infostud.com/posao/strategic-planning-ai-transformation-lead/yettel-doo/773151",
+   "summary": "The strategic AI transformation lead turns company strategy into action by coordinating long-term planning and leading a company-wide AI program. The role aligns AI initiatives, ownership and business targets while working across departments and with senior leadership.",
+   "matched": [
+    "junior"
+   ],
+   "first_seen": "2026-12-31T20:37:15+00:00",
+   "details": "O poslodavcu As Yettel becomes an AI-powered company, your role will be to turn strategy into action: coordinating the company’s Strategic Planning and leading the Strategic AI Transformation. You will be part of our Strategy team, reporting to the Strategy Director. What we will expect from you: Coordinate and take an active role in Yettel’s Strategic Planning Process, including‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ the mid-year review and the long-term plan, across all divisions. Reference: jAzBGrZk_t9h8Q Set up the organizational framework that accelerates the achievement of Yettel’s AI goals, by establishing and leading the AI Transformation Program : AI business agenda – Stay on top of where and how AI creates business value across Yettel, and keep the program and the long-term plan aligned with it; AI in strategic planning – Own the AI section of the Strategic Planning Process: AI transformation streams, roadmap, ownership, governance and AI-related business KPIs; AI Portfolio and Governance – Maintain one company-wide register of all AI activities; ensure ownership, tracking and governance; AI Value coverage – Ensure every AI value target in the long-term plan has an‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ accountable owner and delivery plan; Future AI-powered operating model – Work with senior leadership on shaping how Yettel operates as an AI-powered company. Work closely with business owners and teams across all departments. For a good start you will need: Master’s Degree in one of the following fields from an accredited higher education institution: Electrical Engineering, Telecommunications and Information Technology (e.g. School of Electrical Engineering, Faculty of Technical Sciences, Faculty of Electronic Engineering, Faculty of Transport and Traffic Engineering – Telecommunications program, or related accredited higher education institutions). Organizational Sciences and Management (e.g. Faculty of Organizational Sciences or related accredited higher education institutions). Mathematics and Computer Science (e.g. Faculty of Mathematics; Departments of Mathematics and Informatics at the Faculty‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ of Sciences; or related accredited higher education institutions). Social Sciences in the fields of Communication and Organization, with proven relevant professional experience (e.g. Faculty of Political Sciences – Communication Studies and Political Science, or related accredited higher education institutions). Or an equivalent accredited degree from a university abroad. 10+ years of professional experience in the telecommunications industry, a large corporate environment or management consulting. Proven experience in managing company-wide, long-term processes and complex projects, while effectively meeting tight deadlines. At least 2 years of experience owning, or playing an active role in, digital/AI transformation programs and/or digital/AI product management. Strong experience in presenting to senior and executive management, with the ability to work independently and effectively engage with‍​⁠​​​⁠​⁠​​‌​‌‍‍‍⁠‌‍‌‍‌​⁠⁠⁠‍⁠‌⁠⁠‌‍​‌⁠⁠​‌ stakeholders at all organizational levels, both internally and externally. Proven ability to lead cross-functional initiatives and build influence across the organization, as well as mentor and coach junior colleagues. It would be an advantage: Experience leading a company-wide digital/AI transformation program, ideally in telecommunications, including settin"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139601",
+   "title": "DevOps Engineer (US Remote)",
+   "company": "Motorola Solutions",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-30",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+   "summary": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer bu",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-31T20:37:15+00:00"
+  },
+  {
+   "source": "weworkremotely",
+   "id": "wwr-nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior DevOps Engineer - Robotics Simulation",
+   "company": "NVIDIA",
+   "location": "Canada Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [],
+   "posted": "2026-12-31",
+   "expires": null,
+   "salary": null,
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "summary": "Headquarters: Canada, Toronto We are looking for a Senior DevOps Engineer to build and scale the continuous integration, testing, and release infrastructure for NVIDIA Isaac Sim! NVIDIA Isaac Sim is a cutting-edge robotics simulation platform that empowers researchers and engineers to accelerate the development and deployment of intelligent robots. Leveraging the power of NVIDIA's AI and GPU techn",
+   "matched": [
+    "weworkremotely"
+   ],
+   "first_seen": "2026-12-31T20:37:15+00:00"
+  },
+  {
+   "source": "remoteok",
+   "id": "remoteok-1139602",
+   "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "remote": true,
+   "hybrid": false,
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-30",
+   "expires": null,
+   "salary": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "matched": [
+    "remoteok"
+   ],
+   "first_seen": "2026-12-31T20:37:15+00:00"
+  },
   {
    "source": "infostud",
    "id": "773145",
@@ -196,7 +305,7 @@
    "expires": "14.01.2027.",
    "salary": null,
    "url": "https://www.helloworld.rs/posao/Head-of-Product/Ruby-Labs/773044",
-   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. SQL Git Ruby Prototype Senior @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
+   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 14.01.2027. SQL Git Ruby Prototype Senior Istaknuti poslodavci @ poslovi na mail Najnoviji poslovi svakog dana u tvom inboxu Prijavi se KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA KATEGORIJA TEHNOLOGIJA POSLODAVAC GRAD SENIORITET NAČIN RADA Najnoviji poslovi svakog dana u tvom inboxu Prijavi se Novo",
    "matched": [
     "helloworld"
    ],
