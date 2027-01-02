@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T20:56:27+00:00",
+ "generated_at": "2027-01-02T07:56:57+00:00",
  "window_days": 3,
- "cutoff": "2026-12-29",
- "count": 29,
- "new_count": 1,
+ "cutoff": "2026-12-30",
+ "count": 16,
+ "new_count": 0,
  "errors": [],
  "infostud_queries": {
   "python": {
@@ -12,7 +12,7 @@
    "stop": "kraj"
   },
   "data engineer": {
-   "vraceno": 6,
+   "vraceno": 4,
    "strane": 1,
    "stop": "kraj"
   },
@@ -22,7 +22,7 @@
    "stop": "kraj"
   },
   "podaci": {
-   "vraceno": 22,
+   "vraceno": 10,
    "strane": 1,
    "stop": "kraj"
   },
@@ -62,8 +62,8 @@
    "stop": "kraj"
   },
   "data platform": {
-   "vraceno": 1,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "kubernetes": {
@@ -102,37 +102,37 @@
    "stop": "kraj"
   },
   "it tehnicar": {
-   "vraceno": 17,
+   "vraceno": 11,
    "strane": 1,
    "stop": "kraj"
   },
   "sistem administrator": {
-   "vraceno": 11,
+   "vraceno": 8,
    "strane": 1,
    "stop": "kraj"
   },
   "administrator": {
-   "vraceno": 28,
+   "vraceno": 17,
    "strane": 1,
    "stop": "kraj"
   },
   "it podrska": {
-   "vraceno": 73,
-   "strane": 3,
+   "vraceno": 48,
+   "strane": 2,
    "stop": "kraj"
   },
   "help desk": {
-   "vraceno": 2,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "tehnicka podrska": {
-   "vraceno": 11,
+   "vraceno": 9,
    "strane": 1,
    "stop": "kraj"
   },
   "it support": {
-   "vraceno": 20,
+   "vraceno": 11,
    "strane": 1,
    "stop": "kraj"
   },
@@ -142,18 +142,18 @@
    "stop": "kraj"
   },
   "mrezni": {
-   "vraceno": 2,
+   "vraceno": 1,
    "strane": 1,
    "stop": "kraj"
   },
   "windows": {
-   "vraceno": 2,
-   "strane": 1,
+   "vraceno": 0,
+   "strane": 0,
    "stop": "kraj"
   },
   "racunari": {
-   "vraceno": 40,
-   "strane": 2,
+   "vraceno": 22,
+   "strane": 1,
    "stop": "kraj"
   }
  },
@@ -429,27 +429,6 @@
    "first_seen": "2026-12-30T20:20:01+00:00"
   },
   {
-   "source": "remoteok",
-   "id": "remoteok-1139579",
-   "title": "Principal Enterprise Strategist - Services Engagement",
-   "company": "CDW",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-29",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
-   "summary": "As a Principal Enterprise Strategist, you serve as the foremost authority in Pre-Sales - Services Engagement, defining strategic vision and advising senior leadership. This role engages executive clients to deliver high-impact solutions, while driving innovation and thought leadership across CDWâs technology portfolio. What you will do â¢ Act as a segment-wide evangelist for transformational te",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-30T20:20:01+00:00"
-  },
-  {
    "source": "helloworld",
    "id": "773110",
    "title": "Product Design Analyst",
@@ -533,310 +512,6 @@
     "weworkremotely"
    ],
    "first_seen": "2026-12-30T20:20:01+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139576",
-   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
-   "company": "NVIDIA",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-29",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
-   "summary": "Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed systems, experience operating large-scale production infrastructure, and excellent communication and p",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-30T20:20:01+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139577",
-   "title": "Staff DevOps Eng",
-   "company": "Ad Hoc",
-   "location": "Mc Lean",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "design",
-    "ansible",
-    "sys admin",
-    "infosec",
-    "technical",
-    "customer support",
-    "dev",
-    "travel",
-    "devops",
-    "education",
-    "cloud",
-    "exec"
-   ],
-   "posted": "2026-12-29",
-   "expires": null,
-   "salary": "110000-165000 USD",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
-   "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-30T20:20:01+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139566",
-   "title": "Marketing Analytics Manager",
-   "company": "Keeper Security",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-12-29",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
-   "summary": "Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago, Illinois.Â Keeperâs cybersecurity software is trusted by millions",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-30T08:06:27+00:00"
-  },
-  {
-   "source": "remoteok",
-   "id": "remoteok-1139563",
-   "title": "Product Manager - AI Inference & Model Serving",
-   "company": "Mirantis",
-   "location": "US Only",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "product"
-   ],
-   "posted": "2026-12-29",
-   "expires": null,
-   "salary": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
-   "summary": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open source innovation with deep expertise in Kubernetes orchestration, Mirantis empowers platform engineering teams to deliver composable, productio",
-   "matched": [
-    "remoteok"
-   ],
-   "first_seen": "2026-12-30T08:06:27+00:00"
-  },
-  {
-   "source": "infostud",
-   "id": "772971",
-   "title": "IT saradnik",
-   "company": "Piramida 72 d.o.o.",
-   "location": "Šabac",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Windows",
-    "Podrška"
-   ],
-   "posted": "2026-12-29",
-   "expires": "13.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/it-saradnik/piramida-72-doo/772971",
-   "summary": "IT saradnik pruža podršku korisnicima i održava računarsku opremu i poslovne aplikacije u domaćoj proizvodnoj kompaniji. Uloga obuhvata i podršku proizvodnim i logističkim sistemima, uključujući kontrolu dokumentacije i obuku zaposlenih.",
-   "matched": [
-    "it podrska",
-    "help desk",
-    "tehnicka podrska",
-    "it support",
-    "windows",
-    "racunari"
-   ],
-   "first_seen": "2026-12-29T20:53:13+00:00",
-   "details": "O poslodavcu Oglas za posao: IT saradnik Piramida 72 d.o.o. je domaća kompanija koja se bavi proizvodnjom i distribucijom vlažnih maramica, papirne galanterije i kozmetike za svakodnevnu upotrebu. Na tržištu smo prepoznati po svom brendu koji je,‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ zahvaljujući odličnom odnosu cene i kvaliteta, izgradio poverenje velikog broja potrošača u Srbiji, širom Evrope i sveta. Usled povećanog obima poslovanja, raspisujemo konkurs za radno mesto: IT saradnik . Opis posla i glavne odgovornosti: Tehnička podrška (Help Desk): Pružanje svakodnevne podrške krajnjim korisnicima, otklanjanje zastoja i kvarova na računarskoj opremi, kao i rešavanje problema u radu sa softverom. Održavanje i nabavka opreme: Obezbeđivanje nesmetanog rada hardvera‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ i softvera, praćenje potreba, predlaganje i organizacija nabavke i ugradnje nove opreme i programa. Podrška proizvodnim i logističkim sistemima (MES/WMS): Kontrola unosa i knjiženja ulazne i izlazne dokumentacije u proizvodnji, praćenje tačnosti radnih naloga, kao i obuka zaposlenih u proizvodnji i logistici za rad u ovim sistemima. Razvoj i izveštavanje: Održavanje i unapređenje poslovnih aplikacija, učešće u implementaciji novih softverskih rešenja i dizajniranje izveštaja prema‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ potrebama korisnika. Procedure i unapređenja: Poštovanje kompanijskih procedura i davanje predloga za unapređenje IT procesa. Reference: pSmA8Gpl0G6E-w Uslovi za kandidate: VI ili VII stepen stručne spreme (poželjno iz oblasti informatike ili tehničkih nauka). Minimum 1 do 3 godine radnog iskustva na sličnim poslovima. Odlično poznavanje hardvera i Windows operativnih sistema (instalacija, održavanje, zaštita od virusa, rešavanje problema sa mrežom i štampom). Razumevanje poslovnih procesa u proizvodnji i logistici (iskustvo u radu sa‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ ERP, MES ili WMS sistemima je velika prednost). Poželjno znanje engleskog jezika. Dobre organizacione i komunikacione sposobnosti, strpljenje u radu sa ljudima i samostalnost u rešavanju problema. Šta mi nudimo: Stabilno radno okruženje u uspešnoj domaćoj kompaniji sa jasno definisanim procedurama. Redovna i sigurna primanja, uz mogućnost ostvarivanja bonusa u skladu sa rezultatima rada. Privatno zdravstveno osiguranje nakon 6 meseci rada u kompaniji. Priliku za profesionalni razvoj i rad‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ sa savremenim softverskim i proizvodnim sistemima. Ukoliko ispunjavate navedene uslove i želite da postanete deo našeg tima, pošaljite svoju radnu biografiju (CV) elektronskim putem. Biće kontaktirani samo kandidati koji uđu u uži izbor. Piramida 72 d.o.o. Piramida 72 je vodeća regionalna kompanija u industriji proizvoda za ličnu higijenu i negu, sa tradicijom dužom od tri decenije. Naš široki i raznovrsni portfolio obuhvata i sredstva za održavanje higijene domaćinstava, negu i čistoću veša, kao i proizvode namenjene serviranju, pečenju i čuvanju hrane. Piramida 72 se danas izdvaja savremenim fabričkim postrojenjima i portfolijom koji broji više od 350 artikala unutar sopstvenih brendova, među kojima su posebno prepoznatljivi Fresh i Linea… Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direk"
-  },
-  {
-   "source": "infostud",
-   "id": "772894",
-   "title": "Menadžer prodaje",
-   "company": "NB SOFT Agencija za programiranje",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Prodaja / konsultanti"
-   ],
-   "posted": "2026-12-29",
-   "expires": "13.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/menadzer-prodaje/nb-soft-agencija-za-programira/772894",
-   "summary": "Menadžer prodaje razvija poslovanje kroz prodaju softverskih proizvoda i usluga novim i postojećim klijentima. Uloga obuhvata i osmišljavanje novih rešenja i praćenje prodajnih ciljeva, uz rad iz kancelarije na Novom Beogradu.",
-   "matched": [
-    "racunari"
-   ],
-   "first_seen": "2026-12-29T20:53:13+00:00",
-   "details": "O poslodavcu Tražimo inovativne kolege koje žele da sa nama unaprede internet prodaju. Ako se raduješ uzbudljivim zadacima, kulturi otvorene komunikacije i kreativnom okruženju u kom imaš priliku da se razvijaš i napreduješ, prijavi se i postani deo našeg tima! O NB SOFT-u NB SOFT od 2009. godine, sa više od 70 zaposlenih, pomaže trgovcima u više od 15 zemalja da postignu svoj maksimalni potencijal digitalnog razvoja, kroz razvoj i implementaciju enterprise eCommerce i Retail rešenja zasnovanih na NB SHOP-u. Transformacijom‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ i unapređenjem ecommerce tržišta naš rad oblikuje navike i svakodnevni život trgovaca i njihovih kupaca. Zajedno radimo na razvoju rešenja koje koristi preko 4 miliona korisnika, svaki dan! Ako tražiš okruženje koje te ohrabruje da izneseš svoje ideje, da prihvatiš izazov i rasteš, NB SOFT je pravo mesto za tebe! Opis posla: U potrazi smo za menadžerom prodaje koji će biti zadužen za sprovođenje prodajnih ciljeva, sa fokusom na prodaju postojećih softverskih proizvoda i usluga razvijenih od strane NB SOFT tima, osmišljavanje novih proizvoda i usluga, kao i kontinuiranog razvoja poslovanja kompanije i odnosa sa klijentima. Prezentacija, promocija i prodaja softverskih proizvoda i usluga iz prodajnog asortimana kompanije; Kontinuirana komunikacija sa klijentima radi negovanja dobrih poslovnih odnosa; Kontinuirano praćenje tržišta i trendova u industriji; Prodaja gotovih softverskih proizvoda i usluga novim klijentima; Prodaja gotovih softverskih proizvoda i usluga postojećim‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ klijentima; Osmišljavanje novih softverskih proizvoda i prodaja novim i postojećim klijentima; Unapređivanje odnosa sa postojećim klijentima i osluškivanje njihovih potreba za novim proizvodima iz asortimana kompanije; Aktivno pronalaženje novih klijenata; Učestvovanje u osmišljavanju i izradi ponuda za nove softverske proizvode i usluge; Redovna operativna komunikacija sa klijentima; Redovna interna operativna komunikacija sa kolegama; Prikupljanje i sistematizovanje informacija vezanih za izradu prodajnih materijala i dokumenata; Izrada prodajnih materijala i dokumenata (specifikacije, ponude i sl.); Izrada planova prodaje i praćenje ostvarivanja istih; Priprema dokumentacije za konkurse, tendere i sl.; Izrada nedeljnih i mesečnih izveštaja menadžmentu; Konstantna edukacija i usavršavanje u vezi sa poznavanjem karakteristika proizvoda (iz postojeće dokumentacije kao i izrada nove dokumentacije na osnovu interne komunikacije sa kolegama); Saradnja sa drugim članovima prodajnog tima, kao i sa finansijama, projekt menadžerima, dizajn i‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ marketing timom, a po potrebi i sa ostalim članovima tima. Reference: pSmA8Gpl0G6E-w Kvalifikacije: VI/VII stepen stručne spreme (poželjno iz oblasti društvenih nauka); Minimum 3 godine iskustva u prodaji (poželjno u oblasti prodaje softvera); Praćenje inovacija u IT sektoru; Poznavanje poslovnih procesa preduzeća; Izražene pregovaračke veštine, komunikativnost, proaktivnost, odgovornost, sistematičnost i pedantnost u radu; Napredno poznavanje rada na računaru (MS Word, MS Excel, MS PowerPoint, Internet pretraživači); Spremnost na timski rad i prilagodljivost; Dobro funkcionisanje u kriznim situacijama i prilikom rada pod pritiskom; Razumevanje IT tržišta; Želja za usavršavanjem i napredovanjem; Odlične komunikacione sposobnosti (pisane i usmene); Znanje engleskog jezika. Poželjno, ali nije presudno:"
-  },
-  {
-   "source": "infostud",
-   "id": "772930",
-   "title": "Saradnik za tehničku podršku i održavanje (IT Support)",
-   "company": "Int Raster d.o.o.",
-   "location": "Beograd",
-   "remote": false,
-   "hybrid": false,
-   "tags": [
-    "Android",
-    "Windows",
-    "Podrška"
-   ],
-   "posted": "2026-12-29",
-   "expires": "28.01.2027",
-   "salary": null,
-   "url": "https://poslovi.infostud.com/posao/saradnik-za-tehnicku-podrsku-i-odrzavanje-it-support/int-raster-doo/772930",
-   "summary": "Tehnička podrška korisnicima obuhvata rešavanje problema na daljinu i na terenu, kao i instalaciju i dijagnostiku fiskalnih kasa i POS terminala. Uloga uključuje održavanje mrežne opreme i korisničkih aplikacija.",
-   "matched": [
-    "it podrska",
-    "help desk",
-    "tehnicka podrska",
-    "it support",
-    "mrezni",
-    "windows",
-    "racunari"
-   ],
-   "first_seen": "2026-12-29T20:53:13+00:00",
-   "details": "O poslodavcu Kompanija Int Raster d.o.o. bavi se razvojem, prodajom i servisiranjem fiskalnih uređaja, platnih terminala, vaga, termalnih štampača, barkod čitača i ostale POS opreme. Na tržištu Srbije poslujemo od 2012. godine kao deo kompanije “Datecs Ltd” i predstavljamo‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ lidera u prodaji fiskalnih i POS rešenja. Zbog rasta poslovanja i širenja prodajnog asortimana tražimo osobu koja želi da se priključi našem timu. Vaš posao će obuhvatati: Pružanje tehničke podrške korisnicima (trgovcima) - pomoć u korišćenju uređaja/aplikacija i rešavanje problema u radu na daljinu ili na terenu. Instalacija, podešavanje i dijagnostika kvarova na fiskalnim kasama, POS terminalima i dodatnoj pratećoj opremi (štampači, barkod skeneri, vage, fioke‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ za novac i sl.). Osnovna podešavanja i održavanje mrežne opreme kod korisnika (LAN, Wi-Fi, ruteri, svičevi). Održavanje Windows i Android operativnih sistema, instalacija i konfiguracija korisničkih aplikacija – za fiskalnu kasu, platni terminal i sl. Vođenje evidencije o servisnim intervencijama, opremi i tehničkoj dokumentaciji. Reference: pSmA8Gpl0G6E-w Šta očekujemo od kandidata: Minimum srednja stručna sprema (fakultetska diploma nije uslov — potrebno je praktično znanje i spremnost za brzo učenje). Poznavanje‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ osnovnih pojmova iz oblasti IT-a. Dobro poznavanje rada na računaru (MS Office, programi za daljinsku podršku, uz lako snalaženje u novim softverima i aplikacijama za kase i POS). Osnovno poznavanje rada računarskih mreža (LAN, Wi-Fi, IP adresiranje, podešavanje rutera). Odlično poznavanje Windows i Android operativnih sistema, kao i instalacije i podešavanja aplikacija. Iskustvo ili spremnost za brzo učenje dijagnostike i rada‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ sa fiskalnim kasama, POS terminalima i pratećom trgovačkom opremom. Izražena komunikativnost, strpljenje i ljubazan pristup u radu sa klijentima (trgovcima). Osnovno znanje engleskog jezika (dovoljno za čitanje tehničke dokumentacije i snalaženje u softveru). Odgovornost, samostalnost u rešavanju problema i spremnost za timski rad. Zaposlenom nudimo: Rad u stabilnoj i uspešnoj kompaniji; Redovna primanja; Telefon i laptop; Dinamičan posao bez rutine i monotonije; Kontinuirano stručno usavršavanje i rad‍‍‌‌​‍‍‌‍​​​⁠⁠​​‌‍‍‍‌‍‌‌⁠‌​​‌‍⁠‍‍​‌​⁠⁠‍⁠ na najnovijim tehnologijama; Privatno zdravstveno osiguranje; Okruženje u kome se cene znanje, inicijativa i profesionalnost. Kandidati koji ispunjavaju uslove mogu poslati svoju biografiju elektronskim putem. Biće kontaktirani kandidati koji uđu u uži izbor. Int Raster d.o.o. Toše Jovanovića 16/5, Beograd, Srbija PIB: 103198263 Matični broj: 17521926 Više o poslodavcu Konkurišite Sačuvajte Podelite Greška u oglasu? Obavestite nas Napomena: Poslovi.infostud.com ne vrši posredovanje u zapošljavanju u Srbiji, niti u inostranstvu. Postupak selekcije i odabira kandidata je u nadležnosti poslodavca, a odredbe ugovora o radu predstavljaju direktan dogovor između poslodavca i zaposlenog. Svi pojmovi u oglasima, koji su upotrebljeni u muškom rodu, odnose se bez diskriminacije i na osobe ženskog pola i obrnuto, osim ukoliko specifičnim zahtevima posla nije drugačije propisano. Posao Beograd IT IT Help Desk / Support Saradnik za tehničku podršku i održavanje (IT Support) Blog O nama Česta pitanja Kontaktirajte nas RSS Uslovi korišćenja Obaveštenje o privatnosti Pronađite posao Pretraga poslo"
-  },
-  {
-   "source": "helloworld",
-   "id": "772927",
-   "title": "Full-Stack Engineer - Creative Agents",
-   "company": "ElevenLabs",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "cloud"
-   ],
-   "posted": "2026-12-29",
-   "expires": "13.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Full-Stack-Engineer-Creative-Agents/ElevenLabs/772927",
-   "summary": "ElevenLabs Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Cloud Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Full-Stack Engineer - Creative Agents Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Full-Stack Engineer - Creative Agents ElevenLabs Inostranstvo | Rad od kuće 13.01.2027. Cloud senior About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role We are looking for a full-stack engineer to help build the next generation of Creative Agents at ElevenLabs. Our ambition is to make agents a primary way people create across ElevenCreative. We are building systems that turn ideas into high-quality audio, image and video, bringing models and creative tools together without requiring users to become prompting experts. The creative agent is already live. You will join a small team where engineers own complete problems across the full stack: frontend, backend, agent architecture and infrastructure. You should be equally comfortable building a user-facing feature, designing the services behind it, and deployi",
-   "first_seen": "2026-12-29T20:53:13+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "772929",
-   "title": "Product Manager - Auth",
-   "company": "Supabase",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "saas",
-    "cloud",
-    "oauth",
-    "saml"
-   ],
-   "posted": "2026-12-29",
-   "expires": "13.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Product-Manager-Auth/Supabase/772929",
-   "summary": "Supabase Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SaaS Cloud Oauth SAML Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Product Manager - Auth Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Product Manager - Auth Supabase Inostranstvo | Rad od kuće 13.01.2027. SaaS Cloud Oauth SAML senior About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We're hiring a Product Manager for Supabase Auth . You'll own the surface area that developers use to authenticate and authorize their end users and manage identity in their apps: email, phone and social login, passkeys and MFA , enterprise SSO, the OAuth 2.1 server , auth hooks, and support for organizations and multi-tenant applications. You'll work closely with the Auth engineering team and with partners across Product Management, Security, Design and GTM. This role is ideal for someone who’s excited about building tools for millions of developers and who has a strong understanding of existing and emerging authentication practices and protocols. What You’ll Be Responsible For You'll collaborate with customers of all sizes and expertise levels. Indie developers shipping a side project, startups choosing their first auth stack, SaaS teams designing multi-tenant access, and enterprises in security review. You'll own the problem statements and solution rationale behind the Auth roadmap. This means working with Engineering and Design to shape how Supabase crafts the developer experience for the problems you’ve prioritized solving. You'll define how Auth works for AI agents on Supabase : agents that sign users up, act on their behalf, and call APIs. You'll use data to understand how Supabase developers are using Auth features : where they succeed, where they get stuck, and what to tackle first. You'll keep Engineering, Design and GTM aligned. You'll own the plan of record for what's coming, why, and in what order. You Might Be a Good Fit If You Must have 5+ years of Product Management experience on developer tools, or are an ex-founder with equivalent depth. You're comfortable commenting on an architecture doc, following a design discussion, and advocating for the user when trade-offs are required. Have shipped standards-based auth or identity products. You've owned OAuth/OIDC, SAML, SCIM, sessions or token design, and you know from experience where each one breaks for customers. Work comfortably with corporate buyers and with developers. You can work through a CISO's security review and an indie developer's bug report in the same week. You have intuition on which enterprise asks are real value-adding requirements and which are checkbox items. Are comfortable with Postgres and familiar with row-level security. Work async by default. Supabase is fully remote. You make decisions in writing and move work forward without meetings. Strong signal Owned auth or identity inside an integrated cloud platform. Ran an organizations, tenancy, or SSO+SCIM launch from start to finish. Designed auth for agents or other automated systems: OAuth for MCP clients, machine-to-machine credentials, scoped tokens. Shipped something using Supabase. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP E",
-   "first_seen": "2026-12-29T20:53:13+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "772928",
-   "title": "Senior Data Analyst",
-   "company": "Ruby Labs",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "sql",
-    "git",
-    "python",
-    "ruby",
-    "r"
-   ],
-   "posted": "2026-12-29",
-   "expires": "13.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Senior-Data-Analyst/Ruby-Labs/772928",
-   "summary": "Ruby Labs Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. SQL Git Python Ruby R Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Senior Data Analyst Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Senior Data Analyst Ruby Labs Inostranstvo | Rad od kuće 13.01.2027. SQL Git Python Ruby R senior About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story at: https://rubylabs.com/about-us/ About the role Ruby Labs is hiring an experienced Senior Data Analyst to join our fast-paced, high-ownership environment. You will drive analytics across subscription products and web funnels , partnering with Product, Marketing (UAM), and Data teams to improve conversion, retention, and LTV- while ensuring trusted tracking, strong data models, and decision-ready reporting . This role is hands-on and cross-functional: you will own analysis from problem framing to recommendation, and you’ll mentor analysts while collaborating closely with Data Engineering/BI to keep data foundations reliable. Responsibilities Partner with Product, Marketing, and Data Teams to define KPIs, success metrics, and decision criteria. Create new dashboards, maintain and improve existing reporting (e.g., Product Reports, Marketing Performance Reports), ensuring clarity and trust. Deliver full-funnel analysis, identify bottlenecks, and propose improvements or A/B test ideas. Lead user behavior analysis (journeys, drop-offs, activation/aha moments) using event data. Monitor key metrics and anomalies; escalate issues and communicate updates to stakeholders with defined SLAs Own and maintain event taxonomy and tracking structure (events, properties, naming conventions); validate implementation and business logic alignment. Design and build robust, reusable SQL data models (clean layers, consistent definitions, performance-minded queries). Mentor Junior/Middle Analysts in SQL, validation, funnel/cohort analysis, and experimentation quality; provide regular feedback and guidance. Give and receive direct, actionable feedback with peers and the Leadership Team; maintain a high bar for quality in a demanding environment. Requirements Degree in an analytical field (e.g., Mathematics, Data Science, Economics) or equivalent practical experience . 3+ years of experience as a Data Analyst, with proven ownership of end-to-end analysis and stakeholder delivery. Strong analytical and problem-solving skills; ability to identify trends, patterns, and root causes in large datasets. Excellent verbal and written communication; ability to translate analysis into clear business actions. Ability to think strategically and make data-driven recommendations aligned with company goals. Strong experience in Product Analytics: funnels, cohorts, retention, LTV, churn, segmentation. Hands-on experience with event analytics tools: Mixpanel, GA4, Amplitude, or similar Advanced SQL Experience with popular BI tools such as Tableau, Looker, or similar Experience in subscription business Ability to adapt quickly, learn new tools and methods efficiently, and work effectively in a high-pressure, fast-changing environment Nice To Haves Strong spoken and written English Experience in Marketing Analytics Experience with Python, R Experience with GCP, BigQuery Experience with Google Ads, Facebook Ads etc Experience",
-   "first_seen": "2026-12-29T20:53:13+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "772926",
-   "title": "Software Engineer, Trust & Safety",
-   "company": "Resend",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "node",
-    "aws",
-    "redis",
-    "typescript"
-   ],
-   "posted": "2026-12-29",
-   "expires": "13.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Software-Engineer-Trust-Safety/Resend/772926",
-   "summary": "Resend Inostranstvo, Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Software Engineer, Trust & Safety Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Software Engineer, Trust & Safety Resend Inostranstvo | Rad od kuće 13.01.2027. Node Node.js AWS Redis TypeScript senior Resend is growing fast, and there are now 6 million developers using it. We’re building tools that make email better for developers. We care about dependable infrastructure, thoughtful design, and the experience of everyone building with our products. In this role you'll build the anti-abuse systems that keep Resend open for good senders and closed to bad actors: real-time enforcement on every email, detection pipelines that scale with the platform, and automations that go from detection to action without waiting on a human. This role is fully remote based in Americas or European timezones, with some expected travel for team offsites, conferences, meetups, and more. Read more about how we work, how we hire, and what we value here . In this role, you will… Build and run the real-time enforcement layer within a latency budget of milliseconds Design pipelines that move from signal to decision to action, across sending, receiving and account activity Build the detection rules and policies that decide when we act, and make them safe to change Detect and contain account takeover and leaked API keys: notice when a trusted account stops acting like itself, and stop the damage without locking out the real owner Close the feedback loop: every block and every reversal carries a reason, so we can measure each detection's precision and retire the ones that hurt good senders Automate manual work such as investigations, appeals and bulk actions, so the team keeps up as volume grows Build and evaluate ML classifiers for spam and phishing, and prove their precision before they enforce anything Implement safeguards and make every action traceable through logs, metrics and audit trails Ensure all enforcement actions are traceable with logs, metrics, and audit trails You’ll be a great fit if you… Bring 5+ years of software engineering experience Are fluent in writing and speaking English Have deep experience with Node.js, TypeScript, React (Hono, Next.js) Write Go, or want to, for latency-sensitive services Have infrastructure and reliability skills (AWS, CDK, Datadog) Are comfortable with APIs, event-driven architectures, queues and stateful services Design systems that fail safe, and treat a false positive as a bug Care deeply about observability: metrics, logs, tracing, error handling Take ownership across the stack, from frontend surfaces down to databases and queues Have proven experience with databases (Postgres, Redis) You will be an exceptional fit if you also... Have worked in trust and safety, fraud or security Have built real-time enforcement such as rate limiting, or a rules engine on a policy language like CEL Have shipped ML or LLM-based detection in production, and know how to measure its precision and recall Know email: SPF, DKIM, DMARC, bounces, complaints, and how phishing campaigns work Have knowledge of database performance tuning (Postgres, Redis) What it means to join the team Room to shape technical decisions and take projects from discovery through production Work remotely with teammates around the world Close collaboration with the developers who use what you build Teammates who value thoughtful feedback, shared learning, and care for each other A high bar for product quality, reliability, and t",
-   "first_seen": "2026-12-29T20:53:13+00:00"
-  },
-  {
-   "source": "helloworld",
-   "id": "771199",
-   "title": "Product Engineer",
-   "company": "The Flex",
-   "location": "Inostranstvo, Inostranstvo | Rad od kuće",
-   "remote": true,
-   "hybrid": false,
-   "tags": [
-    "python",
-    "aws",
-    "docker",
-    "postgresql",
-    "prototype",
-    "saas",
-    "typescript",
-    "cloud",
-    "flex",
-    "less"
-   ],
-   "posted": "2026-12-29",
-   "expires": "29.01.2027.",
-   "salary": null,
-   "url": "https://www.helloworld.rs/posao/Product-Engineer/The-Flex/771199",
-   "summary": "The Flex Inostranstvo, Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS Senior",
-   "matched": [
-    "helloworld"
-   ],
-   "details": "Product Engineer Oglas je preuzet sa sajta poslodavca i sajt HelloWorld ne garantuje njegovu ažurnost. Product Engineer The Flex Inostranstvo | Rad od kuće 29.01.2027. Python AWS Docker PostgreSQL Prototype SaaS TypeScript Cloud Flex LESS senior Meet the founder: watch this 60-second video About Us Base360.ai is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot. Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide. We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios. We're looking for an ambitious Product Engineer who wants to turn real customer problems into intuitive, reliable software. You'll work closely with founders, designers, and operators to identify what matters, build solutions, and improve them based on how people use them. If you enjoy owning the full journey from customer problem to shipped product—and you're excited by AI, automation, and short-term rentals—we want to meet you. What You'll Build As a Product Engineer, you'll help shape and scale Base360.ai across the entire short-term rental lifecycle. You'll build customer-facing features, operational dashboards, automation engines, AI-powered workflows, and integrations that help property managers grow without increasing their workload at the same rate. Your work will connect what users see with the systems behind it—from a guest’s check-in experience to the workflows coordinating reservations, cleaning, payments, and owner reporting. Your Mission Understand Customer Problems Work directly with property managers and internal teams to understand their workflows, identify friction, and decide which problems are worth solving. Build Products End-to-End Take features from idea and prototype through frontend, backend, integrations, testing, and deployment. Own the complete experience and how it performs in production. Create Intuitive User Experiences Work with designers to make complex short-term rental operations easy to manage. Build interfaces that help users complete tasks quickly and confidently. Create Powerful Automations Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements. Develop AI-Powered Features Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently. Connect the Ecosystem Build reliable APIs and integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other partners across the short-term rental ecosystem. Solve Real Operational Problems Build solutions for Real-time reservation and availability synchronization Dynamic pricing intelligence Smart lock access and key management Automated guest communication across channels Guest check-in and upsell journeys Operational forecasting Cleaning and maintenance automation Owner reporting and financial workflows AI-powered monitoring and alerts Measure and Improve Use customer feedback, product usage, and operational results to evaluate what you ship. Improve features based on ",
-   "first_seen": "2026-12-14T15:55:21+00:00"
   }
  ]
 }
